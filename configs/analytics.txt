@@ -1,0 +1,30 @@
+music|artist_catalog|artist_id albums tracks|For every artist count distinct albums and total tracks across them, including zero counts.
+music|long_tracks|genre_id tracks total_ms|Per nonnull genre with tracks longer than 300000 milliseconds count those tracks and sum their durations.
+music|buyer_spend|customer_id invoices spend_cents|For each paying customer with at least five invoices count invoices and sum invoice totals in cents.
+music|country_sales|country:text buyers revenue_cents|Per billing country count distinct invoiced customers and sum invoice totals in cents.
+music|monthly_sales|month_key:text bills revenue_cents|Per active invoice calendar month (YYYY-MM) count invoices and total their value in cents.
+music|unsold_tracks|track_id album_id|List tracks never appearing on any invoice line with their album id.
+music|genre_leaders|genre_id track_id duration_ms|For each nonnull genre return the two longest tracks (or fewer if unavailable), breaking ties by lowest track id.
+music|support_book|employee_id customers countries|For every employee count customers they support and distinct customer countries including zero counts.
+music|playlist_mix|playlist_id genres tracks|For each playlist with at least ten distinct tracks count distinct genres and distinct tracks.
+music|album_prices|album_id tracks price_cents|For albums with more than eight tracks count tracks and sum their catalog unit prices in cents.
+music|repeat_sales|track_id buyers units|Per track bought by multiple distinct customers count distinct customers and sum units sold.
+music|first_bill|customer_id invoice_id total_cents|Per invoiced customer select the earliest invoice by date then lowest invoice id and return its total in cents.
+music|format_sales|media_type_id units revenue_cents|For each sold media type sum quantities and invoice line unit price times quantity in cents.
+music|multi_album|artist_id genres albums|For artists with tracks in multiple distinct genres count distinct genres and distinct albums represented by those tracks.
+music|large_bills|invoice_id line_count tracks|For each invoice with at least six lines count lines and distinct tracks.
+store|reorder_list|product_id shortfall|For active products (Discontinued=0) with stock plus units on order below reorder level return the deficit to that level.
+store|category_stock|category_id products stock_value_cents|Per category with active products count active products and sum their unit price times units in stock in cents. Active means Discontinued=0.
+store|customer_orders|customer_id:text orders freight_cents|For every registered customer count their orders and total freight in cents, including zeros.
+store|late_orders|employee_id late_count|Per employee with late orders count orders whose shipped date exceeds required date.
+store|shipper_stats|shipper_id orders countries|For each used shipper count orders and distinct ship countries using ShipVia.
+store|supplier_range|supplier_id categories products|For suppliers offering at least two distinct categories count categories and products including discontinued products.
+store|discount_units|product_id orders units|Per product with discounted lines (discount greater than zero) count distinct discounted orders and sum discounted units.
+store|order_gross|order_id lines gross_cents|For orders with four or more detail rows count those rows and sum line unit price times quantity before discounts in cents.
+store|best_sellers|category_id product_id units|For each category return the three highest selling products by total units sold, breaking ties with smaller product id first. Include sold products only.
+store|territory_staff|region_id territories employees|For each region with territories count distinct territories and distinct assigned employees including territories with no staff.
+store|last_order|customer_id:text order_id freight_cents|For each nonnull ordering customer return their latest order by order date then highest order id and its freight in cents.
+store|international_orders|customer_id:text orders countries|Per registered customer with shipments outside their home country count those orders and distinct foreign destinations by ship country.
+store|monthly_freight|month_key:text orders freight_cents|For every active order month (YYYY-MM by order date) count orders and sum freight in cents.
+store|basket_pairs|product_a product_b orders|For every pair of different products purchased together in at least five distinct orders return smaller id first and count shared orders.
+store|employee_customers|employee_id customers orders|For each employee with orders from at least ten distinct customers count distinct customers and orders.

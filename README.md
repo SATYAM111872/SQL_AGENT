@@ -1,6 +1,10 @@
 # SQL Engineering Agent
 
-**Latest improvement** | [Source mapping and paired results](reports/lineage/results.md) | [Offline interactive comparison](reports/lineage/comparison.html)
+**[Custom analytics evaluation](reports/analytics/results.md)** | [Reproduction guide](reports/analytics/method.md)
+
+V9 generated 30 single-model dbt transformations from explicit contracts over Chinook and Northwind. All 30 matched separate SQLite queries across 87 typed columns and 21,289 rows. Mean agent latency was 11.64 seconds. We authored the tasks and reference queries. Generalization to independently authored dbt projects remains open.
+
+**Earlier project reconstruction** | [Source mapping and paired results](reports/lineage/results.md) | [Offline interactive comparison](reports/lineage/comparison.html)
 
 V6 now follows upstream SQL aliases, distinguishes seed refs from declared sources and recognizes partially documented staging models. Preview a local output contract without sending any model requests.
 
