@@ -1,6 +1,6 @@
 # V9 on 30 custom analytics tasks
 
-All 30 generated models matched the separately written SQLite reference queries. The result covers explicit single-model contracts across two database datasets. The tasks and references were authored for this project. An independent evaluation on unfamiliar dbt repositories is still needed.
+All 30 generated models matched the separately written SQLite reference queries. The result covers explicit single-model contracts across two database datasets. The tasks and references were authored for this project. The subsequent [public reconstruction study](../public_models/results.md) measures performance on unfamiliar repositories.
 
 | Input | Scheduled | Attempted | Graded | Exact outputs | Typed columns | Reference rows |
 |---|---:|---:|---:|---:|---:|---:|

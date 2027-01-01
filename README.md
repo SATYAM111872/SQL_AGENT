@@ -1,5 +1,9 @@
 # SQL Engineering Agent
 
+**[Public dbt reconstruction study](reports/public_models/results.md)** | [Method and reproduction](reports/public_models/method.md)
+
+On 30 models from four public repositories, V6 compiled 30, executed 28 and exactly matched seven. The frozen run covered 204 of 295 typed columns. A separate repair experiment recovered one more model. The independent references expose a gap between generating SQL from complete contracts and reconstructing models from partial documentation.
+
 **[Custom analytics evaluation](reports/analytics/results.md)** | [Reproduction guide](reports/analytics/method.md)
 
 V9 generated 30 single-model dbt transformations from explicit contracts over Chinook and Northwind. All 30 matched separate SQLite queries across 87 typed columns and 21,289 rows. Mean agent latency was 11.64 seconds. We authored the tasks and reference queries. Generalization to independently authored dbt projects remains open.

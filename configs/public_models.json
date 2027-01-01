@@ -1,0 +1,595 @@
+{
+  "policy": {
+    "source": {
+      "src/sql_engineering_agent/__init__.py": "e8dcfa67a9c44e06b0880458b9cfebcb0e18919c7818e08e409858ee9f90645f",
+      "src/sql_engineering_agent/agent.py": "892506c7d708f9158641e922376e3c1f15744570403288a582a2d7dd32d8805a",
+      "src/sql_engineering_agent/api.py": "75a62460a8b055de52d4ca8c98b7e7ba197fa47147b08b296a9da480ae539b60",
+      "src/sql_engineering_agent/cli.py": "277e853ad727c65a4bbbc05e07727e4c7af2622d544e9e43fcef85e2ccd2924c",
+      "src/sql_engineering_agent/compat.py": "332aa0c2c77a4831790931288a41e7ca884a2257586eff423699d0648f6d9f2f",
+      "src/sql_engineering_agent/contracts.py": "9a28c1db4ca8ff3c1482653457cd7f83846023fc2d85596feed4214e772e40fa",
+      "src/sql_engineering_agent/dataset.py": "7e65e4160674ed85b104fdcd67618fbc948676ea899f3aa1c77b62703aa0ec97",
+      "src/sql_engineering_agent/dependencies.py": "236684836d14b195d609e8e19acccbca9706f574b46a08df56aa4a355e7adc31",
+      "src/sql_engineering_agent/evaluation.py": "9b763a93b63d84622c130bdc9d18a48d77cb45a7c37501c7f4f36f4f668fc6ba",
+      "src/sql_engineering_agent/evidence.py": "dccfe0601d5508a47ac1e6e74e262ba26a44f213d01c7875215085f3825fe15e",
+      "src/sql_engineering_agent/execution.py": "bca22c2c188c53a62a412b7b03eac0b1b35e1aeeeaf83b53e04ab0bc6f2889b7",
+      "src/sql_engineering_agent/lineage.py": "8356c80dc48ce45334736a1bf605480257c06973f392cd0a75cdbe738ebdc3e0",
+      "src/sql_engineering_agent/metrics.py": "8aa095de63d8c52b96eb4482286ee23d5c0d56f9a9f92d998dd304e8afaa40c7",
+      "src/sql_engineering_agent/provider.py": "d84299186d3a7fbefa4cf58b1ce198ac127dc427ecf9186ff96425639420c7be",
+      "src/sql_engineering_agent/repository.py": "3f9c1b4b7784c2ba6f7bc6e1089ac5e0f1dafbce45944bca9385bfd2c5c8f787",
+      "src/sql_engineering_agent/templates.py": "915986eccc14d23fd311b9f4b3b3fa8c1f7f0f4c0e59c1895db5db5b6a4a23bc",
+      "src/sql_engineering_agent/worker.py": "5275ea6976258833e58b11d007a7b48836453d632f2bf3ae8fefb04ae5626d2d",
+      "requirements.lock": "12740e5171c457c3d7e7e21feb427167c237a13e97f7a60cd3ab64534dd33c7e",
+      "scripts/independent_check.py": "26a9bf39dd800f48fc4a37850c000923761285d5d6b85a96843a5410ff70a926",
+      "scripts/fresh_tasks.py": "89751bbac55a5c906cf177b45182d57cd5935998d23e388129e60777226debd7",
+      "scripts/contract_study.py": "62302dd240e75ac165026ebb6bff98a0ce2e95462da19a7001585e3e0c20d032",
+      "scripts/compare_repair.py": "a72bd6c901811b803bba7b1c8ecbf7abf70dd1e772da34b272f1be92356498db",
+      "scripts/compare_lineage.py": "1a0040d40f322835fe0d78d7a3a672312f882058622e1128ba2014e6e23704f9",
+      "scripts/replay_reconstruction.py": "bf00c0655bb4b759aa91474b92f2da6e75f1ace3fbc5ee38928a6e52deca80e0"
+    },
+    "runner": "32bec9eeee22481f26556cd95fe855a1a9650ee4d3f894183d94964ec4c84e18",
+    "repositories": {
+      "kamilmoses/revops-analytics": "2d2ed5ec4aeb2d629ac6846f520ebbe330d2b9cb",
+      "jkimdatadev/healthcare-claims-dbt": "42d4d2a604ac819e9a953340873d7bb9f0d95022",
+      "FATIMA-FARMAN/fintech-bnpl-analytics": "155409dac269a9e962e7771d5f8b8033ee3d4e96",
+      "nikakarumidze/yt_analytics": "ae2493130cabafb922ab5ce9567e588ba22852c8",
+      "danydegheady08-lang/saas-analytics-dbt": "0a58be6425cfd82b7a4c4480c5c2e0554d325a35"
+    },
+    "variant": "v6",
+    "config": {
+      "model": "gemini-3.1-flash-lite",
+      "project": "shared",
+      "daily": 400,
+      "usd": 3,
+      "per_task": 12,
+      "rpm": 5,
+      "tpm": 200000,
+      "max_input": 36000,
+      "max_output": 8192,
+      "retries": 2,
+      "repairs": 3,
+      "task_seconds": 600,
+      "dbt_seconds": 120,
+      "input_price": 0.25,
+      "output_price": 1.5,
+      "temperature": 0.0
+    }
+  },
+  "cases": [
+    {
+      "repo": "kamilmoses/revops-analytics",
+      "name": "stg_accounts",
+      "deps": [
+        "accounts"
+      ],
+      "path": "models/staging/stg_accounts.sql",
+      "objective_hash": "aad6dda30b56c47c06e9cc7b67812d7233920c321587205710af74e54b0b68cf"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_app__events",
+      "deps": [
+        "raw_app__events",
+        "stg_app__users"
+      ],
+      "path": "models/staging/app/stg_app__events.sql",
+      "objective_hash": "7b8f7c1c4d0d91c144525f364aeea5359de0813ef4440b4ca7efcd71de7dcc9f"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_app__users",
+      "deps": [
+        "raw_app__users"
+      ],
+      "path": "models/staging/app/stg_app__users.sql",
+      "objective_hash": "874051b85f11ed404aeb093a5bdc88b269ae68649aa46c25509e1a53801f3e93"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_app__workspaces",
+      "deps": [
+        "raw_app__workspaces"
+      ],
+      "path": "models/staging/app/stg_app__workspaces.sql",
+      "objective_hash": "d811f5053b3ff5ff147c73da812d2fb71af11e993aff494970629deee595a249"
+    },
+    {
+      "repo": "kamilmoses/revops-analytics",
+      "name": "stg_contacts",
+      "deps": [
+        "contacts"
+      ],
+      "path": "models/staging/stg_contacts.sql",
+      "objective_hash": "ec4c022b2ebea6e6c0ad44e31ac251dd7c98120e895a1d608b4b567ced2f305f"
+    },
+    {
+      "repo": "kamilmoses/revops-analytics",
+      "name": "stg_deals",
+      "deps": [
+        "deals"
+      ],
+      "path": "models/staging/stg_deals.sql",
+      "objective_hash": "9837526c1e748f1f4bf20402695ee9645d0e113f0d7543a91d17cc0de2e27952"
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "name": "stg_dim_category",
+      "deps": [
+        "raw_dim_category"
+      ],
+      "path": "yt_analytics/models/staging/stg_dim_category.sql",
+      "objective_hash": "c1ba174f897bc91933989e32c838311a5a578c875f6d3219f947a038479e14ec"
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "name": "stg_dim_channel",
+      "deps": [
+        "raw_dim_channel"
+      ],
+      "path": "yt_analytics/models/staging/stg_dim_channel.sql",
+      "objective_hash": "d6da7e2eb8fb22e1ff076b47d1b1807024963fc0652f47423e6747af70fdb974"
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "name": "stg_dim_video",
+      "deps": [
+        "raw_dim_video"
+      ],
+      "path": "yt_analytics/models/staging/stg_dim_video.sql",
+      "objective_hash": "19f45906cb32c602572f85ef5461e6234fdcdd2254f6640d2b9abc3c8f1d688d"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "stg_eligibility_segments",
+      "deps": [
+        "raw_eligibility_segments"
+      ],
+      "path": "healthcare_claims_dbt/models/staging/stg_eligibility_segments.sql",
+      "objective_hash": "7bca102cefcce4403e4c53a2b0b562cca6d236aff4c3938dc1a6f91e3e2f7370"
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "name": "stg_fact_daily_video_metrics",
+      "deps": [
+        "raw_fact_daily_video_metrics"
+      ],
+      "path": "yt_analytics/models/staging/stg_fact_daily_video_metrics.sql",
+      "objective_hash": "07d1f3043c5d9067eb5119e322b7638761c69a1ff2bed407a12e9462a1b52312"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_hubspot__companies",
+      "deps": [
+        "industry_mapping",
+        "raw_hubspot__companies"
+      ],
+      "path": "models/staging/hubspot/stg_hubspot__companies.sql",
+      "objective_hash": "91ea179375cfe0d4aa3241b26e421a8329c788929031035bc8f247e95a182589"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_hubspot__deal_stage_history",
+      "deps": [
+        "deal_stages",
+        "raw_hubspot__deal_stage_history"
+      ],
+      "path": "models/staging/hubspot/stg_hubspot__deal_stage_history.sql",
+      "objective_hash": "43546ba72a82d66263784b9bf1a5efe5113e4ea6b7ba09c957933feefdc50c21"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_hubspot__deals",
+      "deps": [
+        "raw_hubspot__deals"
+      ],
+      "path": "models/staging/hubspot/stg_hubspot__deals.sql",
+      "objective_hash": "772ad9e90fa40f871238f9110f4224e3e277e320dc4564d02eca866a1f450437"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "stg_medical_claim_lines",
+      "deps": [
+        "raw_medical_claim_lines"
+      ],
+      "path": "healthcare_claims_dbt/models/staging/stg_medical_claim_lines.sql",
+      "objective_hash": "bc0af3700720526b8cbbe3de5795c9a301f51c777da489c8bc06d012338abd42"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "stg_members",
+      "deps": [
+        "raw_members"
+      ],
+      "path": "healthcare_claims_dbt/models/staging/stg_members.sql",
+      "objective_hash": "60df5227e70fd4e54b2df347223b1467baeb9fe21f59e24e00ec1af56f169ccc"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "stg_plans",
+      "deps": [
+        "raw_plans"
+      ],
+      "path": "healthcare_claims_dbt/models/staging/stg_plans.sql",
+      "objective_hash": "9b92c911c11790f2f7450d2a546cbd0c14bb56f773bea986b9471bd68d63e1d9"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_stripe__customers",
+      "deps": [
+        "raw_stripe__customers"
+      ],
+      "path": "models/staging/stripe/stg_stripe__customers.sql",
+      "objective_hash": "621111508ae7340ba2fb5ef276d7a1d767a04d3b7af82f22fa186370a82321a3"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_stripe__invoice_line_items",
+      "deps": [
+        "raw_stripe__invoice_line_items"
+      ],
+      "path": "models/staging/stripe/stg_stripe__invoice_line_items.sql",
+      "objective_hash": "bd22d676497657fc5a776b2bfd5b5619c744dd1935ab4653742cc95d9278b720"
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "name": "stg_stripe__subscriptions",
+      "deps": [
+        "raw_stripe__subscriptions"
+      ],
+      "path": "models/staging/stripe/stg_stripe__subscriptions.sql",
+      "objective_hash": "abb7855a6b09113ead19ca08fb51ef9b0612ad2c8ab4948116e707f16743193a"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "agg_plan_month_cost",
+      "deps": [
+        "dim_plans",
+        "fct_medical_claim_lines",
+        "fct_member_plan_month"
+      ],
+      "path": "healthcare_claims_dbt/models/marts/agg_plan_month_cost.sql",
+      "objective_hash": "d8f4d0bcb43332f216098a586459f5a0a5ab49989693d22022baf7068b4ab618"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "agg_plan_month_provider_type_claim_volume",
+      "deps": [
+        "dim_plans",
+        "fct_medical_claim_lines",
+        "fct_member_plan_month"
+      ],
+      "path": "healthcare_claims_dbt/models/marts/agg_plan_month_provider_type_claim_volume.sql",
+      "objective_hash": "7e4f89e59d0e4692a711ddc80cc4f0d916ae3aa9db056fa9013a81367233151d"
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "name": "dim_category",
+      "deps": [
+        "stg_dim_category"
+      ],
+      "path": "yt_analytics/models/marts/core/dim_category.sql",
+      "objective_hash": "a70b571acde913b1b6f3c084591d1cb08b2f8c0e6bf8964697f9a4eb363e525c"
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "name": "dim_date",
+      "deps": [
+        "stg_fact_daily_video_metrics"
+      ],
+      "path": "yt_analytics/models/marts/core/dim_date.sql",
+      "objective_hash": "b9272a7a86514c436ec803de23ad844fce76e8dd308a2bea598005abb68382b5"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "dim_members",
+      "deps": [
+        "stg_eligibility_segments",
+        "stg_members"
+      ],
+      "path": "healthcare_claims_dbt/models/marts/dim_members.sql",
+      "objective_hash": "0f6a56dde233af0a56d3d9498471c1ec8c63c90113f89996a39bb2749eb0de65"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "dim_plans",
+      "deps": [
+        "stg_plans"
+      ],
+      "path": "healthcare_claims_dbt/models/marts/dim_plans.sql",
+      "objective_hash": "dbe330cc22b08df32ca20ecfb2ed6fca1fcc65a800daa71e710dc404275479af"
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "name": "dim_video",
+      "deps": [
+        "stg_dim_category",
+        "stg_dim_channel",
+        "stg_dim_video"
+      ],
+      "path": "yt_analytics/models/marts/core/dim_video.sql",
+      "objective_hash": "859209c72278d5afe8ae18f69b119f6bd164e38d6264190d48cc8ad940a675c0"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "fct_medical_claim_lines",
+      "deps": [
+        "int_medical_claim_lines_enriched"
+      ],
+      "path": "healthcare_claims_dbt/models/marts/fct_medical_claim_lines.sql",
+      "objective_hash": "12e42d92f645f428ef47cce267885e1e6d0fcf0e52cfd2fb77a21760494baa5c"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "fct_member_month",
+      "deps": [
+        "fct_member_plan_month"
+      ],
+      "path": "healthcare_claims_dbt/models/marts/fct_member_month.sql",
+      "objective_hash": "66095e3d2acad1400ceff753b322525e0b0bb7621bf4ffd75c1ef4bba90ccefe"
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "name": "fct_member_plan_month",
+      "deps": [
+        "stg_eligibility_segments",
+        "stg_plans"
+      ],
+      "path": "healthcare_claims_dbt/models/marts/fct_member_plan_month.sql",
+      "objective_hash": "eb312b6dc5d8bd5fa33887dbfd0937665d19b8a50833d5eee657ff1f989611ea"
+    }
+  ],
+  "reserve": [
+    "int_app__workspaces_resolved",
+    "int_deals__stage_progress",
+    "int_medical_claim_lines_enriched",
+    "int_stripe__customers_resolved"
+  ],
+  "excluded": {
+    "kamilmoses/revops-analytics": {
+      "mart_arr_by_segment_pivot": "unsupported",
+      "stg_sales_targets": "undocumented",
+      "mart_arr_movement": "undocumented",
+      "mart_arr_trend": "undocumented",
+      "mart_churn": "undocumented",
+      "mart_deal_profile": "undocumented",
+      "mart_first_deals_by_segment": "undocumented",
+      "mart_monthly_pipeline": "undocumented",
+      "mart_revenue": "undocumented",
+      "mart_sales_targets": "undocumented",
+      "mart_top_accounts_by_arr": "undocumented"
+    },
+    "jkimdatadev/healthcare-claims-dbt": {},
+    "FATIMA-FARMAN/fintech-bnpl-analytics": {
+      "int_customer_repayment_behavior": "unsupported",
+      "int_transaction_enriched": "unsupported",
+      "dim_customer": "unsupported",
+      "dim_merchant": "unsupported",
+      "fct_merchant_gmv_daily": "unsupported",
+      "fct_payment_transactions": "unsupported",
+      "fct_repayment_performance": "unsupported",
+      "stg_customers": "unsupported",
+      "stg_merchants": "unsupported",
+      "stg_repayment_schedules": "unsupported",
+      "stg_transactions": "unsupported",
+      "int_merchant_metrics": "unresolved"
+    },
+    "nikakarumidze/yt_analytics": {
+      "dim_channel": "unresolved",
+      "fct_video_daily_metrics": "unresolved",
+      "mart_category_trends": "unresolved",
+      "mart_channel_summary": "unresolved",
+      "mart_video_performance": "unresolved"
+    },
+    "danydegheady08-lang/saas-analytics-dbt": {
+      "int_mrr__customer_months": "unsupported",
+      "int_mrr__movements": "unsupported",
+      "int_product__account_usage_monthly": "unsupported",
+      "dim_accounts": "unsupported",
+      "fct_account_health": "unsupported",
+      "fct_cohort_retention": "unsupported",
+      "fct_deals": "unsupported",
+      "fct_mrr": "unsupported",
+      "metrics_mrr_monthly": "unsupported"
+    }
+  },
+  "inputs": {
+    "data/external/revops-analytics/dbt_project.yml": "b1b727b7e938387d545886cc9b9a527f134da18f77838a9eac43f2e67dd961ea",
+    "data/external/revops-analytics/models/marts/mart_arr_by_segment_pivot.sql": "f287dbf882346f10314e8871ac388f71c2c2af3103240ee0083b98cc9db4b73b",
+    "data/external/revops-analytics/models/marts/mart_arr_movement.sql": "2e81da43c14810325b199621ee18a525664fa2a27b4bd2888e9b634b1a1b1937",
+    "data/external/revops-analytics/models/marts/mart_arr_trend.sql": "c09a46b41d149775685a9434df010c1ca41b2c4d43635453d9a7c590b82f7868",
+    "data/external/revops-analytics/models/marts/mart_churn.sql": "9ab6564239b5a2724ba1a73fe25b0acd6e8f7ad0c30ed76c22c55f99a59f04e3",
+    "data/external/revops-analytics/models/marts/mart_deal_profile.sql": "ca05a2b0b692dcae01187f95767766b9c4f291765e4678ec1712a07b51acb0a8",
+    "data/external/revops-analytics/models/marts/mart_first_deals_by_segment.sql": "d124984785064c623681fe9d59e413006d3ebace926a3f6e246c2a5c06d618a0",
+    "data/external/revops-analytics/models/marts/mart_monthly_pipeline.sql": "52098123ef5ab512679e42ad23d45fd2ebd44a2f3131d7cddca15412b535caca",
+    "data/external/revops-analytics/models/marts/mart_revenue.sql": "e711144cf5086c2f14f3991580d59d9e7c7ab546f54b6ec2666ce5c059dccf0b",
+    "data/external/revops-analytics/models/marts/mart_sales_targets.sql": "c19ce064b5860869c099b80a2db52ed8dd605f655228f9eb0e78a3262659db83",
+    "data/external/revops-analytics/models/marts/mart_top_accounts_by_arr.sql": "749da4951f6fcc2ec7d0fe49f8f37d9e74545eda9a065b58a17162ef845eb81d",
+    "data/external/revops-analytics/models/staging/schema.yml": "c9637bdee61a77e4db93b31c386c9e5c863c7d540a8365da341f96a5cb931b1f",
+    "data/external/revops-analytics/models/staging/stg_accounts.sql": "80522bc710b37d25ae5f502b09fea775730689c32e8308edc0eebafdd7553412",
+    "data/external/revops-analytics/models/staging/stg_contacts.sql": "b8a198116d286b797c90043ff150db557ed6cbb39e7b2650594f9508fcd5fdc0",
+    "data/external/revops-analytics/models/staging/stg_deals.sql": "8ff2a6579e6e5bfa08e0b49662447052c454392859d703da645a22712d6e8b36",
+    "data/external/revops-analytics/models/staging/stg_sales_targets.sql": "803e87a06178601113bc5e41e500a6b92ffb1e9b33489d5c273c23fd7eb3fb11",
+    "data/external/revops-analytics/seeds/accounts.csv": "4b27e498454b5026a962cf6c69c8f9339b6245ca1eaafd17d0d5ffd9e024566a",
+    "data/external/revops-analytics/seeds/contacts.csv": "c065ff041bed61d73b218d9faf15ddc35f3ec4762fbaf2599e074978284461d2",
+    "data/external/revops-analytics/seeds/data_to_unpivot.csv": "694246db1cdeeff988a3e431c01ce47d8dfa5dbe9aa85218b55e057ac125f0f0",
+    "data/external/revops-analytics/seeds/deals.csv": "57614b3f4cdf7a2c8681f76955f8d22a0e141d3595511c49fc21892ab628a1f8",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/analyses/explore_int_claim_eligibility_match.sql": "5f1dfaef927081263bb5774d9900178a2b7ed9fd219f7f4da68e1cc4cd36802a",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/analyses/explore_marts.sql": "13c418ed391328695373aa2a82f6599820c934b9982b44a6a86f891ff9d538a3",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/analyses/explore_raw_medical_claims.sql": "95baedfaa3e364bc6846da3f4c332747aed7899f59a11397f0909c674a11e598",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/analyses/explore_stg_eligibility.sql": "74af6aeca8c5dddd23f8ae709f3b225182a92fb8aa272aa76a94cf164403a173",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/dbt_project.yml": "6359023082ad5aec23b48fbd4212760299f91a5f4201ce5dbfead74f25bbb328",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/intermediate/_int_models.yml": "fbca65c24e4970d3b73a79ee93b5f89121caf6299628e87540e61e525582c2dc",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/intermediate/int_medical_claim_lines_enriched.sql": "351904a786bdeaea364397f27d26cd2346fc0422a790acc9fc3b0111b55ae302",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/marts/_marts_models.yml": "02fca4016b16ec8a308ba972f63e116cc460de01d4b4a8d91b8b3902b5794ec0",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/marts/agg_plan_month_cost.sql": "2309420f9755b9bba0a52eae6e27bcae8de89148aef299a18d77c195361b0333",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/marts/agg_plan_month_provider_type_claim_volume.sql": "327fe4825ad90fd63c5f8da4c1feb233d13f4c7963dd2733ff246a27e26e83a4",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/marts/dim_members.sql": "c945b8927116a188c42ca9a6b4add4a876cdb046bef7d5e67b081cf22c8751e0",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/marts/dim_plans.sql": "ff57c931bd7135c97c6ba1ddc75669d1abca965a3229480aab953b6b66dac21f",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/marts/fct_medical_claim_lines.sql": "4e7a64d9eac85251eeae8a277dbc7d035d91fffa60913284a552913394490ccc",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/marts/fct_member_month.sql": "c4df61615331229a8645c1d2af367b577edd12c254cc87c27f53ece1ebbf8f0d",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/marts/fct_member_plan_month.sql": "cef00c91cc21f0e3684cc006380944604d4b0370b77b15b7b800036c6aa76029",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/staging/_stg_models.yml": "7adefbfe024400d4d81f0c32cf309ecddbb19f1913a8059590d0903da8ba3108",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/staging/stg_eligibility_segments.sql": "51bc26754d54768e78a5705a6a07535706f18094c32d526ca6fd96028189b1ca",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/staging/stg_medical_claim_lines.sql": "f176a5942aa076d28023b23635e2b33f7ff618b58e13e4fd3a4cdc7588a7beb2",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/staging/stg_members.sql": "bada7777a2921414f75dbc00159e8afdc21a9cd2c595c11f3e49ca64728c51bc",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/models/staging/stg_plans.sql": "b6d64a21b062538dd70d5410e0e07987e4852d47853d84a25ce4d9f17ac8a80d",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/seeds/_seeds.yml": "8dec217e3e62c30d16d73ce5fc757d6d17bf5c727640a8f955b7b5549deaae7e",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/seeds/raw_eligibility_segments.csv": "a92fb1037d5a72688c55174e8659fabb88b5fe41b92c07407bb6fe541f7e862b",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/seeds/raw_medical_claim_lines.csv": "4855a7786e5f13fcef0434dc8371686508a29390887b74f5fb4517a2f4a2f38f",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/seeds/raw_members.csv": "ba96b77be3fdf5a97f7b27d46b586f4f861bcbb9372677c19b9b6df5687afabe",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/seeds/raw_plans.csv": "864ef9dcfd04ddfde31c64c2229adcff5cbff11ebdc914dd9a2b6a3eb76df832",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_cost_enrollment_reconciles_to_member_plan_months.sql": "ecc954b16be7fcb401b17a944e756f85d6f8cd60f3c6dd54e2e9dd946fc6bcfb",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_cost_payment_paid_reconciles_to_claims.sql": "72208a1ad5eec9ad8205b8a860ebabb5d8fbd6b6374d12acdf2882ac725ac3fe",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_cost_pmpm_ratios_match_formulas.sql": "b662fee11e0392e150b31e8cd6b59b4f541cb0e8ca299297bbcb95dbdfc60533",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_cost_service_paid_reconciles_to_claims.sql": "71f9658103d276b6074b936545a96d92d5ad219b031dc118e84ad52c67424a23",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_cost_unique_grain.sql": "311391d81c97914fc49e786ea351bfe36a15980db1488d0ffa6aa2a3f405d531",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_provider_type_claim_volume_claim_counts_reconcile_to_claims.sql": "eabdd10a9380261298b2e170565c41b4acef6b457356f027c6dc25d8db518a5b",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_provider_type_claim_volume_enrollment_reconciles_to_agg_plan_month_cost.sql": "2d9a74c6c6ec5433592192b57285d89abf1dd1ee9750fe710a3bba084fe5aedd",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_provider_type_claim_volume_provider_types_complete.sql": "95c60004c4b90bd36f0b692f6cf1c9471c843b76a334e95bd7f698174b6b04e3",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_provider_type_claim_volume_rates_match_formulas.sql": "eecf50334753d57d9a119aa57c11889f853d4f3098e23cadfef18cc6194090dc",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_agg_plan_month_provider_type_claim_volume_unique_grain.sql": "faf4b7ffc4fa700587091e77624738225eaba0f69ded3455cf649eb8633b7f3f",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_dim_members_retains_all_members.sql": "5db6bb25e81f0ef5dcf0928ef92723a0b5a061385b4238e7fef9c4529e767ff6",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_medical_claim_lines_eligibility_consistency.sql": "bf8e49d1cc1c99a6aa49a96cfaa4c8bf38c015f9a2aad74d0c7aa429cf39ca6e",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_medical_claim_lines_financial_reconciliation.sql": "4d78d2be515d1fbc169b1af2cbfd8eaa4d39cc4699e910760f3a1e21f0ebb222",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_medical_claim_lines_service_date_range.sql": "a8a58d8c32f392c7b05bd1fdb3435b3789805a5bd36cc6894e27f39f3b61a285",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_medical_claim_lines_source_reconciliation.sql": "a5f04406fcda10031a7cb58b75dd88fbbf6c6ef858ff8aa76f2de27b0185aec5",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_medical_claim_lines_unique_grain.sql": "c9c88a24ddb2a31e585959148cdcd8d65783d32abb7ce82262ba8d660493c0a7",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_month_exposure_reconciles.sql": "a448ed45618dc820f66d8659bd869332accb532ac3a2259b14ef54197a52ca73",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_month_month_end_columns_populated_when_eligible.sql": "0a1e449c43b7fc84fb23ffdb188c0c0c59822582cbb7400a1c843c51aab9bc27",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_month_month_end_eligibility.sql": "6a7f19f3bae2f312ab4c3e80940fcbeb5295374d228eb68cb6e1b8898642e28e",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_month_month_end_plan_matches_source.sql": "332d86bc1dade0f7d131d107890635bc25b55f3c277473261df8be2eeb179599",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_month_unique_grain.sql": "95498f25918020ed1babbaf3f7294ea178d2e494b6a5493f9ca576264e2112a0",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_plan_month_eligible_days.sql": "a53230dd4e8b260d4800e08a06767dfb222da145e4e37a0f3e03a4414855c007",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_plan_month_last_eligible_date_within_month.sql": "fe07f3f09cb862a5577b895dad6694e91162ad6e455d3a7b74f8cafd504ae697",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_plan_month_member_month_days.sql": "50a1ac0f098930ac2437017488a3fff19087034cec6ee08dd5b1de09a6f158a3",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_fct_member_plan_month_unique_grain.sql": "6b8c18fb2347ff31cfe986f1492776a75767ff2a18339321b8cd26768a795fc4",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_int_medical_claim_lines_enriched_row_count_matches_source.sql": "17252c9ec35d5b75988da91c12e5220f2ca34d7b58337d26f023f5e00e5f01b9",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_int_medical_claim_lines_enriched_unique_grain.sql": "d9c0c2ce441c017e2182424042d5524e217fdbea8ea20e25be73e3d2cfea2f8b",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_eligibility_segments_date_range.sql": "1f0d713d805ae0325abc5850619cbbf9bc81ab551ad98f7805ce8a68e7a8121d",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_eligibility_segments_no_overlap.sql": "787a23d6f596f7663c22e56909cce600d1377159ed3a9f7562a1a3abb8b24c37",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_allowed_amount.sql": "3f8bc14c12571206826a65c1171e570e0f60868f598babd057e7d12359207e25",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_billed_amount.sql": "2b685aa15425c66ccb595c27bcedce7bbf4a7bbc5cd9a433bb7afb53546cbe8f",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_billing_provider_npi.sql": "348c71caf00b442af789d9d15b5dc2921643077d3b38439989a92ed9d4808874",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_member_responsibility_amount.sql": "6df983b9f7c7ecce93cffc4d8c22aaa53e6636eeeed3481485f083c17fad6802",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_paid_amount.sql": "e1e4f04483c760198aba50c3b460d266636325d7b75ac4f818c8b4144b0b1ac7",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_paid_date.sql": "42a27a5b7941fa90038430c94d6e0a4e1eb76411b85cabe03a168757ce220c5f",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_place_of_service_code.sql": "257f39931608bf4ab9e6edd674e5d92e030e0f29a3c26d6e7db0ac2bccb41a65",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_procedure_code.sql": "4b249d3619147994435146821ef6f1e9041e4d811e77a2ec08ea845efe974bef",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_procedure_modifier.sql": "99a7d86c195ad05d65d26f20fb981b1ccde80ffa212e5f8472ecf03877a32bfa",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_received_date.sql": "958ab023af0297324fca16a36328d4d77a3bde594bb50b4f5825e71a09dd0e1f",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_rendering_provider_npi.sql": "19b1e48872a7c801e941620349160e1c7b561554486515be5289e6e3ba7c4529",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_revenue_code.sql": "ac3c8214e0dda074fa48a9bd86a3d7d826adead8149a3dd7f28b20a2d7bce8b8",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_service_to_date.sql": "87db9a0eba33cd89e8219c7a7a7b1fc9cecded5540c3ca2b06a47035d61b7c37",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_unique_grain.sql": "c23d3b6ca62a96cc88bfa1f3d442e6395cdf683329c40c336a82d9f3b61ac720",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_medical_claim_lines_units.sql": "3091ed226f7dca080d58f35610e767b36d564d286bb2eff75ee0cda7474b2398",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_plans_brand_code_name_one_to_one.sql": "aeddc678aaed2cd0077215ff3387d14f51812d8f068a2ac3bbccc2258760d97e",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_plans_brand_single_state.sql": "137488f49b85a11fcaff9ce5efdfd56c70071222ee40a138237b72b7b0a11b1f",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_plans_date_range.sql": "c33b8f1c41e76b8acf4663d09964c7b52122f99ebe45ac906a827b160db186d5",
+    "data/external/healthcare-claims-dbt/healthcare_claims_dbt/tests/assert_stg_plans_natural_key_unique.sql": "8f7f1b196430471c80c9028d0012557d2bf4a919f42dfb6457585b1bcf5fdd7d",
+    "data/external/fintech-bnpl-analytics/dbt_project.yml": "ba7774b637c2063fa41915c097f8909df0d0cdafbcb60beb868b4a1d98fc0453",
+    "data/external/fintech-bnpl-analytics/models/intermediate/int_customer_repayment_behavior.sql": "d7231483f37af240ddc8aaba5ccb4768884a371448cd9a0c822481a0322647c8",
+    "data/external/fintech-bnpl-analytics/models/intermediate/int_merchant_metrics.sql": "ed0c8156716f3796585023565161618223587a11b8681e05f8d1dc4cb03beee4",
+    "data/external/fintech-bnpl-analytics/models/intermediate/int_transaction_enriched.sql": "5decdc36cd3b5eeb5a64d0a343a63f274f1850a1abe8e8f0593e980c947653cc",
+    "data/external/fintech-bnpl-analytics/models/marts/dim_customer.sql": "a5ef2de28ce41f5937af161facab8343a78a6c987026724591116a69b7aa3a65",
+    "data/external/fintech-bnpl-analytics/models/marts/dim_merchant.sql": "6c1b63c10be6ec34a23b1531da5dcc260cc351f85839f818c7fdf7b15f1026d7",
+    "data/external/fintech-bnpl-analytics/models/marts/fct_merchant_gmv_daily.sql": "d727e01d947c7226c69f59aa17f15fd3a31f618f6c13e401770bf02ad48a09c3",
+    "data/external/fintech-bnpl-analytics/models/marts/fct_payment_transactions.sql": "fe8f9ccadb0369ff1382ad344ef856968923beaa47255ff59703a3bf1b50fa0c",
+    "data/external/fintech-bnpl-analytics/models/marts/fct_repayment_performance.sql": "cedd01313f0fcefb38d4ebe32a2fee9da1567441711d9cad12fed75488d20935",
+    "data/external/fintech-bnpl-analytics/models/marts/schema.yml": "de458d47daaea8e7d25e2f24c26809107598d4e9e9586006b7598ba3f42380e0",
+    "data/external/fintech-bnpl-analytics/models/staging/schema.yml": "cc717cd17d84435151171ef2a01ac112f6af07cab30b4bfb877c9a76e4ca07ec",
+    "data/external/fintech-bnpl-analytics/models/staging/stg_customers.sql": "f61b7346605dd175d314611014faa049fecd03ed09b2581cfe1bdd0ede8db508",
+    "data/external/fintech-bnpl-analytics/models/staging/stg_merchants.sql": "39a54a54abc63b3840d760be6d8a600ab679c622e2fd93834d89600d4b01002b",
+    "data/external/fintech-bnpl-analytics/models/staging/stg_repayment_schedules.sql": "e92992b2ca2bc70e50f32433f4647d34e1b1048e7e78c3f351e233b7c2bc0050",
+    "data/external/fintech-bnpl-analytics/models/staging/stg_transactions.sql": "0b7616742eb505a6ea57e26e9997197183e8526f96128600a9a1718999d369b9",
+    "data/external/fintech-bnpl-analytics/package-lock.yml": "571f419ab8deb7b7e8a6aa5746fed40598beed64f048c7e8277bad3c73730b0e",
+    "data/external/fintech-bnpl-analytics/packages.yml": "0d34c7f7413ccb537e631168372241fe7814003eba9da56b1f06b328d0f958a9",
+    "data/external/fintech-bnpl-analytics/seeds/customers_sample.csv": "043a6fb005ca6bce301fa7bbe447647b8a2f31db9354982c2125dd0ffad13593",
+    "data/external/fintech-bnpl-analytics/seeds/merchants_sample.csv": "19b260ea9abcda6a634dcf29f440bb3d81634cb2cc7a456d2f9489ef13446368",
+    "data/external/fintech-bnpl-analytics/seeds/repayment_schedules_sample.csv": "2c21f04ca0390fef9d96c44797668b2541145ffa1a0661b3db3f02b066bec339",
+    "data/external/fintech-bnpl-analytics/seeds/transactions_sample.csv": "72db0d5d1d7208665aae574d5af05737e87893d8346a1bd7845844fcbe0dd30b",
+    "data/external/yt_analytics/.github/workflows/ci.yml": "d4dce33c878406a376f68ee557ef52e93ffc71b28e862fdea0b4c53c08ef4a6c",
+    "data/external/yt_analytics/yt_analytics/data/raw/raw_dim_category.csv": "fa848a71a0d1c4fc4597c108609fb84663e4463ed4a1139569bafe9fd1fb236f",
+    "data/external/yt_analytics/yt_analytics/data/raw/raw_dim_channel.csv": "3d8c650df49422a7ba50ef0eff4fd9b966833ccc264359dea1e172ad652c9fcd",
+    "data/external/yt_analytics/yt_analytics/data/raw/raw_dim_video.csv": "17782fbce33e35abcca95dc5bd7e7f2af5508b1e919736098edb07522b3c66d2",
+    "data/external/yt_analytics/yt_analytics/data/raw/raw_fact_daily_video_metrics.csv": "3dbb48dafbd4d8b873b80f818e06a62d8442bc72d01027bf5b4f6da02c29bb17",
+    "data/external/yt_analytics/yt_analytics/dbt_project.yml": "07c4c45cda0f3c7536fd13d6533815b2edad55196f84c14b258ad151c441f61c",
+    "data/external/yt_analytics/yt_analytics/models/exposures.yml": "6366783145551a9808b3510ab53d0acebc29fdaf2c94192918f4422fe4646837",
+    "data/external/yt_analytics/yt_analytics/models/marts/core/_core.yml": "8e40dbaebe4a5fc37211cedea1988b2e432e737e7783f57377f6685dd58a7e2c",
+    "data/external/yt_analytics/yt_analytics/models/marts/core/dim_category.sql": "e2899af5466fd74c8d492d7e0e9493559377052a69bf57cf11eb84d9a9472098",
+    "data/external/yt_analytics/yt_analytics/models/marts/core/dim_channel.sql": "e6aa0080b75c96d812c609754974af48b9b075231b77022984d508a98d2e470c",
+    "data/external/yt_analytics/yt_analytics/models/marts/core/dim_date.sql": "72e17af04cc1558c62efaf8ae35ab41f14a0e45f3183d6d96816918fba1ceea7",
+    "data/external/yt_analytics/yt_analytics/models/marts/core/dim_video.sql": "adadb41c002f7bad792b0b3d7b1b232d15e9657cd553f8a442575c9124d6eb1b",
+    "data/external/yt_analytics/yt_analytics/models/marts/core/fct_video_daily_metrics.sql": "adacc57fc241ef4556bb6ec22a18a5f6e41f28d7845dc60db32706d699a89887",
+    "data/external/yt_analytics/yt_analytics/models/marts/reporting/_reporting.yml": "0854a01839ff743d23f2d6113d8ca81159133ccb6fd77d763a5c92d7a5386629",
+    "data/external/yt_analytics/yt_analytics/models/marts/reporting/mart_category_trends.sql": "ebdd5cecb793b2cecafd94acdd52aa6bb94066f2d6a9f696a284dee3f74f8adc",
+    "data/external/yt_analytics/yt_analytics/models/marts/reporting/mart_channel_summary.sql": "b78a6663fa582a5081e31a96b600850cf9ca994a22a106dc9e54dea2a2c29a99",
+    "data/external/yt_analytics/yt_analytics/models/marts/reporting/mart_video_performance.sql": "f748d751c0f78997abf04becd77af9427d3d17e9d92fe6e1c1c0f228510a464f",
+    "data/external/yt_analytics/yt_analytics/models/staging/_sources.yml": "51c7f591be0cdbf752903695a5ba342e0b1c8c9ca95c34675d507fd038e0aa4e",
+    "data/external/yt_analytics/yt_analytics/models/staging/_staging.yml": "1467905f88e18357ed0bdd0e84d2ad27137eb305ddcb8a08ce9c0889efa8299e",
+    "data/external/yt_analytics/yt_analytics/models/staging/stg_dim_category.sql": "f5cdb09d360af1889e2d6e4712726c240a3f36af392bdee17a1c2c0a0e355005",
+    "data/external/yt_analytics/yt_analytics/models/staging/stg_dim_channel.sql": "7a811672b18d1f5d09fd6082553de51d587d46aa24e18adf544a844cee39a204",
+    "data/external/yt_analytics/yt_analytics/models/staging/stg_dim_video.sql": "e146c50d498037feef40bc139e303412720f14e272ce3244f8822d3104297701",
+    "data/external/yt_analytics/yt_analytics/models/staging/stg_fact_daily_video_metrics.sql": "802f1ca8d2608f5c9df85f8d6a79e6df24c082ca43e1b6ecc1b58944d37fd08a",
+    "data/external/yt_analytics/yt_analytics/package-lock.yml": "80f97901b9299f3c80a8646b8fb0ccaad741a7e11f10c19e1c6511d344042286",
+    "data/external/yt_analytics/yt_analytics/packages.yml": "2d3e094bce65802c49a2982c28284b2ce6b17811f2ff5733f6ccb5b1adb5223e",
+    "data/external/yt_analytics/yt_analytics/profiles.yml": "e71677c1233b63d7490a06d61ec73a541411b08468644df429dc5230149f9459",
+    "data/external/yt_analytics/yt_analytics/snapshots/snapshots.yml": "5c248890f88d17a3ac0990034a7bf6ec9f2697ac00409263534ea9165c8f634b",
+    "data/external/yt_analytics/yt_analytics/tests/assert_ctr_is_impression_weighted.sql": "c950e85cc5ec1b56879b7193bbf794aee57355b0b22aa790bc1ab6f4e699e75d",
+    "data/external/yt_analytics/yt_analytics/tests/assert_marts_reconcile_to_fact.sql": "e3e0af5d525d7a7eb9d1879a6cbdc9983dd6c656839b7f66896025b8427f5628",
+    "data/external/saas-analytics-dbt/.github/workflows/ci.yml": "0537e57a13ba4aec07307ae3403972f7f2fc63efa34fd38ab0a14e5907e36b17",
+    "data/external/saas-analytics-dbt/analyses/01_mrr_growth_last_12_months.sql": "ce833679c382e2193fecd3d43cd4cac1315ff0d8babbf0c76b503f3f78f0c86f",
+    "data/external/saas-analytics-dbt/analyses/02_acquisition_channel_quality.sql": "e9c14d2a7c079eafe2f68f8d9eb55f17e226eaa9f7d902e053a0afd5951220b2",
+    "data/external/saas-analytics-dbt/analyses/03_pipeline_stage_conversion.sql": "d3461379bd8439173434ab315b3be20f27e524dca3cb317c3cc56d51587971cc",
+    "data/external/saas-analytics-dbt/analyses/04_cohort_retention_by_quarter.sql": "cc81d6bfa0011b4e22b0c5289b520764917c228cca9de08a9351161c18ef4206",
+    "data/external/saas-analytics-dbt/analyses/05_usage_drop_churn_backtest.sql": "ff9bfc4069937b9af96984d1b701e10acd0f2325ca7550bb9b29b3b2e675c892",
+    "data/external/saas-analytics-dbt/analyses/06_accounts_to_call_this_week.sql": "b0f0fd452d1e06a459b57047109f1c0973cb04ab6406ae6bd3a88e0b78f4a1a3",
+    "data/external/saas-analytics-dbt/analyses/07_sales_cycle_by_company_size.sql": "630ede4fad45364cb0dac222511830ada7ee269981ee198594d1d3e9173edaaa",
+    "data/external/saas-analytics-dbt/dbt_project.yml": "44d6fbc09210213cb41826a505c30ae069da8a25d1e8e172e9dde8d1956d67c6",
+    "data/external/saas-analytics-dbt/macros/generate_schema_name.sql": "d4380aacac8996769aa7a08782556fdd88e039195841923936f51c4097d955cc",
+    "data/external/saas-analytics-dbt/macros/helpers.sql": "d0938ae8aba9aa38fbbc8e57127ad341dd53c312d551bc3d9d5c6967a536c914",
+    "data/external/saas-analytics-dbt/macros/month_spine.sql": "ba28f33989c8dfbb7a3430baa4257c28ea4ae70d1b960883e1302336ca9b1566",
+    "data/external/saas-analytics-dbt/models/intermediate/_intermediate__models.yml": "21a75a8ddff5ddceb8a99318bb0d990dc00dfb98fca92c79c0d0376ff9ba96f8",
+    "data/external/saas-analytics-dbt/models/intermediate/int_app__workspaces_resolved.sql": "2e81cdaf44849a49164874af114efd500dfb127274dc9ac5b8833b77b347a184",
+    "data/external/saas-analytics-dbt/models/intermediate/int_deals__stage_progress.sql": "ce0e5ed89cf61612b9f8df895ebd22493a8bcff680943775e245e4b7a4421a9b",
+    "data/external/saas-analytics-dbt/models/intermediate/int_mrr__customer_months.sql": "446ca38763e20ca425f0b45e72f568d968d9168aef3dbd5454566ca5e1660745",
+    "data/external/saas-analytics-dbt/models/intermediate/int_mrr__movements.sql": "489169c8b94b3acc70d31af6c98c77a31c86e71c1b834f7164ccbba4db2762dd",
+    "data/external/saas-analytics-dbt/models/intermediate/int_product__account_usage_monthly.sql": "f3dd3ed581a6e70e373dba6122dc239e9810fbda3f10247f40f5ee0bdccbb511",
+    "data/external/saas-analytics-dbt/models/intermediate/int_stripe__customers_resolved.sql": "9979dd66f61499b201cdbf31fad85701ee2b4bdab403905e7e28eb6cc8b6491e",
+    "data/external/saas-analytics-dbt/models/marts/_marts__models.yml": "5c86efcdab49dde9ae827bdfa62802b75749f98e469a7d66d7c817b2ff2724eb",
+    "data/external/saas-analytics-dbt/models/marts/dim_accounts.sql": "b94ba4e8be77f9ee62b10492e9e81d49635ef7cb82121c21c3620a37d658701d",
+    "data/external/saas-analytics-dbt/models/marts/fct_account_health.sql": "1e616425f59cd27c46a92ffa4cd33d6a26a5128b1672ad0732035701c6507f72",
+    "data/external/saas-analytics-dbt/models/marts/fct_cohort_retention.sql": "fc514d37b813ce10eff8a857d8c2dc9d0036fee6db3e89dd4107c7fd5b5e9cef",
+    "data/external/saas-analytics-dbt/models/marts/fct_deals.sql": "5f32b106ba5a80c2c10d5f6260c4d6c8d7a64b2afa52dc889cd0e62a562bddb5",
+    "data/external/saas-analytics-dbt/models/marts/fct_mrr.sql": "38ff2e0d7306bccaaf5f4429cca2812e231a212e9e766448f6094b9e81e8a53f",
+    "data/external/saas-analytics-dbt/models/marts/metrics_mrr_monthly.sql": "f438788894e4e863c53af6394e55e7f80eeed56168a7a3038948000ea36a10d4",
+    "data/external/saas-analytics-dbt/models/staging/app/_app__models.yml": "63e98d6088d0d546f7287582850747a8e228a0c66159ea0e2bd873101d1cb618",
+    "data/external/saas-analytics-dbt/models/staging/app/stg_app__events.sql": "a14988d04b570af9be8c1a319a3636e10c982496bcae42540189226d04a75616",
+    "data/external/saas-analytics-dbt/models/staging/app/stg_app__users.sql": "a4a79d667bd4a07f4533e9f2d3cd763dfaf7c6aa1d7afcd3c0ef32a15605ec25",
+    "data/external/saas-analytics-dbt/models/staging/app/stg_app__workspaces.sql": "bae52f5642ccc40e4b40c921edd3d7f41504561cfeac96299da582aa317296da",
+    "data/external/saas-analytics-dbt/models/staging/hubspot/_hubspot__models.yml": "2425a55c98214913e9c9f52d1f9e900b2f6604bf594d4a091065b3d295507953",
+    "data/external/saas-analytics-dbt/models/staging/hubspot/stg_hubspot__companies.sql": "87664f07149de462afffe3bdad29025361d2c51d2735d97e49bb1ec86fc57513",
+    "data/external/saas-analytics-dbt/models/staging/hubspot/stg_hubspot__deal_stage_history.sql": "fc494ff3de98d60ad51f90b3505845ae70a1cc04f2e0ee007245acef5a55da1e",
+    "data/external/saas-analytics-dbt/models/staging/hubspot/stg_hubspot__deals.sql": "1a75102c567208a6a32b46cb59e434528a9a6bf93de9c5910e22f390c185cd65",
+    "data/external/saas-analytics-dbt/models/staging/stripe/_stripe__models.yml": "40b84cbd205ddb4c8491c3222ae0eafd1300460806534483a19986f9c7e0ece8",
+    "data/external/saas-analytics-dbt/models/staging/stripe/stg_stripe__customers.sql": "28689cb3619432401bb7caf068758f0803c9816ad461bc468d9c2dd6ee933b79",
+    "data/external/saas-analytics-dbt/models/staging/stripe/stg_stripe__invoice_line_items.sql": "7001bb75861fc068d72a1016534f80feece26b31b2a6f69053983c4507b991ec",
+    "data/external/saas-analytics-dbt/models/staging/stripe/stg_stripe__subscriptions.sql": "f8ce2ec4f1fda73355f77d3779ac388d21dcb1107df80234c1a314f46aa58136",
+    "data/external/saas-analytics-dbt/profiles.yml": "0865db0e9c7a06420568f5e1c75f17025f79d27adcbed34739a8f53dc489fd2f",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_app__events.csv": "4713638387987e89b70f78a0765af297c0541544c5971b7ffaa1e497ba2a734d",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_app__users.csv": "2e490839fb57a8768f75b6246e69d8c6709e97384c8d6f015a618170a91ce7ad",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_app__workspaces.csv": "8651899fd1da88913fd90f8d3cb06fd273ec9b695566e6117d3fc13d368295df",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_hubspot__companies.csv": "df6438e11292930864a8bf58c42df9aaed91ec6338e08c5fcc539eb22939ffc9",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_hubspot__deal_stage_history.csv": "409bb35435f530e5fb7fa028aa02231d6c424d94175d732acd36a68ac1c2684d",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_hubspot__deals.csv": "5de9d3f9d6278c346d32c2619a8067cb9f6f61acbe9760a5391268068584ca91",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_stripe__customers.csv": "baa632a1eac0dca497825d8948144f0c2c96a0766791ff330b5d754a6c0ae2f6",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_stripe__invoice_line_items.csv": "926ebb7bcdd441d30031e110cad44bdd16b723e5144bc5986988f1ac13e38980",
+    "data/external/saas-analytics-dbt/seeds/raw/raw_stripe__subscriptions.csv": "dfbb61c830eb145b7d41942de7582802ab1ea87a211fcfea481da676931ddf40",
+    "data/external/saas-analytics-dbt/seeds/reference/deal_stages.csv": "a97d40d17581b3f1c6c58c5ea7b5f07f4b42627e77daa80f94318213c9b568cf",
+    "data/external/saas-analytics-dbt/seeds/reference/industry_mapping.csv": "477642a3b7c8109bec7f7fb2fcf8594894a25c1d051fcda8cdf8a1402b5304e5",
+    "data/external/saas-analytics-dbt/tests/assert_current_mrr_matches_dim_accounts.sql": "0d62be9b47caed26381bab0e45af434d6129b81c32722426e7001c664c791cde",
+    "data/external/saas-analytics-dbt/tests/assert_mrr_ties_to_invoices.sql": "f9897bc5640516bc091013595e6b3ba82b313b382d52160b261ce47cb2287874",
+    "data/external/saas-analytics-dbt/tests/assert_mrr_waterfall_reconciles.sql": "bf7f82b393ebfad5869960d3361105eb6358cd54b97175a8e5bfc1d4bc604496",
+    "data/external/saas-analytics-dbt/tests/assert_won_deals_have_billing.sql": "5dff5cd58ee661ae4e1147ad948c04c14139e1c42e8e666262aa4f074abfefb3",
+    "data/external/saas-analytics-dbt/tests/generic/expression_is_true.sql": "10f354a273e1c28a18e2c9e46ee15d9e647924d028a975796a0325e99d0da31a",
+    "data/external/saas-analytics-dbt/tests/generic/unique_combination_of_columns.sql": "8c7635aa205d9159e3f41fa91a6e0cea75899b7a4e8427236686d7ad9be35b0f"
+  }
+}
