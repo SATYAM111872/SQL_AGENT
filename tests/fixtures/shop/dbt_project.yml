@@ -1,0 +1,6 @@
+name: shop
+version: '1.0'
+profile: shop
+config-version: 2
+models:
+  +materialized: table

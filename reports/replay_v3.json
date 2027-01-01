@@ -1,0 +1,270 @@
+[
+  {
+    "task": "activity001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "unsafe"
+  },
+  {
+    "task": "airbnb001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": false,
+    "category": "compile"
+  },
+  {
+    "task": "airbnb002",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": false,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "airport001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "unsafe"
+  },
+  {
+    "task": "app_reporting001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "app_reporting002",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "apple_store001",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "asana001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "atp_tour001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": false,
+    "category": "compile"
+  },
+  {
+    "task": "divvy001",
+    "original": "compile",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "greenhouse001",
+    "original": "incorrect_ref",
+    "original_stage": 1,
+    "static_pass": false,
+    "compile": null,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "hive001",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "hubspot001",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "intercom001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "jira001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "unsafe"
+  },
+  {
+    "task": "mrr001",
+    "original": "compile",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "mrr002",
+    "original": "compile",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "nba001",
+    "original": "incorrect_ref",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "quickbooks001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "unsafe"
+  },
+  {
+    "task": "quickbooks002",
+    "original": "compile",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "quickbooks003",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "recharge001",
+    "original": "incorrect_ref",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "recharge002",
+    "original": "incorrect_ref",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "retail001",
+    "original": "compile",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "scd001",
+    "original": "compile",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "shopify001",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "shopify002",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "shopify_holistic_reporting001",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "social_media001",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": false,
+    "compile": null,
+    "category": "incorrect_ref"
+  },
+  {
+    "task": "twilio001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "workday001",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "workday002",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "xero001",
+    "original": "compile",
+    "original_stage": 1,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "xero_new001",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "xero_new002",
+    "original": "unsafe",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": true
+  },
+  {
+    "task": "zuora001",
+    "original": "incorrect_ref",
+    "original_stage": 0,
+    "static_pass": true,
+    "compile": false,
+    "category": "incorrect_ref"
+  }
+]

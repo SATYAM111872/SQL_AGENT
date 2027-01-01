@@ -1,0 +1,38 @@
+[
+  {
+    "task": "f1001",
+    "staged": true,
+    "model_count": 48,
+    "bindings": 14,
+    "unresolved_outputs": [
+      "finishes_by_driver"
+    ],
+    "parse": false
+  },
+  {
+    "task": "f1002",
+    "staged": true,
+    "model_count": 44,
+    "bindings": 14,
+    "unresolved_outputs": [],
+    "parse": true
+  },
+  {
+    "task": "f1003",
+    "staged": true,
+    "model_count": 48,
+    "bindings": 14,
+    "unresolved_outputs": [
+      "stg_f1_dataset__drivers"
+    ],
+    "parse": false
+  },
+  {
+    "task": "synthea001",
+    "staged": true,
+    "model_count": 91,
+    "bindings": 0,
+    "unresolved_outputs": [],
+    "parse": true
+  }
+]

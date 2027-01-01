@@ -1,0 +1,94 @@
+[
+  {
+    "task": "divvy001",
+    "prediction_identical": true,
+    "saved": 1,
+    "unchanged_control": 1,
+    "empty_control": 0,
+    "comparisons": [
+      {
+        "full_schema_match": true,
+        "selected_names_present": true,
+        "selected_types_match": true,
+        "selected_row_bag_match": true
+      },
+      {
+        "full_schema_match": true,
+        "selected_names_present": true,
+        "selected_types_match": true,
+        "selected_row_bag_match": true
+      }
+    ],
+    "original_equals_expected_file": true
+  },
+  {
+    "task": "mrr001",
+    "prediction_identical": true,
+    "saved": 1,
+    "unchanged_control": 1,
+    "empty_control": 0,
+    "comparisons": [
+      {
+        "full_schema_match": true,
+        "selected_names_present": true,
+        "selected_types_match": true,
+        "selected_row_bag_match": true
+      }
+    ],
+    "original_equals_expected_file": false
+  },
+  {
+    "task": "mrr002",
+    "prediction_identical": true,
+    "saved": 1,
+    "unchanged_control": 1,
+    "empty_control": 0,
+    "comparisons": [
+      {
+        "full_schema_match": false,
+        "selected_names_present": true,
+        "selected_types_match": false,
+        "selected_row_bag_match": true
+      }
+    ],
+    "original_equals_expected_file": false
+  },
+  {
+    "task": "retail001",
+    "prediction_identical": true,
+    "saved": 1,
+    "unchanged_control": 1,
+    "empty_control": 0,
+    "comparisons": [
+      {
+        "full_schema_match": true,
+        "selected_names_present": true,
+        "selected_types_match": true,
+        "selected_row_bag_match": true
+      }
+    ],
+    "original_equals_expected_file": false
+  },
+  {
+    "task": "quickbooks003",
+    "prediction_identical": true,
+    "saved": 1,
+    "unchanged_control": 1,
+    "empty_control": 0,
+    "comparisons": [
+      {
+        "full_schema_match": true,
+        "selected_names_present": true,
+        "selected_types_match": true,
+        "selected_row_bag_match": true
+      },
+      {
+        "full_schema_match": true,
+        "selected_names_present": true,
+        "selected_types_match": true,
+        "selected_row_bag_match": true
+      }
+    ],
+    "original_equals_expected_file": false
+  }
+]

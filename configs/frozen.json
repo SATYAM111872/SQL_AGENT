@@ -1,0 +1,36 @@
+{
+  "variant": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "config": {
+    "model": "gemini-3.1-flash-lite",
+    "project": "shared",
+    "daily": 400,
+    "usd": 3,
+    "per_task": 12,
+    "rpm": 5,
+    "tpm": 200000,
+    "max_input": 36000,
+    "max_output": 8192,
+    "retries": 2,
+    "repairs": 3,
+    "task_seconds": 600,
+    "dbt_seconds": 120,
+    "input_price": 0.25,
+    "output_price": 1.5,
+    "temperature": 0.0
+  },
+  "revision": "cafb867313aab4e674652054198f383cf4018943",
+  "seed": 42,
+  "assets": {
+    "source": "Harbor mirror",
+    "revision": "cc72faa1c6953761b46ed65500f6d7c2d0605e16"
+  },
+  "selection_runs": [
+    "9cd1927180e2",
+    "8a8e809b5470",
+    "f94e2d5da335",
+    "25dd1bce8e19",
+    "71f8a1c1d4f8"
+  ],
+  "system_sha256": "5f6a13c93bc981eb44da184de4fae716dda0039e540eb1ff733c9e6563a08601"
+}

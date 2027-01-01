@@ -1,0 +1,152 @@
+[
+  {
+    "run_id": "04b7aa226714",
+    "variant": "v2",
+    "split": "dev",
+    "ids": [
+      "biketheft001",
+      "lever001",
+      "maturity001",
+      "analytics_engineering001",
+      "inzight001",
+      "salesforce001",
+      "google_play001",
+      "google_play002",
+      "sap001"
+    ],
+    "config": {
+      "model": "gemini-3.1-flash-lite",
+      "project": "shared",
+      "daily": 400,
+      "usd": 3,
+      "per_task": 12,
+      "rpm": 5,
+      "tpm": 200000,
+      "max_input": 36000,
+      "max_output": 8192,
+      "retries": 2,
+      "repairs": 3,
+      "task_seconds": 600,
+      "dbt_seconds": 120,
+      "input_price": 0.25,
+      "output_price": 1.5,
+      "temperature": 0.0
+    },
+    "revision": "cafb867313aab4e674652054198f383cf4018943",
+    "pipeline_revision": "dependency-index-v2",
+    "seed": 42,
+    "started": "2026-12-31T11:27:34.584541+00:00",
+    "demo": false,
+    "ended": "2026-12-31T11:31:47.164832+00:00",
+    "model": "gemini-3.1-flash-lite",
+    "assets": {
+      "source": "Harbor mirror",
+      "revision": "cc72faa1c6953761b46ed65500f6d7c2d0605e16"
+    },
+    "metrics": {
+      "scheduled": 9,
+      "attempted": 8,
+      "completed": 8,
+      "scored": 8,
+      "correct": 2,
+      "incorrect": 6,
+      "accuracy": 0.25,
+      "confirmed": 1,
+      "confirmed_per_attempt": 0.125,
+      "confirmed_tasks": [
+        "maturity001"
+      ],
+      "attribution_pending": [],
+      "credited_unchanged": [
+        "salesforce001"
+      ],
+      "credited_changed": [
+        "maturity001"
+      ],
+      "credited_with_checks": 1,
+      "interval95": [
+        0.07147768885802763,
+        0.5907301208974108
+      ],
+      "completion": 0.8888888888888888,
+      "crash_rate": 0.0,
+      "check_pass": 0.125,
+      "first_static_patch": 0.75,
+      "daily_budget_fraction": 0.0525,
+      "scored_coverage": 0.8888888888888888,
+      "credited_per_attempt": 0.25,
+      "mean_context_tokens": 6293.5,
+      "category": {
+        "DBT": 0.25
+      },
+      "first_pass": 0.125,
+      "first_compile": 0.6666666666666666,
+      "compile": 0.7142857142857143,
+      "execution": 0.6,
+      "tests": 0.3333333333333333,
+      "repair_recovery": 0.0,
+      "early_stop": 0.75,
+      "repeated": 0.625,
+      "timeout": 0.0,
+      "budget_exhaustion": 0.0,
+      "invalid_patch": 0.2857142857142857,
+      "unsafe_rejections": 1,
+      "tool_error_rate": 0.20202020202020202,
+      "interventions": 0,
+      "recovery_after_verification": null,
+      "requests": 21,
+      "failed_requests": 0,
+      "rate_limits": 0,
+      "retry_success": null,
+      "cache_hit_rate": 0.0,
+      "input": 167747,
+      "output": 13340,
+      "tokens": 181087,
+      "estimated_usd": 0.06194675,
+      "usd_per_correct": 0.030973375,
+      "p90": 54.332300000000394,
+      "p95": 55.43165000000154,
+      "median": 31.64850000000297,
+      "maximum": 56.53100000000268,
+      "routes": {
+        "direct": 8
+      },
+      "failures": {
+        "missing_database": 1,
+        "repeated_failure": 5,
+        "missing_column": 1,
+        "unsafe": 1
+      },
+      "repository": {
+        "analytics_engineering": 0,
+        "biketheft": null,
+        "google_play": 0,
+        "inzight": 0,
+        "lever": 0,
+        "maturity": 1,
+        "salesforce": 1,
+        "sap": 0
+      },
+      "resume_completion": null,
+      "mean_steps": 38.0,
+      "mean_modified": 2.125,
+      "mean_lines": 69.0,
+      "mean_tools": 12.375,
+      "mean_repairs": 1.625,
+      "mean_calls": 2.625,
+      "mean_usd": 0.00774334375,
+      "mean_seconds": 31.566249999999854,
+      "mean_schema_seconds": 0.13074999999844295,
+      "mean_schema_calls": 2.625,
+      "mean_inspection_seconds": 1.2015000000010332,
+      "mean_tool_seconds": 17.775375000001077,
+      "mean_llm_seconds": 6.214625000002343,
+      "mean_dbt_seconds": 14.331999999996697,
+      "mean_retry_seconds": 0.0,
+      "missing_column_rate": 0.375,
+      "missing_table_rate": 0.125,
+      "syntax_rate": 0.25,
+      "type_rate": 0.0
+    }
+  }
+]

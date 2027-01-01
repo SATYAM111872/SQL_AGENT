@@ -1,0 +1,36 @@
+{
+  "2a04056bebd4 to 02b2bef39265": {
+    "score": {
+      "n": 8,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 8,
+      "fixed": [
+        "lever001"
+      ],
+      "broken": [],
+      "delta": 0.125,
+      "exact_p": 1
+    },
+    "confirmed_completion": {
+      "n": 8,
+      "fixed": [
+        "lever001"
+      ],
+      "broken": [],
+      "delta": 0.125,
+      "exact_p": 1
+    },
+    "independently_confirmed": {
+      "n": 8,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  }
+}

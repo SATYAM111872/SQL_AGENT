@@ -1,0 +1,11 @@
+**
+!src/
+!src/**
+!pyproject.toml
+!configs/
+!configs/**
+!scripts/
+!scripts/**
+!requirements.lock
+!tests/
+!tests/fixtures/**

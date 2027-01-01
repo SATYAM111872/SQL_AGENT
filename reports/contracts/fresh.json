@@ -1,0 +1,136 @@
+{
+  "cohort": {
+    "repository": "https://github.com/dbt-labs/jaffle_shop_duckdb.git",
+    "commit": "20cc904370818ceab08cf19f8fd196e9e81def88",
+    "selection": "All SQL models under models, one reconstruction task per file, sorted by relative path. No filtering by difficulty or result.",
+    "policy": "Select simplest policy with highest count of independent development matches, breaking ties by fewer calls then lower version. One attempt per target under that fixed policy.",
+    "inputs": "Only upstream dependencies, seed schemas, original project documentation and tests. Never supply target SQL or target relation. No feedback from references.",
+    "reference": "Build complete pinned project in a separate workspace. Require successful changed target execution, passing checks, exact names, DuckDB types and duplicate-preserving rows for target. No upstream Spider2 grade.",
+    "status": "reserved_before_development"
+  },
+  "version": "v6",
+  "totals": {
+    "strict": 1,
+    "exact_schema": 1,
+    "ran": 3,
+    "compiled": 4,
+    "compile_attempted": 4,
+    "repaired": 0,
+    "calls": 5,
+    "tokens": 6794,
+    "seconds": 40.312000000005355,
+    "usd": 0.00338475,
+    "checks": 3,
+    "covered": 13,
+    "expected": 27,
+    "scheduled": 5,
+    "attempted": 5,
+    "graded": 5,
+    "upstream_credit": null
+  },
+  "cases": [
+    {
+      "task": "customers",
+      "expected": 7,
+      "covered": 0,
+      "exact_schema": false,
+      "full_match": false,
+      "ran": false,
+      "changed_files": [
+        "models/customers.sql"
+      ],
+      "compiled": true,
+      "compile_attempted": true,
+      "repaired": 0,
+      "checks": false,
+      "reason": "missing_column",
+      "strict": false,
+      "seconds": 9.734000000025844,
+      "calls": 1,
+      "tokens": 1930,
+      "usd": 0.001
+    },
+    {
+      "task": "orders",
+      "expected": 9,
+      "covered": 9,
+      "exact_schema": true,
+      "full_match": true,
+      "ran": true,
+      "changed_files": [
+        "models/orders.sql"
+      ],
+      "compiled": true,
+      "compile_attempted": true,
+      "repaired": 0,
+      "checks": true,
+      "reason": "checks_passed",
+      "strict": true,
+      "seconds": 11.030999999988126,
+      "calls": 1,
+      "tokens": 1916,
+      "usd": 0.0010715
+    },
+    {
+      "task": "stg_customers",
+      "expected": 3,
+      "covered": 0,
+      "exact_schema": false,
+      "full_match": false,
+      "ran": false,
+      "changed_files": [],
+      "compiled": false,
+      "compile_attempted": false,
+      "repaired": 0,
+      "checks": false,
+      "reason": "incorrect_ref",
+      "strict": false,
+      "seconds": 1.875,
+      "calls": 1,
+      "tokens": 990,
+      "usd": 0.00045375
+    },
+    {
+      "task": "stg_orders",
+      "expected": 4,
+      "covered": 2,
+      "exact_schema": false,
+      "full_match": false,
+      "ran": true,
+      "changed_files": [
+        "models/staging/stg_orders.sql"
+      ],
+      "compiled": true,
+      "compile_attempted": true,
+      "repaired": 0,
+      "checks": true,
+      "reason": "checks_passed",
+      "strict": false,
+      "seconds": 8.671999999991385,
+      "calls": 1,
+      "tokens": 977,
+      "usd": 0.000428
+    },
+    {
+      "task": "stg_payments",
+      "expected": 4,
+      "covered": 2,
+      "exact_schema": false,
+      "full_match": false,
+      "ran": true,
+      "changed_files": [
+        "models/staging/stg_payments.sql"
+      ],
+      "compiled": true,
+      "compile_attempted": true,
+      "repaired": 0,
+      "checks": true,
+      "reason": "checks_passed",
+      "strict": false,
+      "seconds": 9.0,
+      "calls": 1,
+      "tokens": 981,
+      "usd": 0.0004315
+    }
+  ]
+}

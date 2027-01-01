@@ -1,0 +1,398 @@
+{
+  "run": "02b2bef39265",
+  "cases": [
+    {
+      "task": "lever001",
+      "before": {
+        "changed_files": [
+          "models/intermediate/int_lever__opportunity_contact_info.sql",
+          "models/intermediate/int_lever__opportunity_tags.sql",
+          "models/lever__opportunity_enhanced.sql",
+          "models/lever__posting_enhanced.sql"
+        ],
+        "executed_changes": [
+          "models/lever__posting_enhanced.sql"
+        ],
+        "identical_input": false,
+        "original_score": 0,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": false,
+        "tests": null,
+        "score": 1,
+        "checks": false,
+        "seconds": 17.01600000000326,
+        "calls": 1,
+        "usd": 0.0029915
+      },
+      "after": {
+        "changed_files": [
+          "models/intermediate/int_lever__opportunity_contact_info.sql",
+          "models/intermediate/int_lever__opportunity_tags.sql",
+          "models/lever__opportunity_enhanced.sql",
+          "models/lever__posting_enhanced.sql"
+        ],
+        "executed_changes": [
+          "models/lever__opportunity_enhanced.sql",
+          "models/lever__posting_enhanced.sql"
+        ],
+        "identical_input": false,
+        "original_score": 0,
+        "confirmed_completion": true,
+        "dbt_compile": true,
+        "execution": true,
+        "tests": true,
+        "score": 1,
+        "checks": true,
+        "seconds": 29.719000000011874,
+        "calls": 2,
+        "usd": 0.005481
+      },
+      "repairs": 1
+    },
+    {
+      "task": "maturity001",
+      "before": {
+        "changed_files": [
+          "models/marts/dim_doctors.sql",
+          "models/marts/dim_patients.sql"
+        ],
+        "executed_changes": [
+          "models/marts/dim_doctors.sql",
+          "models/marts/dim_patients.sql"
+        ],
+        "identical_input": false,
+        "original_score": 0,
+        "confirmed_completion": true,
+        "dbt_compile": true,
+        "execution": true,
+        "tests": true,
+        "score": 1,
+        "checks": true,
+        "seconds": 11.672000000005937,
+        "calls": 1,
+        "usd": 0.0013915
+      },
+      "after": {
+        "changed_files": [
+          "models/marts/dim_doctors.sql",
+          "models/marts/dim_patients.sql"
+        ],
+        "executed_changes": [
+          "models/marts/dim_doctors.sql",
+          "models/marts/dim_patients.sql"
+        ],
+        "identical_input": false,
+        "original_score": 0,
+        "confirmed_completion": true,
+        "dbt_compile": true,
+        "execution": true,
+        "tests": true,
+        "score": 1,
+        "checks": true,
+        "seconds": 11.734000000011292,
+        "calls": 1,
+        "usd": 0.0013915
+      },
+      "repairs": 0
+    },
+    {
+      "task": "analytics_engineering001",
+      "before": {
+        "changed_files": [
+          "models/analytics_obt/obt_customer_reporting.sql",
+          "models/warehouse/fact_purchase_order.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": false,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 10.264999999999418,
+        "calls": 1,
+        "usd": 0.00293
+      },
+      "after": {
+        "changed_files": [
+          "models/analytics_obt/obt_customer_reporting.sql",
+          "models/warehouse/fact_purchase_order.sql"
+        ],
+        "executed_changes": [
+          "models/analytics_obt/obt_customer_reporting.sql",
+          "models/warehouse/fact_purchase_order.sql"
+        ],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": true,
+        "tests": false,
+        "score": 0,
+        "checks": false,
+        "seconds": 46.078000000008615,
+        "calls": 4,
+        "usd": 0.01200975
+      },
+      "repairs": 3
+    },
+    {
+      "task": "inzight001",
+      "before": {
+        "changed_files": [
+          "models/intermediate/dim_dates.sql",
+          "models/marts/mrt_capacity_tariff.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": true,
+        "original_score": 0,
+        "confirmed_completion": false,
+        "dbt_compile": false,
+        "execution": null,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 18.125,
+        "calls": 1,
+        "usd": 0.003914
+      },
+      "after": {
+        "changed_files": [
+          "models/intermediate/dim_dates.sql",
+          "models/marts/mrt_capacity_tariff.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": false,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 45.312999999994645,
+        "calls": 4,
+        "usd": 0.01223875
+      },
+      "repairs": 3
+    },
+    {
+      "task": "salesforce001",
+      "before": {
+        "changed_files": [
+          "models/salesforce/salesforce__daily_activity.sql"
+        ],
+        "executed_changes": [
+          "models/salesforce/salesforce__daily_activity.sql"
+        ],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": true,
+        "tests": true,
+        "score": 0,
+        "checks": true,
+        "seconds": 18.827999999994063,
+        "calls": 1,
+        "usd": 0.003294
+      },
+      "after": {
+        "changed_files": [
+          "models/salesforce/salesforce__daily_activity.sql"
+        ],
+        "executed_changes": [
+          "models/salesforce/salesforce__daily_activity.sql"
+        ],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": true,
+        "tests": true,
+        "score": 0,
+        "checks": true,
+        "seconds": 18.85899999999674,
+        "calls": 1,
+        "usd": 0.003294
+      },
+      "repairs": 0
+    },
+    {
+      "task": "google_play001",
+      "before": {
+        "changed_files": [
+          "models/google_play__country_report.sql",
+          "models/google_play__device_report.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": false,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 16.98399999999674,
+        "calls": 1,
+        "usd": 0.00444725
+      },
+      "after": {
+        "changed_files": [
+          "models/google_play__country_report.sql",
+          "models/google_play__device_report.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": false,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 63.312000000005355,
+        "calls": 5,
+        "usd": 0.01814275
+      },
+      "repairs": 3
+    },
+    {
+      "task": "google_play002",
+      "before": {
+        "changed_files": [
+          "models/google_play__overview_report.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": true,
+        "original_score": 0,
+        "confirmed_completion": false,
+        "dbt_compile": false,
+        "execution": null,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 8.578000000008615,
+        "calls": 1,
+        "usd": 0.0025965
+      },
+      "after": {
+        "changed_files": [
+          "models/google_play__overview_report.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": true,
+        "original_score": 0,
+        "confirmed_completion": false,
+        "dbt_compile": false,
+        "execution": null,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 20.639999999999418,
+        "calls": 2,
+        "usd": 0.00557225
+      },
+      "repairs": 1
+    },
+    {
+      "task": "sap001",
+      "before": {
+        "changed_files": [
+          "models/sap__0fi_gl_10.sql",
+          "models/sap__0fi_gl_14.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": false,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 22.422000000005937,
+        "calls": 1,
+        "usd": 0.003405
+      },
+      "after": {
+        "changed_files": [
+          "models/sap__0fi_gl_10.sql",
+          "models/sap__0fi_gl_14.sql"
+        ],
+        "executed_changes": [],
+        "identical_input": false,
+        "original_score": null,
+        "confirmed_completion": false,
+        "dbt_compile": true,
+        "execution": false,
+        "tests": null,
+        "score": 0,
+        "checks": false,
+        "seconds": 34.21899999999732,
+        "calls": 3,
+        "usd": 0.00911
+      },
+      "repairs": 2
+    }
+  ],
+  "paired": {
+    "score": {
+      "n": 8,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 8,
+      "fixed": [
+        "lever001"
+      ],
+      "broken": [],
+      "delta": 0.125,
+      "exact_p": 1
+    },
+    "execution": {
+      "n": 6,
+      "fixed": [
+        "analytics_engineering001",
+        "lever001"
+      ],
+      "broken": [],
+      "delta": 0.3333333333333333,
+      "exact_p": 0.5
+    },
+    "confirmed_completion": {
+      "n": 8,
+      "fixed": [
+        "lever001"
+      ],
+      "broken": [],
+      "delta": 0.125,
+      "exact_p": 1
+    }
+  },
+  "totals": {
+    "before": {
+      "score": 2,
+      "checks": 2,
+      "confirmed_completion": 1,
+      "calls": 8,
+      "usd": 0.02496975,
+      "seconds": 123.89000000001397
+    },
+    "after": {
+      "score": 2,
+      "checks": 3,
+      "confirmed_completion": 2,
+      "calls": 22,
+      "usd": 0.06724,
+      "seconds": 269.87400000002526
+    }
+  }
+}

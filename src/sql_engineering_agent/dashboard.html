@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>SQL Agent • Run monitor</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f8;margin:0;color:#172639;font:15px/1.55 system-ui}header{background:#10233c;color:white;border-bottom:4px solid #2ec8b4}header div,main{max-width:1160px;margin:auto;padding:22px}header div,.row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.row{align-items:stretch}header b{font-size:20px}header span{margin-left:auto;color:#a3ebdf}h1{margin:4px 0;font-size:27px}h2{font-size:17px;margin:0 0 12px}section{background:white;border:1px solid #dce4ed;border-radius:10px;padding:18px;margin:16px 0;overflow:auto}.row section{flex:1;min-width:250px;margin:0}table{width:100%;text-align:left;white-space:nowrap;border-collapse:collapse;font-size:14px}td,th{padding:9px 12px;border-bottom:1px solid #e6edf2}th,small{color:#51657f;font-weight:500}button{color:#06645c;background:#ebfaf7;border:1px solid #99d9cc;border-radius:6px;padding:6px 12px;cursor:pointer}button:hover,tr.active{background:#d9f5ef}code,pre,td{font-variant-numeric:tabular-nums}pre{font-size:12px;max-height:390px;white-space:pre-wrap;overflow:auto}#bars div{margin-bottom:6px;background:#eff4f8}i{display:inline-block;height:10px;border-radius:4px;background:#148b85;margin-right:8px}.tag{font-size:12px;letter-spacing:.14em;font-weight:700;color:#14766f}#score{font-size:32px;font-weight:650}</style></head>
+<body><header><div><b>SQL Agent</b> / Run monitor <span id="budget"></span><button onclick="refresh()">Refresh</button></div></header>
+<main><div class="tag">EXPERIMENTS</div><h1>Evaluation runs</h1><small>Accuracy uses scored predictions. Attributed counts changes that ran, passed checks and improved a zero starting score. Independent also requires a full reference comparison. Costs are estimates in USD.</small>
+<section id="list">Loading saved runs…</section>
+<div id="focus" hidden><div id="name" class="tag" style="margin-bottom:12px"></div><div class="row">
+<section><h2>Evaluator accuracy</h2><div id="score"></div><div id="usage"></div></section>
+<section><h2>Task latency</h2><div id="bars"></div></section>
+<section><h2>Repair and failures</h2><div id="failure"></div></section></div>
+<section><h2>Task evidence</h2><div id="tasks"></div></section>
+<section><h2>Event trace</h2><pre id="trace">Choose a task</pre></section></div></main>
+<script>
+const el=id=>document.getElementById(id), fmt=x=>x==null?'—':x.toFixed(2), pct=x=>x==null?'N/A':fmt(100*x)+'%', get=async p=>{const r=await fetch(p);if(!r.ok)throw Error('Unable to load run');return r.json()}
+function table(id,head,lines){
+ const t=document.createElement('table');el(id).replaceChildren(t)
+ for (const [j,row] of [head,...lines].entries()){const tr=t.insertRow();for(const x of row){const c=document.createElement(j?'td':'th');tr.append(c);if(Array.isArray(x)){let b=document.createElement('button');b.textContent=x[0];b.onclick=x[1];c.append(b)}else c.textContent=x??'—'}}
+}
+let selected
+async function refresh(){
+ const {budget,runs}=await get('/runs')
+ el('budget').textContent=budget.remaining+' requests left · $'+fmt(budget.remaining_usd)+' local budget'
+ if(!runs.length){el('list').textContent='No runs yet. Run sql-agent demo to record a trace.';return}
+ table('list',['Run','Variant','Split','Scored','Accuracy','Attributed','Independent','Checks','P95 s','Calls','Tokens','USD'],runs.map(r=>{let m=r.metrics;return [[r.id,()=>show(r)],r.variant,r.split,m.scored+'/'+m.scheduled,pct(m.accuracy),m.scored?m.confirmed+"/"+m.attempted:"-",m.independently_confirmed??"-",pct(m.check_pass),fmt(m.p95),m.requests,m.tokens,m.estimated_usd.toFixed(5)]}))
+ await show(runs.find(r=>r.id===selected)||runs[0])
+}
+async function show(r){
+ selected=r.id
+ for (const row of el('list').querySelectorAll('tr')) row.classList.toggle('active',row.cells[0].textContent===selected)
+ const d=await get('/runs/'+r.id),m=r.metrics
+ el('focus').hidden=false;el('name').textContent=r.id+' / '+r.model+' / '+r.split;el('score').textContent=pct(m.accuracy)
+ el('usage').textContent=m.correct+' correct of '+m.scored+' scored · '+m.completed+' terminal attempts'
+ if(m.scored)el('usage').append(document.createElement('br'),m.credited_unchanged.length+' credited unchanged / '+m.credited_with_checks+' credited with checks')
+ el('failure').textContent='Recovery '+pct(m.repair_recovery)+' · '+Object.entries(m.failures).map(([k,v])=>k+' × '+v).join(', ')
+ el('bars').replaceChildren()
+ const bins=[0,10,30,60,120]
+ bins.forEach((a,j)=>{let n=d.tasks.filter(t=>t.seconds>0&&t.seconds>=a&&t.seconds<(bins[j+1]||Infinity)).length;let div=document.createElement('div'),bar=document.createElement('i'); bar.style.width=65*n/d.tasks.length+'%';div.append(bar,a+(bins[j+1]?'–'+bins[j+1]:'+')+' s · '+n);el('bars').append(div)})
+ el('trace').textContent='Choose a task'
+ table('tasks',['Task','Status','Reason','Changed SQL','Compiled','Executed','Tests','DB changed','Start score','Score','Attributed','Independent','Time s','Tools','Repairs','Calls','Tokens','USD'],d.tasks.map(t=>[[t.task,async()=>{el('trace').textContent=(await get('/runs/'+r.id+'/trace?task='+encodeURIComponent(t.task))).map(x=>JSON.stringify(x)).join('\n')}],t.status,t.reason,t.changed_files?.join(", "),t.dbt_compile,t.execution,t.tests,t.identical_input==null?null:!t.identical_input,t.original_score,t.score,t.confirmed_completion,t.independently_confirmed,fmt(t.seconds),t.tools,t.repairs,t.calls,t.input+t.output,t.usd.toFixed(5)]))
+}
+refresh().catch(e=>el('list').textContent=e.message)
+</script></body></html>

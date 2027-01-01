@@ -1,0 +1,14 @@
+version: 2
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: sales
+models:
+  - name: totals
+    description: One row per customer
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+      - name: revenue
+        data_tests: [not_null]

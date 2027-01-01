@@ -1,0 +1,611 @@
+{
+  "runs": [
+    {
+      "run": "2a04056bebd4",
+      "variant": "v1",
+      "counts": {
+        "scheduled": 9,
+        "attempted": 8,
+        "graded": 8,
+        "credited": 2,
+        "attributed": 1,
+        "independently_confirmed": 0
+      },
+      "cases": [
+        {
+          "task": "biketheft001",
+          "status": "unavailable",
+          "score": null,
+          "original_score": null,
+          "changed_files": null,
+          "executed_changes": [],
+          "execution": null,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": null,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": null
+        },
+        {
+          "task": "lever001",
+          "status": "failed",
+          "score": 1,
+          "original_score": 0,
+          "changed_files": [
+            "models/intermediate/int_lever__opportunity_contact_info.sql",
+            "models/intermediate/int_lever__opportunity_tags.sql",
+            "models/lever__opportunity_enhanced.sql",
+            "models/lever__posting_enhanced.sql"
+          ],
+          "executed_changes": [
+            "models/lever__posting_enhanced.sql"
+          ],
+          "execution": false,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 0,
+          "full_match": false,
+          "starting_match": false,
+          "independent": false,
+          "expected_projection": false
+        },
+        {
+          "task": "maturity001",
+          "status": "passed",
+          "score": 1,
+          "original_score": 0,
+          "changed_files": [
+            "models/marts/dim_doctors.sql",
+            "models/marts/dim_patients.sql"
+          ],
+          "executed_changes": [
+            "models/marts/dim_doctors.sql",
+            "models/marts/dim_patients.sql"
+          ],
+          "execution": true,
+          "tests": true,
+          "checks": true,
+          "confirmed_completion": true,
+          "repairs": 0,
+          "full_match": false,
+          "starting_match": false,
+          "independent": false,
+          "expected_projection": true
+        },
+        {
+          "task": "analytics_engineering001",
+          "status": "failed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/analytics_obt/obt_customer_reporting.sql",
+            "models/warehouse/fact_purchase_order.sql"
+          ],
+          "executed_changes": [],
+          "execution": false,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "inzight001",
+          "status": "failed",
+          "score": 0,
+          "original_score": 0,
+          "changed_files": [
+            "models/intermediate/dim_dates.sql",
+            "models/marts/mrt_capacity_tariff.sql"
+          ],
+          "executed_changes": [],
+          "execution": null,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "salesforce001",
+          "status": "passed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/salesforce/salesforce__daily_activity.sql"
+          ],
+          "executed_changes": [
+            "models/salesforce/salesforce__daily_activity.sql"
+          ],
+          "execution": true,
+          "tests": true,
+          "checks": true,
+          "confirmed_completion": false,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "google_play001",
+          "status": "failed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/google_play__country_report.sql",
+            "models/google_play__device_report.sql"
+          ],
+          "executed_changes": [],
+          "execution": false,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "google_play002",
+          "status": "failed",
+          "score": 0,
+          "original_score": 0,
+          "changed_files": [
+            "models/google_play__overview_report.sql"
+          ],
+          "executed_changes": [],
+          "execution": null,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "sap001",
+          "status": "failed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/sap__0fi_gl_10.sql",
+            "models/sap__0fi_gl_14.sql"
+          ],
+          "executed_changes": [],
+          "execution": false,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        }
+      ]
+    },
+    {
+      "run": "02b2bef39265",
+      "variant": "v2",
+      "counts": {
+        "scheduled": 9,
+        "attempted": 8,
+        "graded": 8,
+        "credited": 2,
+        "attributed": 2,
+        "independently_confirmed": 0
+      },
+      "cases": [
+        {
+          "task": "biketheft001",
+          "status": "unavailable",
+          "score": null,
+          "original_score": null,
+          "changed_files": null,
+          "executed_changes": [],
+          "execution": null,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": null,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": null
+        },
+        {
+          "task": "lever001",
+          "status": "passed",
+          "score": 1,
+          "original_score": 0,
+          "changed_files": [
+            "models/intermediate/int_lever__opportunity_contact_info.sql",
+            "models/intermediate/int_lever__opportunity_tags.sql",
+            "models/lever__opportunity_enhanced.sql",
+            "models/lever__posting_enhanced.sql"
+          ],
+          "executed_changes": [
+            "models/lever__opportunity_enhanced.sql",
+            "models/lever__posting_enhanced.sql"
+          ],
+          "execution": true,
+          "tests": true,
+          "checks": true,
+          "confirmed_completion": true,
+          "repairs": 1,
+          "full_match": false,
+          "starting_match": false,
+          "independent": false,
+          "expected_projection": false
+        },
+        {
+          "task": "maturity001",
+          "status": "passed",
+          "score": 1,
+          "original_score": 0,
+          "changed_files": [
+            "models/marts/dim_doctors.sql",
+            "models/marts/dim_patients.sql"
+          ],
+          "executed_changes": [
+            "models/marts/dim_doctors.sql",
+            "models/marts/dim_patients.sql"
+          ],
+          "execution": true,
+          "tests": true,
+          "checks": true,
+          "confirmed_completion": true,
+          "repairs": 0,
+          "full_match": false,
+          "starting_match": false,
+          "independent": false,
+          "expected_projection": true
+        },
+        {
+          "task": "analytics_engineering001",
+          "status": "failed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/analytics_obt/obt_customer_reporting.sql",
+            "models/warehouse/fact_purchase_order.sql"
+          ],
+          "executed_changes": [
+            "models/analytics_obt/obt_customer_reporting.sql",
+            "models/warehouse/fact_purchase_order.sql"
+          ],
+          "execution": true,
+          "tests": false,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 3,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "inzight001",
+          "status": "failed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/intermediate/dim_dates.sql",
+            "models/marts/mrt_capacity_tariff.sql"
+          ],
+          "executed_changes": [],
+          "execution": false,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 3,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "salesforce001",
+          "status": "passed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/salesforce/salesforce__daily_activity.sql"
+          ],
+          "executed_changes": [
+            "models/salesforce/salesforce__daily_activity.sql"
+          ],
+          "execution": true,
+          "tests": true,
+          "checks": true,
+          "confirmed_completion": false,
+          "repairs": 0,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "google_play001",
+          "status": "failed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/google_play__country_report.sql",
+            "models/google_play__device_report.sql"
+          ],
+          "executed_changes": [],
+          "execution": false,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 3,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "google_play002",
+          "status": "failed",
+          "score": 0,
+          "original_score": 0,
+          "changed_files": [
+            "models/google_play__overview_report.sql"
+          ],
+          "executed_changes": [],
+          "execution": null,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 1,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        },
+        {
+          "task": "sap001",
+          "status": "failed",
+          "score": 0,
+          "original_score": null,
+          "changed_files": [
+            "models/sap__0fi_gl_10.sql",
+            "models/sap__0fi_gl_14.sql"
+          ],
+          "executed_changes": [],
+          "execution": false,
+          "tests": null,
+          "checks": false,
+          "confirmed_completion": false,
+          "repairs": 2,
+          "full_match": null,
+          "starting_match": null,
+          "independent": false
+        }
+      ],
+      "first": [
+        {
+          "task": "lever001",
+          "status": "observed",
+          "independent": false,
+          "score": 1,
+          "checks": false,
+          "changed_files": [
+            "models/intermediate/int_lever__opportunity_contact_info.sql",
+            "models/intermediate/int_lever__opportunity_tags.sql",
+            "models/lever__opportunity_enhanced.sql",
+            "models/lever__posting_enhanced.sql"
+          ],
+          "executed_changes": [
+            "models/lever__posting_enhanced.sql"
+          ],
+          "identical_input": false,
+          "original_score": 0,
+          "confirmed_completion": false,
+          "dbt_compile": true,
+          "execution": false,
+          "tests": null
+        },
+        {
+          "task": "maturity001",
+          "status": "observed",
+          "independent": false,
+          "score": 1,
+          "checks": true,
+          "changed_files": [
+            "models/marts/dim_doctors.sql",
+            "models/marts/dim_patients.sql"
+          ],
+          "executed_changes": [
+            "models/marts/dim_doctors.sql",
+            "models/marts/dim_patients.sql"
+          ],
+          "identical_input": false,
+          "original_score": 0,
+          "confirmed_completion": true,
+          "dbt_compile": true,
+          "execution": true,
+          "tests": true
+        },
+        {
+          "task": "analytics_engineering001",
+          "status": "observed",
+          "independent": false,
+          "score": 0,
+          "checks": false,
+          "changed_files": [
+            "models/analytics_obt/obt_customer_reporting.sql",
+            "models/warehouse/fact_purchase_order.sql"
+          ],
+          "executed_changes": [],
+          "identical_input": false,
+          "original_score": null,
+          "confirmed_completion": false,
+          "dbt_compile": true,
+          "execution": false,
+          "tests": null
+        },
+        {
+          "task": "inzight001",
+          "status": "observed",
+          "independent": false,
+          "score": 0,
+          "checks": false,
+          "changed_files": [
+            "models/intermediate/dim_dates.sql",
+            "models/marts/mrt_capacity_tariff.sql"
+          ],
+          "executed_changes": [],
+          "identical_input": true,
+          "original_score": 0,
+          "confirmed_completion": false,
+          "dbt_compile": false,
+          "execution": null,
+          "tests": null
+        },
+        {
+          "task": "salesforce001",
+          "status": "observed",
+          "independent": false,
+          "score": 0,
+          "checks": true,
+          "changed_files": [
+            "models/salesforce/salesforce__daily_activity.sql"
+          ],
+          "executed_changes": [
+            "models/salesforce/salesforce__daily_activity.sql"
+          ],
+          "identical_input": false,
+          "original_score": null,
+          "confirmed_completion": false,
+          "dbt_compile": true,
+          "execution": true,
+          "tests": true
+        },
+        {
+          "task": "google_play001",
+          "status": "observed",
+          "independent": false,
+          "score": 0,
+          "checks": false,
+          "changed_files": [
+            "models/google_play__country_report.sql",
+            "models/google_play__device_report.sql"
+          ],
+          "executed_changes": [],
+          "identical_input": false,
+          "original_score": null,
+          "confirmed_completion": false,
+          "dbt_compile": true,
+          "execution": false,
+          "tests": null
+        },
+        {
+          "task": "google_play002",
+          "status": "observed",
+          "independent": false,
+          "score": 0,
+          "checks": false,
+          "changed_files": [
+            "models/google_play__overview_report.sql"
+          ],
+          "executed_changes": [],
+          "identical_input": true,
+          "original_score": 0,
+          "confirmed_completion": false,
+          "dbt_compile": false,
+          "execution": null,
+          "tests": null
+        },
+        {
+          "task": "sap001",
+          "status": "observed",
+          "independent": false,
+          "score": 0,
+          "checks": false,
+          "changed_files": [
+            "models/sap__0fi_gl_10.sql",
+            "models/sap__0fi_gl_14.sql"
+          ],
+          "executed_changes": [],
+          "identical_input": false,
+          "original_score": null,
+          "confirmed_completion": false,
+          "dbt_compile": true,
+          "execution": false,
+          "tests": null
+        }
+      ],
+      "repair_effect": {
+        "independent": {
+          "n": 8,
+          "fixed": [],
+          "broken": [],
+          "delta": 0.0,
+          "exact_p": 1
+        },
+        "score": {
+          "n": 8,
+          "fixed": [],
+          "broken": [],
+          "delta": 0.0,
+          "exact_p": 1
+        },
+        "checks": {
+          "n": 8,
+          "fixed": [
+            "lever001"
+          ],
+          "broken": [],
+          "delta": 0.125,
+          "exact_p": 1
+        },
+        "confirmed_completion": {
+          "n": 8,
+          "fixed": [
+            "lever001"
+          ],
+          "broken": [],
+          "delta": 0.125,
+          "exact_p": 1
+        }
+      }
+    }
+  ],
+  "pairs": {
+    "score": {
+      "n": 8,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 8,
+      "fixed": [
+        "lever001"
+      ],
+      "broken": [],
+      "delta": 0.125,
+      "exact_p": 1
+    },
+    "confirmed_completion": {
+      "n": 8,
+      "fixed": [
+        "lever001"
+      ],
+      "broken": [],
+      "delta": 0.125,
+      "exact_p": 1
+    },
+    "independent": {
+      "n": 8,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  }
+}

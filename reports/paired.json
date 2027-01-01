@@ -1,0 +1,334 @@
+{
+  "9cd1927180e2 to 8a8e809b5470": {
+    "score": {
+      "n": 3,
+      "fixed": [
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.3333333333333333,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [
+        "lever001",
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.6666666666666666,
+      "exact_p": 0.5
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [
+        "lever001",
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.6666666666666666,
+      "exact_p": 0.5
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "9cd1927180e2 to f94e2d5da335": {
+    "score": {
+      "n": 3,
+      "fixed": [
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.3333333333333333,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [
+        "lever001",
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.6666666666666666,
+      "exact_p": 0.5
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [
+        "lever001",
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.6666666666666666,
+      "exact_p": 0.5
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "9cd1927180e2 to 25dd1bce8e19": {
+    "score": {
+      "n": 3,
+      "fixed": [
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.3333333333333333,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [
+        "lever001",
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.6666666666666666,
+      "exact_p": 0.5
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [
+        "lever001",
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.6666666666666666,
+      "exact_p": 0.5
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "9cd1927180e2 to 71f8a1c1d4f8": {
+    "score": {
+      "n": 3,
+      "fixed": [
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.3333333333333333,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [
+        "lever001",
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.6666666666666666,
+      "exact_p": 0.5
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [
+        "lever001",
+        "maturity001"
+      ],
+      "broken": [],
+      "delta": 0.6666666666666666,
+      "exact_p": 0.5
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "8a8e809b5470 to f94e2d5da335": {
+    "score": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "8a8e809b5470 to 25dd1bce8e19": {
+    "score": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "8a8e809b5470 to 71f8a1c1d4f8": {
+    "score": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "f94e2d5da335 to 25dd1bce8e19": {
+    "score": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "f94e2d5da335 to 71f8a1c1d4f8": {
+    "score": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  },
+  "25dd1bce8e19 to 71f8a1c1d4f8": {
+    "score": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "checks": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "confirmed_completion": {
+      "n": 3,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    },
+    "independently_confirmed": {
+      "n": 1,
+      "fixed": [],
+      "broken": [],
+      "delta": 0.0,
+      "exact_p": 1
+    }
+  }
+}

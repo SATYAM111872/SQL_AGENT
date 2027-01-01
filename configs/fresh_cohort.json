@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/dbt-labs/jaffle_shop_duckdb.git",
+  "commit": "20cc904370818ceab08cf19f8fd196e9e81def88",
+  "selection": "All SQL models under models, one reconstruction task per file, sorted by relative path. No filtering by difficulty or result.",
+  "policy": "Select simplest policy with highest count of independent development matches, breaking ties by fewer calls then lower version. One attempt per target under that fixed policy.",
+  "inputs": "Only upstream dependencies, seed schemas, original project documentation and tests. Never supply target SQL or target relation. No feedback from references.",
+  "reference": "Build complete pinned project in a separate workspace. Require successful changed target execution, passing checks, exact names, DuckDB types and duplicate-preserving rows for target. No upstream Spider2 grade.",
+  "status": "reserved_before_development"
+}

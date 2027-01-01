@@ -1,0 +1,60 @@
+{
+  "version": "v6",
+  "source_sha256": {
+    "src/sql_engineering_agent/__init__.py": "e8dcfa67a9c44e06b0880458b9cfebcb0e18919c7818e08e409858ee9f90645f",
+    "src/sql_engineering_agent/agent.py": "37b123f2a3e0b859557496eb4dee317a778d895f514cce9b577d82f6f011013e",
+    "src/sql_engineering_agent/api.py": "75a62460a8b055de52d4ca8c98b7e7ba197fa47147b08b296a9da480ae539b60",
+    "src/sql_engineering_agent/cli.py": "efba9ccd6d7f9bffd7f970f65367dc0a7c6f953a72b7155f0fafaeb64fc46504",
+    "src/sql_engineering_agent/compat.py": "332aa0c2c77a4831790931288a41e7ca884a2257586eff423699d0648f6d9f2f",
+    "src/sql_engineering_agent/contracts.py": "e7e616d64300b0efe0e49648988d4e74c13f5717677076850dfa4b8dad25942a",
+    "src/sql_engineering_agent/dataset.py": "7e65e4160674ed85b104fdcd67618fbc948676ea899f3aa1c77b62703aa0ec97",
+    "src/sql_engineering_agent/dependencies.py": "236684836d14b195d609e8e19acccbca9706f574b46a08df56aa4a355e7adc31",
+    "src/sql_engineering_agent/evaluation.py": "9b5a7fc0dd816ba48961c79e1eaef69ea8effd8d47b83824a49c54f677102299",
+    "src/sql_engineering_agent/evidence.py": "dccfe0601d5508a47ac1e6e74e262ba26a44f213d01c7875215085f3825fe15e",
+    "src/sql_engineering_agent/execution.py": "bca22c2c188c53a62a412b7b03eac0b1b35e1aeeeaf83b53e04ab0bc6f2889b7",
+    "src/sql_engineering_agent/metrics.py": "8aa095de63d8c52b96eb4482286ee23d5c0d56f9a9f92d998dd304e8afaa40c7",
+    "src/sql_engineering_agent/provider.py": "d84299186d3a7fbefa4cf58b1ce198ac127dc427ecf9186ff96425639420c7be",
+    "src/sql_engineering_agent/repository.py": "3f9c1b4b7784c2ba6f7bc6e1089ac5e0f1dafbce45944bca9385bfd2c5c8f787",
+    "src/sql_engineering_agent/templates.py": "915986eccc14d23fd311b9f4b3b3fa8c1f7f0f4c0e59c1895db5db5b6a4a23bc",
+    "src/sql_engineering_agent/worker.py": "5275ea6976258833e58b11d007a7b48836453d632f2bf3ae8fefb04ae5626d2d",
+    "requirements.lock": "12740e5171c457c3d7e7e21feb427167c237a13e97f7a60cd3ab64534dd33c7e",
+    "scripts/independent_check.py": "26a9bf39dd800f48fc4a37850c000923761285d5d6b85a96843a5410ff70a926",
+    "scripts/fresh_tasks.py": "89751bbac55a5c906cf177b45182d57cd5935998d23e388129e60777226debd7",
+    "scripts/contract_study.py": "62302dd240e75ac165026ebb6bff98a0ce2e95462da19a7001585e3e0c20d032",
+    "scripts/compare_repair.py": "a72bd6c901811b803bba7b1c8ecbf7abf70dd1e772da34b272f1be92356498db"
+  },
+  "config": {
+    "model": "gemini-3.1-flash-lite",
+    "project": "shared",
+    "daily": 400,
+    "usd": 3,
+    "per_task": 12,
+    "rpm": 5,
+    "tpm": 200000,
+    "max_input": 36000,
+    "max_output": 8192,
+    "retries": 2,
+    "repairs": 3,
+    "task_seconds": 600,
+    "dbt_seconds": 120,
+    "input_price": 0.25,
+    "output_price": 1.5,
+    "temperature": 0.0
+  },
+  "cohort": {
+    "repository": "https://github.com/dbt-labs/jaffle_shop_duckdb.git",
+    "commit": "20cc904370818ceab08cf19f8fd196e9e81def88",
+    "selection": "All SQL models under models, one reconstruction task per file, sorted by relative path. No filtering by difficulty or result.",
+    "policy": "Select simplest policy with highest count of independent development matches, breaking ties by fewer calls then lower version. One attempt per target under that fixed policy.",
+    "inputs": "Only upstream dependencies, seed schemas, original project documentation and tests. Never supply target SQL or target relation. No feedback from references.",
+    "reference": "Build complete pinned project in a separate workspace. Require successful changed target execution, passing checks, exact names, DuckDB types and duplicate-preserving rows for target. No upstream Spider2 grade.",
+    "status": "reserved_before_development"
+  },
+  "development": [
+    "c51c1c6d1b4e",
+    "3ab06cb05be4",
+    "714fc37e482b",
+    "714fc37e482b",
+    "714fc37e482b"
+  ]
+}
