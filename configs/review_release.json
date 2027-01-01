@@ -1,0 +1,31 @@
+{
+  "config": {
+    "model": "gemini-3.1-flash-lite",
+    "project": "shared",
+    "daily": 400,
+    "usd": 3,
+    "per_task": 12,
+    "rpm": 5,
+    "tpm": 200000,
+    "max_input": 36000,
+    "max_output": 8192,
+    "retries": 2,
+    "repairs": 3,
+    "task_seconds": 600,
+    "dbt_seconds": 120,
+    "input_price": 0.25,
+    "output_price": 1.5,
+    "temperature": 0.0
+  },
+  "files": {
+    "src/sql_engineering_agent/review/__init__.py": "c08750c40fa445424d1347c6a4c823affb18f72be63cc387a23c2dbbc78938d0",
+    "src/sql_engineering_agent/review/__main__.py": "c51390d11fa5ee8bf7d3c5d5eff906889c4cc5cfce859b1157c39bfee0781a20",
+    "src/sql_engineering_agent/review/checks.py": "c49a2af1c564f349d686230001f145bb9ad91b48b60b9c1a76027fbe756da457",
+    "src/sql_engineering_agent/review/evidence.py": "723c2c921942c4bfc2ef396cdc52859afe925152ae07537bf5e79123e4e8ddc6",
+    "src/sql_engineering_agent/review/runner.py": "5b7f24bbb84faf5f88e42503890fdef8616c96a108d2791be87132a113216c34",
+    "scripts/review_study.py": "b747effabf1c2bfff469fbb8bc8a1ecb0a13a55026e39d2c43e5664e8f5de871",
+    "configs/grounded_release.json": "3fe8e66706dfa367026b285807f8b0969648b25c76e98c41eedfe5ed8821a0bf",
+    "configs/public_models.json": "2915a493055c1461019d407071fcd68fdb62a1657897901fc9a4e682718fd656",
+    "configs/transfer.json": "8b19ee4d274793f1f6497918a1bcd12d80ab71fd1834916a229d5e73994f3511"
+  }
+}

@@ -11,7 +11,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.lock -e ".[dev]"
-      - run: ruff check src tests scripts/*analytics*.py scripts/*public*.py scripts/*probe*.py scripts/*grounded*.py scripts/transfer_study.py
+      - run: ruff check src tests scripts/*analytics*.py scripts/*public*.py scripts/*probe*.py scripts/*grounded*.py scripts/transfer_study.py scripts/*review*.py
       - run: python -m coverage run --source=src/sql_engineering_agent -m pytest -q
       - run: python -m coverage report --fail-under=85 --precision=2
       - run: python scripts/reproduce_analytics.py verify
@@ -19,5 +19,6 @@ jobs:
       - run: python scripts/check_freeze.py
       - run: python scripts/score_grounded.py verify
       - run: python scripts/grounded_report.py --check
+      - run: python scripts/score_review.py --verify
       - run: python scripts/scan_secrets.py
       - run: sql-agent --help

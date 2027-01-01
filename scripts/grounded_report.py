@@ -18,6 +18,12 @@ def page():
             ("base", BASE),
         ]
     }
+    for label in ("paired", "transfer"):
+        reviews = load(Path("reports/review") / (label + ".json"))["cases"]
+        for case, review in zip(payload[label], reviews, strict=True):
+            if (case["task"], case["repo"]) != (review["task"], review["repo"]):
+                raise ValueError("Wrong pairing")
+            case["review"] = review
     # Keep report text out of HTML markup even if future repository names contain < or &.
     blob = json.dumps(payload, separators=(",", ":")).replace("<", r"\u003c").replace("&", r"\u0026")
     return template.replace("__CASES__", blob)

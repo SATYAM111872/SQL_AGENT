@@ -1,0 +1,9 @@
+# Evidence-driven repair plan
+
+Both prior runs are development data. The 47 prior predictions contain 15 exact matches, 29 executed models with schema mismatches, two with row mismatches only, and one execution failure. Missing fields accounted for 84 of 118 unmatched expected name/type pairs, including 10 on the failed execution. The remaining 34 were type mismatches. There were 30 extras. The previous projection policy treated a wider upstream as evidence for including more fields, even though a source name often changes or disappears during transformation.
+
+1. Restore published model types and test constraints omitted from the stripped benchmark workspaces. Derive required fields from literal references in direct consumers and singular tests. Resolve aliases and simple passthrough CTEs, and decline ambiguous joins. Exclude the target SQL, generated artifacts, reference schemas and expected rows.
+2. Review the stored prediction against those constraints in a read-only DuckDB session. Surface missing fields, declared type conflicts, failing tests and execution errors. Distinguish an absence of evidence from proof of correctness.
+3. Spend one model request only on a concrete issue. Rebuild via the existing isolated dbt runner. Keep the original unless the new output executes, fixes every observed violation and introduces no new observed violation.
+4. Freeze the policy and review all 47 predictions before grading. Report trigger counts, exact gains and losses, coverage and incremental cost separately for each cohort. Compare with the original grader and make every decision auditable. Do not claim a fresh benchmark or silently change the default.
+5. Test ambiguous joins, source isolation, validation, fallback and offline artifact checks. Run the full suite, lint and secret scan before publishing.

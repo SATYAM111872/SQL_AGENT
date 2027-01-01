@@ -2,15 +2,15 @@
 
 A Python agent for generating and repairing dbt models in DuckDB. It inspects repository metadata, proposes SQL edits, checks dependencies and Jinja, runs dbt on an isolated copy and records the evidence for each candidate.
 
-[Evaluation results](reports/grounded/results.md) ? [Interactive model explorer](reports/grounded/explorer.html) ? [Reproduce the study](reports/grounded/method.md)
+[Results and failure analysis](reports/review/results.md) ? [Interactive model explorer](reports/grounded/explorer.html) ? [Experiment plan](reports/review/plan.md)
 
 ## Results at a glance
 
-The grounded policy improved strict matches from **7 to 12 of 30** on the same development models across four repositories. All seven baseline successes were retained. The new run compiled 30, executed 29 and matched 232 of 295 typed columns. Mean latency was 13.22 seconds, including rate-limit waits. An exact match requires every named column and type plus the complete multiset of rows.
+On 47 development models across six repositories, an optional review of downstream SQL and published dbt tests raised strict matches from **15 to 19**. Typed field coverage went from 71.8% to 77.5%. The reviewer requested 16 revisions and kept 13. Four fixed the entire output. All 15 prior successes were retained without edits.
 
-On a **separate 17-model transfer check**, all 17 ran and three matched exactly. Sparse documentation remains a major limitation. Across the two evaluations, generated SQL is graded against independently authored public model implementations. No official leaderboard score is implied.
+A strict match requires a changed target, successful execution, every required column and type, no extras and all rows including duplicates. Review adds latency. Average total time was 17.07 seconds for the first cohort and 18.14 seconds for the second. Both cohorts have informed development.
 
-Download the HTML explorer and open it locally to compare the archived V6 baseline, first attempts and selected candidates. Filter by project, error category, gains, losses or repairs. The second tab reports a separate 17-model transfer check.
+Download the HTML explorer and open it locally. Select **With review** to compare the prior output and reviewed selection, or **Grounded only** to inspect the [earlier experiment](reports/grounded/results.md).
 
 ## Try it on your own dbt project
 
@@ -22,6 +22,16 @@ sql-agent local --variant grounded --project ./shop --database ./inputs.duckdb -
 ```
 
 The first command profiles date formats locally and shows when a staging declaration appears incomplete. The second uses hosted inference and allows one targeted repair. Review the suggested fields before enabling generation on private data. The general CLI default remains V1.
+
+### Review an existing prediction
+
+For one top-level SQL file backed by physical DuckDB inputs, inspect the generated model against the real project?s downstream field references, declared types and supported tests. Use the folder containing `contract.json`, `prediction.json` and `prediction.duckdb` from the original run. Pick a new output directory.
+
+```powershell
+sql-agent-review --project ./shop --model stg_orders --prediction ./runs/RUN_ID/local --output ./runs/orders-check
+```
+
+The default is local and read-only with respect to your project. Inspect `review.json` for issues and their source files. To permit one hosted revision, use a different output directory and add `--repair --database ./inputs.duckdb`. Only use a trusted original input database. The request includes the prior SQL, task, input metadata and extracted requirements. `selected.json` holds the chosen SQL. A successful local review can still miss business logic errors.
 
 <details>
 <summary>Previous experiments and baselines</summary>

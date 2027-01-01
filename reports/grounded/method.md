@@ -47,7 +47,6 @@ python scripts/transfer_study.py fetch
 python scripts/transfer_study.py prepare
 python scripts/transfer_study.py infer
 python scripts/score_grounded.py transfer
-python scripts/grounded_report.py
 ```
 
-The JSON files contain per-task measurements. The offline HTML embeds only those measurements and works without a web server. Regenerating it will replace the local copy. Running costs are estimates from configured input and output prices, excluding local compute. Timings include model quota waits and dbt checks, excluding preparation and reference grading. Some inference overlapped with local tests and verification.
+The [review follow-up](../review/results.md) adds the second stage and regenerates the combined HTML. The JSON files contain per-task measurements. The offline HTML embeds only those measurements and works without a web server. Regenerating it will replace the local copy. Running costs are estimates from configured input and output prices, excluding local compute. Timings include model quota waits and dbt checks, excluding preparation and reference grading. Some inference overlapped with local tests and verification.

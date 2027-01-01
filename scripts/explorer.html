@@ -24,6 +24,7 @@ meter{width:80px;display:block;height:10px;accent-color:#137864}
 <p id="note"></p>
 <section id="stats" aria-label="Selection metrics" aria-live="polite"></section>
 <div class="tools">
+<label>Evaluation<select id="mode"><option>With review</option><option>Grounded only</option></select></label>
 <label>Repository<select id="repo"></select></label>
 <label>Result<select id="result"><option value="">All results</option><option>Exact</option><option>Schema mismatch</option><option>Row mismatch</option><option>Execution failure</option><option>Repaired</option><option>Gained</option><option>Lost</option></select></label>
 <label>Model<input type="search" id="search" placeholder="Filter by model name"></label>
@@ -32,7 +33,8 @@ meter{width:80px;display:block;height:10px;accent-color:#137864}
 </div>
 <div class="box" tabindex="0" role="region" aria-label="Scrollable model results"><table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
 <details><summary>How to read this report</summary>
-<p>The baseline is the archived V6 result on the same development model. First and final refer to the grounded policy before and after candidate selection. A repair attempt can leave the original candidate selected. Gained and Lost compare final correctness against V6 on development data.</p>
+<p>With review compares the original grounded run with its reviewed selection, including both stages of latency and cost. Gained and Lost compare these stages. Review decisions describe local checks. Exact requires an independent match.</p>
+<p>For Grounded only, the baseline is the archived V6 result on the same development model. First and final refer to the grounded policy before and after candidate selection. A repair attempt can leave the original candidate selected. Gained and Lost compare final correctness against V6 on development data.</p>
 <p>Typed coverage counts the required column names with matching DuckDB types. For execution failures all required fields count as missing. Latency includes provider waits and dbt checks. Cost estimates use configured token rates.</p>
 </details>
 <footer>Offline snapshot · No official upstream score · See the accompanying results and method for scope and limitations.</footer></main>
@@ -49,9 +51,10 @@ const result=c=>c.strict?"Exact":!c.ran?"Execution failure":c.exact_schema?"Row 
 const pct=(a,b)=>b?(100*a/b).toFixed(1)+"%":"—";
 const mark=(r,ok)=>add(r,"td",ok?"Exact":"Miss",ok?"good":"muted");
 function render(){
- const dev=cohort==="paired", f=$("result").value, term=$("search").value.trim().toLowerCase();
- const prior=c=>base.get(c.repo+"/"+c.task);
- const list=data[cohort].filter(c=>(!$("repo").value||c.repo===$("repo").value)&&c.task.toLowerCase().includes(term)&&
+ const reviewing=$("mode").selectedIndex===0, dev=reviewing||cohort==="paired", f=$("result").value, term=$("search").value.trim().toLowerCase();
+ const prior=c=>reviewing?{strict:c.before}:base.get(c.repo+"/"+c.task);
+ const selected=data[cohort].map(c=>reviewing?{...c.review,repaired:c.review.attempted_edit,trigger:c.review.decision.replaceAll("_"," "),seconds:c.seconds+c.review.seconds,usd:c.usd+c.review.usd}:c);
+ const list=selected.filter(c=>(!$("repo").value||c.repo===$("repo").value)&&c.task.toLowerCase().includes(term)&&
  (!f||f===result(c)||(f==="Repaired"&&c.repaired)||(dev&&((f==="Gained"&&c.strict&&!prior(c).strict)||(f==="Lost"&&!c.strict&&prior(c).strict)))));
  const by=["task","missing","wrong_types","seconds"][$("sort").selectedIndex];
  list.sort((a,b)=>by==="task"?a.task.localeCompare(b.task):b[by]-a[by]);
@@ -64,10 +67,10 @@ function render(){
  metric("Execution",pct(sum("ran"),n),sum("repaired")+" repairs attempted");
  metric("Mean time",n?(sum("seconds")/n).toFixed(2)+" s":"—",n?"$"+(sum("usd")/n).toFixed(6)+" per task":"No selection");
  $("head").replaceChildren();$("rows").replaceChildren();
- for(const h of ["Model",...(dev?["V6"]:[]),"First","Final","Typed","Missing","Wrong type","Extra","Repair","Seconds"])add($("head"),"th",h);
+ for(const h of ["Model",...(reviewing?["Grounded"]:dev?["V6","First"]:["First"]),"Final","Typed","Missing","Wrong type","Extra","Repair","Seconds"])add($("head"),"th",h);
  for(const c of list){
   const r=add($("rows"),"tr","");add(add(r,"td",c.task),"small",c.repo);
-  if(dev)mark(r,prior(c).strict);mark(r,c.first_strict);add(r,"td",result(c),c.strict?"good":"bad");
+  if(dev)mark(r,prior(c).strict);if(!reviewing)mark(r,c.first_strict);add(r,"td",result(c),c.strict?"good":"bad");
   const m=add(add(r,"td",c.covered+" / "+c.expected),"meter","");m.max=c.expected;m.value=c.covered;
   for(const value of [c.missing,c.wrong_types,c.extra,c.trigger||"—",c.seconds.toFixed(2)])add(r,"td",value);
  }
@@ -76,13 +79,14 @@ function render(){
 function choose(id){
  cohort=id;
  for(const k of ["paired","transfer"])$(k).setAttribute("aria-pressed",String(k===id));
- $("note").textContent=id==="paired"?"Identical inputs and tasks across four repositories. These models informed development.":"Two additional repositories with different fixtures. One shares the Jaffle Shop theme with earlier work. No paired baseline.";
+ $("note").textContent=id==="paired"?"Identical inputs and tasks across four repositories. These models informed development.":"Two additional repositories with different fixtures. One shares the Jaffle Shop theme with earlier work. Both cohorts are now development data.";
  $("repo").replaceChildren(new Option("All repositories",""));
  for(const r of [...new Set(data[id].map(c=>c.repo))].sort())$("repo").add(new Option(r,r));
- for(const o of $("result").options)o.disabled=id!=="paired"&&["Gained","Lost"].includes(o.value);
+ for(const o of $("result").options)o.disabled=$("mode").selectedIndex!==0&&id!=="paired"&&["Gained","Lost"].includes(o.value);
  $("search").value="";$("result").selectedIndex=0;$("sort").selectedIndex=0;render()
 }
 for(const k of ["paired","transfer"])$(k).onclick=()=>choose(k);
 for(const k of ["repo","result","search","sort"])$(k).oninput=render;
+$("mode").oninput=()=>choose(cohort);
 $("reset").onclick=()=>choose(cohort);choose(cohort)
 </script></html>
