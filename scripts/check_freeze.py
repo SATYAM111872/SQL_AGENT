@@ -21,6 +21,8 @@ def fingerprint():
         Path("scripts/fresh_tasks.py"),
         Path("scripts/contract_study.py"),
         Path("scripts/compare_repair.py"),
+        Path("scripts/compare_lineage.py"),
+        Path("scripts/replay_reconstruction.py"),
     ]
     return {p.as_posix(): digest(p) for p in files}
 
@@ -33,8 +35,8 @@ def verify(ids=()):
         raise ValueError("Defaults changed")
     if frozen["system_sha256"] != hashlib.sha256(SYSTEM.encode()).hexdigest():
         raise ValueError("Prompt changed")
-    release = Path("configs/contract_release.json")
-    active = load(release) if release.is_file() else frozen
+    release = Path("configs/lineage_release.json")
+    active = load(release)
     if active["source_sha256"] != fingerprint():
         raise ValueError("Source changed")
     known = load(Path("configs/splits.json"))

@@ -1,6 +1,16 @@
 # SQL Engineering Agent
 
-**Schema-aware study** — [Latest development and external results](reports/contracts/results.md) · [Policies and reproduction](docs/contracts.md). The selected V6 policy exactly reconstructed 1/5 targets on a separate public project, including all nine columns and 99 rows of orders. V5 is the frozen V1 baseline. V6–V9 are experiment options. All Spider2 results are development measurements.
+**Latest improvement** | [Source mapping and paired results](reports/lineage/results.md) | [Offline interactive comparison](reports/lineage/comparison.html)
+
+V6 now follows upstream SQL aliases, distinguishes seed refs from declared sources and recognizes partially documented staging models. Preview a local output contract without sending any model requests.
+
+```powershell
+sql-agent contract --project PATH_TO_DBT_PROJECT --database PATH_TO_INPUT.duckdb --objective "Build stg_invoices"
+```
+
+The command stages a temporary project and prints a JSON plan. For generation, use `sql-agent local` with the same arguments plus `--variant v6`. The general default remains V1. Download the comparison HTML and open it in a browser for task filters and before-and-after measurements.
+
+**Earlier schema-aware study** — [Latest development and external results](reports/contracts/results.md) · [Policies and reproduction](docs/contracts.md). The selected V6 policy exactly reconstructed 1/5 targets on a separate public project, including all nine columns and 99 rows of orders. V5 is the frozen V1 baseline. V6–V9 are experiment options. All Spider2 results are development measurements.
 
 **Earlier measurements** are in the [paired V1 and V2 development study](reports/development.md). All previously inspected tasks count as development data. The old test label records the original split only. Upstream credit, execution attribution and exact reference comparison are reported separately. V1 remains the default.
 
@@ -165,7 +175,7 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/tasks/run -Headers $he
 
 ## Limits and reproducibility
 
-The latest offline suite passed 85 tests with one Starlette/AnyIO deprecation warning. The CLI demo and dashboard were verified locally.
+The latest offline suite passed 100 tests with one Starlette/AnyIO deprecation warning. The CLI demo and dashboard were verified locally.
 
 Measured on Windows 11 x64, 12 logical CPUs, Python 3.12.1, no local GPU inference. Versions are recorded in requirements.lock. Timings include model rate waits and varied during concurrent database downloads and scoring. The model endpoint does not guarantee deterministic output. The split seed applies only to data selection.
 

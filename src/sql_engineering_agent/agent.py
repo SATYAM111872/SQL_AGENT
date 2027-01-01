@@ -189,10 +189,15 @@ def solve(run, task, objective, source, db, folder, variant, client):
         if variant in ("v6", "v7", "v8", "v9"):
             from .contracts import build_contract, plan_context, validate_outputs
 
-            contract = tool("contract_created", build_contract, root, repo, objective)
+            contract = tool("contract_created", build_contract, root, repo, objective, schema)
             save(folder / "contract.json", contract)
             prompt["context"] = plan_context(
                 root, repo, schema, contract, data, variant != "v6", cfg.max_input - 6500
+            )
+            trace(
+                "source_map",
+                included=bool(prompt["context"].get("input_fields")),
+                available=len(contract["inputs"]),
             )
         if planned:
             plan = ask("plan", Plan, prompt).model_dump()

@@ -1,5 +1,7 @@
 # Output contracts and independent reconstruction
 
+This document describes the original frozen study. Its source hashes are pinned to [commit 5c1ec25](https://github.com/SATYAM111872/SQL_AGENT/tree/5c1ec2558a214edd36f5eb93d82e0172871d42d7). Use that revision in a separate worktree for the original fresh evaluation. The current [source mapping study](../reports/lineage/results.md) reuses those tasks as development data.
+
 The agent derives a contract from the task, dbt YAML, descriptions, tests and the model graph. It never receives target reference schemas, target SQL from the separate reconstruction source, or expected rows. In Spider2, the supplied starting project can contain an existing implementation to edit. The pipeline removes known target relations from the database inventory in the contract prompt.
 
 ## Policies

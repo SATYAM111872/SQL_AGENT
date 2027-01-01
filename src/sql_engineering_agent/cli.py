@@ -61,6 +61,7 @@ def main(argv=None):
     for cmd in (
         "setup",
         "inspect",
+        "contract",
         "run",
         "demo",
         "local",
@@ -82,7 +83,7 @@ def main(argv=None):
             p.add_argument("--task", required=True)
         if cmd in ("run", "evaluate", "demo", "local"):
             p.add_argument("--variant", choices=VARIANTS, default="v2" if cmd == "demo" else DEFAULT)
-        if cmd == "local":
+        if cmd in ("local", "contract"):
             p.add_argument("--project", type=Path, required=True)
             p.add_argument("--database", type=Path, required=True)
             p.add_argument("--objective", required=True)
@@ -113,6 +114,12 @@ def main(argv=None):
         setup(a.source, a.split, a.limit, a.task)
     if a.cmd == "demo":
         evaluate(variant=a.variant, demo=True)
+    if a.cmd == "contract":
+        from .contracts import inspect_contract
+
+        if not a.database.is_file() or a.database.suffix != ".duckdb":
+            root.error("Expected an existing DuckDB file")
+        print(json.dumps(inspect_contract(a.project, a.database, a.objective), indent=2, default=str))
     if a.cmd == "local":
         local(a)
     if a.cmd == "inspect":

@@ -173,7 +173,7 @@ def evaluate(
             ids=ids,
             config=asdict(cfg),
             revision=None if demo else REV,
-            pipeline_revision="contract-v1"
+            pipeline_revision="contract-lineage-bounded"
             if variant in ("v6", "v7", "v8", "v9")
             else "dependency-index-v3.1",
             seed=SEED,

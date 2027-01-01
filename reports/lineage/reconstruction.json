@@ -1,0 +1,133 @@
+{
+  "run": "lineage_replay",
+  "split": "development",
+  "totals": {
+    "strict": 2,
+    "exact_schema": 2,
+    "ran": 5,
+    "checks": 5,
+    "compiled": 5,
+    "compile_attempted": 5,
+    "covered": 24,
+    "expected": 27,
+    "calls": 5,
+    "tokens": 8198,
+    "seconds": 52.921000000002095,
+    "usd": 0.00380075,
+    "scheduled": 5,
+    "attempted": 5,
+    "graded": 5,
+    "upstream_credit": null
+  },
+  "cases": [
+    {
+      "task": "customers",
+      "status": "passed",
+      "reason": "checks_passed",
+      "changed_files": [
+        "models/customers.sql"
+      ],
+      "ran": true,
+      "checks": true,
+      "strict": false,
+      "compiled": true,
+      "compile_attempted": true,
+      "seconds": 11.375,
+      "calls": 1,
+      "tokens": 2266,
+      "usd": 0.001084,
+      "expected": 7,
+      "covered": 6,
+      "exact_schema": false,
+      "full_match": false
+    },
+    {
+      "task": "orders",
+      "status": "passed",
+      "reason": "checks_passed",
+      "changed_files": [
+        "models/orders.sql"
+      ],
+      "ran": true,
+      "checks": true,
+      "strict": true,
+      "compiled": true,
+      "compile_attempted": true,
+      "seconds": 11.48399999999674,
+      "calls": 1,
+      "tokens": 2233,
+      "usd": 0.00118575,
+      "expected": 9,
+      "covered": 9,
+      "exact_schema": true,
+      "full_match": true
+    },
+    {
+      "task": "stg_customers",
+      "status": "passed",
+      "reason": "checks_passed",
+      "changed_files": [
+        "models/staging/stg_customers.sql"
+      ],
+      "ran": true,
+      "checks": true,
+      "strict": true,
+      "compiled": true,
+      "compile_attempted": true,
+      "seconds": 9.703000000008615,
+      "calls": 1,
+      "tokens": 1224,
+      "usd": 0.0005035,
+      "expected": 3,
+      "covered": 3,
+      "exact_schema": true,
+      "full_match": true
+    },
+    {
+      "task": "stg_orders",
+      "status": "passed",
+      "reason": "checks_passed",
+      "changed_files": [
+        "models/staging/stg_orders.sql"
+      ],
+      "ran": true,
+      "checks": true,
+      "strict": false,
+      "compiled": true,
+      "compile_attempted": true,
+      "seconds": 10.530999999988126,
+      "calls": 1,
+      "tokens": 1230,
+      "usd": 0.00050375,
+      "expected": 4,
+      "covered": 3,
+      "exact_schema": false,
+      "full_match": false
+    },
+    {
+      "task": "stg_payments",
+      "status": "passed",
+      "reason": "checks_passed",
+      "changed_files": [
+        "models/staging/stg_payments.sql"
+      ],
+      "ran": true,
+      "checks": true,
+      "strict": false,
+      "compiled": true,
+      "compile_attempted": true,
+      "seconds": 9.828000000008615,
+      "calls": 1,
+      "tokens": 1245,
+      "usd": 0.00052375,
+      "expected": 4,
+      "covered": 3,
+      "exact_schema": false,
+      "full_match": false
+    }
+  ],
+  "fixed": [
+    "stg_customers"
+  ],
+  "broken": []
+}

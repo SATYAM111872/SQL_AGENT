@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQL Agent | Contract comparison</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f5;color:#142b34;margin:0;font:15px/1.55 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:40px 24px}header,nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid #cad7d6}header strong,.label{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#096458}
+h1{font-size:clamp(26px,4vw,40px);margin:24px 0 4px;letter-spacing:-.04em}p{margin:4px 0 22px;color:#4a6069}
+button,select{border-radius:7px;border:1px solid #bad0ce;background:white;color:inherit;font:inherit;padding:8px 16px;cursor:pointer}
+button[aria-pressed=true]{background:#164939;color:white;border-color:#164939}button:focus-visible,select:focus-visible{outline:3px solid #e98f38}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(189px,1fr));gap:12px;margin:18px 0 28px}
+article,.panel{border:1px solid #dae2e2;border-radius:10px;background:white;padding:18px}article b{display:block;font-size:28px;font-weight:650;letter-spacing:-.04em}
+article span{font-size:14px;color:#576971}.controls{margin-bottom:12px}h2{margin:0;font-size:19px}.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}td,th{text-align:left;border-top:1px solid #e4eaea;padding:12px 8px;font-variant-numeric:tabular-nums}th{font-size:12px;color:#496069}td:first-child{font-weight:550}
+progress{vertical-align:middle;accent-color:#0f7c68;width:74px;margin-right:9px}.good{color:#006649}.bad{color:#9c3e20}footer{margin:20px 0;font-size:14px;color:#53656d}small{color:#46616a}
+</style>
+<main>
+<header><strong>SQL Agent &nbsp; / &nbsp; V6</strong><small>Development study · Previously evaluated tasks</small></header>
+<h1>Did the source map improve outputs?</h1>
+<p>Compare the original contract with the revised generation policy on identical tasks.</p>
+<nav aria-label="Dataset"><div id="buttons"></div><small id="counts"></small></nav>
+<div class="grid" id="cards" aria-live="polite"></div>
+<section class="panel"><div class="controls"><h2>Task comparison</h2>
+<select id="filter" aria-label="Filter tasks"><option value="all">All tasks</option><option value="changes">Changed results</option><option value="missed">Missing strict match</option><option value="local">Passed locally, missed strict</option></select></div>
+<div class="scroll"><table><thead><tr><th>Model or task</th><th>Fields before</th><th>Fields after</th><th>Local checks</th><th>Strict match</th><th>Final result</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<footer>Fields count matching names and types on materialized targets. A strict match requires all expected columns and types, equal rows including duplicates, and passing checks. Spider2 also requires evaluator credit over a failing starting control. Timings include local execution. Filters affect only the task table.</footer>
+</main>
+<script>
+const data={"Jaffle Shop": {"baseline": {"customers": {"covered": 0, "expected": 7, "strict": false, "schema": false, "checks": false, "s": 9.73, "reason": "missing column"}, "orders": {"covered": 9, "expected": 9, "strict": true, "schema": true, "checks": true, "s": 11.03, "reason": "checks passed"}, "stg_customers": {"covered": 0, "expected": 3, "strict": false, "schema": false, "checks": false, "s": 1.88, "reason": "incorrect ref"}, "stg_orders": {"covered": 2, "expected": 4, "strict": false, "schema": false, "checks": true, "s": 8.67, "reason": "checks passed"}, "stg_payments": {"covered": 2, "expected": 4, "strict": false, "schema": false, "checks": true, "s": 9.0, "reason": "checks passed"}}, "revised": {"customers": {"covered": 6, "expected": 7, "strict": false, "schema": false, "checks": true, "s": 11.38, "reason": "checks passed"}, "orders": {"covered": 9, "expected": 9, "strict": true, "schema": true, "checks": true, "s": 11.48, "reason": "checks passed"}, "stg_customers": {"covered": 3, "expected": 3, "strict": true, "schema": true, "checks": true, "s": 9.7, "reason": "checks passed"}, "stg_orders": {"covered": 3, "expected": 4, "strict": false, "schema": false, "checks": true, "s": 10.53, "reason": "checks passed"}, "stg_payments": {"covered": 3, "expected": 4, "strict": false, "schema": false, "checks": true, "s": 9.83, "reason": "checks passed"}}, "scheduled": 5}, "Spider2": {"baseline": {"lever001": {"covered": 22, "expected": 27, "strict": false, "schema": false, "checks": true, "s": 18.41, "reason": "checks passed"}, "maturity001": {"covered": 29, "expected": 29, "strict": true, "schema": true, "checks": true, "s": 11.49, "reason": "checks passed"}, "analytics_engineering001": {"covered": 41, "expected": 96, "strict": false, "schema": false, "checks": false, "s": 11.44, "reason": "test"}, "inzight001": {"covered": 0, "expected": 16, "strict": false, "schema": false, "checks": false, "s": 16.36, "reason": "runtime"}, "salesforce001": {"covered": 3, "expected": 12, "strict": false, "schema": false, "checks": true, "s": 17.92, "reason": "checks passed"}, "google_play001": {"covered": 0, "expected": 45, "strict": false, "schema": false, "checks": false, "s": 14.8, "reason": "missing column"}, "google_play002": {"covered": 13, "expected": 25, "strict": false, "schema": false, "checks": true, "s": 15.58, "reason": "checks passed"}, "sap001": {"covered": 0, "expected": 206, "strict": false, "schema": false, "checks": false, "s": 17.83, "reason": "missing table"}}, "revised": {"lever001": {"covered": 22, "expected": 27, "strict": false, "schema": false, "checks": true, "s": 19.47, "reason": "checks passed"}, "maturity001": {"covered": 29, "expected": 29, "strict": true, "schema": true, "checks": true, "s": 12.22, "reason": "checks passed"}, "analytics_engineering001": {"covered": 41, "expected": 96, "strict": false, "schema": false, "checks": false, "s": 11.67, "reason": "test"}, "inzight001": {"covered": 0, "expected": 16, "strict": false, "schema": false, "checks": false, "s": 23.16, "reason": "unsafe"}, "salesforce001": {"covered": 3, "expected": 12, "strict": false, "schema": false, "checks": true, "s": 30.48, "reason": "checks passed"}, "google_play001": {"covered": 0, "expected": 45, "strict": false, "schema": false, "checks": false, "s": 17.88, "reason": "missing column"}, "google_play002": {"covered": 13, "expected": 25, "strict": false, "schema": false, "checks": true, "s": 17.86, "reason": "checks passed"}, "sap001": {"covered": 0, "expected": 206, "strict": false, "schema": false, "checks": false, "s": 20.78, "reason": "missing table"}}, "scheduled": 9}}, el=id=>document.getElementById(id)
+let cohort=Object.keys(data)[0]
+function put(parent,tag,value){const node=document.createElement(tag);node.textContent=value;parent.append(node);return node}
+for(const name of Object.keys(data)){const button=put(el("buttons"),"button",name);button.onclick=()=>{cohort=name;draw()}}
+function draw(){
+ const {baseline:a,revised:b,scheduled}=data[cohort],keys=Object.keys(b),n=keys.length,filter=el("filter").value
+ for(const button of el("buttons").children)button.setAttribute("aria-pressed",String(button.textContent===cohort))
+ el("counts").textContent=scheduled+" scheduled · "+n+" attempted · "+n+" graded"
+ const sum=(set,k)=>keys.reduce((x,id)=>x+Number(set[id][k]),0)
+ el("cards").replaceChildren()
+ for(const [label,k,total] of [["Strict matches","strict",n],["Typed fields","covered",sum(b,"expected")],["Local passes","checks",n],["Mean time","s",0]]){
+ const card=put(el("cards"),"article",""),show=set=>total?sum(set,k)+" / "+total:(sum(set,k)/n).toFixed(2)+" s"
+ put(card,"div",label).className="label";put(card,"b",show(b));put(card,"span","Previously "+show(a))}
+ const rows=el("rows");rows.replaceChildren()
+ for(const id of keys){
+ const x=a[id],y=b[id],changed=["strict","covered","checks"].some(k=>x[k]!==y[k])
+ if(filter==="changes"&&!changed||filter==="missed"&&y.strict||filter==="local"&&(!y.checks||y.strict))continue
+ const row=put(rows,"tr","");put(row,"td",id)
+ for(const m of [x,y]){const c=put(row,"td",""),bar=put(c,"progress","");bar.max=m.expected;bar.value=m.covered;bar.setAttribute("aria-label","Matching fields");put(c,"span",m.covered+"/"+m.expected)}
+ for(const k of ["checks","strict"]){const show=v=>v?"Pass":"Fail";put(row,"td",show(x[k])+" → "+show(y[k])).className=y[k]?"good":"bad"}
+ put(row,"td",y.strict?"Exact match":y.checks?(y.schema?"Row mismatch":"Schema mismatch"):y.reason)
+ }
+ if(!rows.children.length)put(put(rows,"tr",""),"td","No tasks match this filter.").colSpan=6
+}
+el("filter").onchange=draw;draw()
+</script></html>

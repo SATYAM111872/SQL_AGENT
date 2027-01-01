@@ -43,7 +43,7 @@ def rules(tests):
                 yield k, opts.get("arguments", opts)
 
 
-def build_contract(root, repo, objective):
+def build_contract(root, repo, objective, schema=None):
     docs = repo["declarations"]
     tokens = words(objective)
 
@@ -95,7 +95,10 @@ def build_contract(root, repo, objective):
         def extract(pattern):
             return [s for s in annotations if re.search(pattern, s, re.I)][:10]
 
+        config = model.get("config") or {}
         outputs[name] = dict(
+            enforced=(config.get("contract") or {}).get("enforced") is True,
+            projection_mode="exact",
             path=repo["models"].get(name, {}).get("path"),
             description=info["description"],
             columns=columns,
@@ -109,7 +112,12 @@ def build_contract(root, repo, objective):
             ),
             duplicates=extract(r"\b(unique|distinct|duplicate\w*|latest|earliest|first|last)\b"),
         )
-    return dict(request=objective, outputs=outputs)
+    contract = dict(request=objective, outputs=outputs)
+    if schema is not None:
+        from .lineage import enrich
+
+        enrich(root, repo, schema, contract)
+    return contract
 
 
 def plan_context(root, repo, schema, contract, data, aware, limit):
@@ -118,17 +126,33 @@ def plan_context(root, repo, schema, contract, data, aware, limit):
     data.pop("missing_models", None)
     data.pop("columns", None)
     # Do not use any target relation as its own schema oracle.
-    data["relations"] = {k: v for k, v in schema["relations"].items() if k.split(".")[-1] not in targets}
+    hidden = {name.casefold() for name in targets}
+    data["relations"] = {
+        k: v for k, v in schema["relations"].items() if k.split(".")[-1].casefold() not in hidden
+    }
     plan = {}
     for n, doc in targets.items():
         plan[n] = {k: v for k, v in doc.items() if k != "columns" and v}
-        plan[n]["exact_projection"] = {
+        plan[n]["minimum_projection" if doc["projection_mode"] == "minimum" else "exact_projection"] = {
             k: [v["type"], v["description"]] for k, v in doc["columns"].items()
         }
     data["output_contract"] = plan
     data["requirements"] = (
         "Implement every output. Use each exact_projection key as a final alias once, in order, with the specified type when present. No helper columns or star in the final projection. For undocumented attributes follow the request and source conventions. Plan the grain first, reduce one-to-many inputs before joining, preserve unmatched rows where required, and explain filters, key choices, duplicate handling and aggregations. Preserve existing model logic when extending a file."
     )
+    lineage_rules = ""
+    if contract.get("inputs"):
+        data["input_fields"] = dict(contract["inputs"])
+        data["possible_joins"] = dict(contract["possible_joins"])
+        lineage_rules = (
+            " Use exact dbt calls from input_fields inside double braces. Seeds always use ref, never source. "
+            "Projection columns are names exposed AFTER upstream renames. Join on those names, never on their raw predecessors. "
+            "Shared keys are hints, not foreign key constraints. Preserve missing aggregates as NULL unless the task specifies a default. "
+            "For minimum_projection the YAML lists only tested fields. Include every field from staging_input once, "
+            "applying rename_hint and conventional aliases, keeping dates, foreign keys and measures. "
+            "Use simple staging projections without joins or aggregation unless requested."
+        )
+        data["requirements"] += lineage_rules
     if aware:
         relevant = words(contract["request"] + " " + " ".join(targets))
         fields = {c for d in targets.values() for c in d["columns"]}
@@ -161,18 +185,54 @@ def plan_context(root, repo, schema, contract, data, aware, limit):
     def size():
         return len(json.dumps(data, default=str, ensure_ascii=False).encode())
 
+    if size() > limit and data.get("input_fields"):
+        # Optional annotations must not evict SQL or input schema evidence.
+        data.pop("input_fields")
+        data.pop("possible_joins")
+        data["requirements"] = data["requirements"].replace(lineage_rules, "")
+        for d in plan.values():
+            if "minimum_projection" in d:
+                data["requirements"] += (
+                    " Retain every staging_input field once, applying the documented aliases."
+                )
+            else:
+                d.pop("projection_mode", None)
+                d.pop("enforced", None)
     if size() > limit:
         for d in plan.values():
-            if len(d["exact_projection"]) > 50:
+            if len(d.get("exact_projection", {})) > 50:
                 d["exact_projection"] = {k: v[0] for k, v in d["exact_projection"].items()}
     if size() > limit:
         data["relations"] = {name: list(meta["columns"]) for name, meta in data["relations"].items()}
     if size() > limit and len(data.get("sql", {})) > 3:
         data["sql"] = {name: text[:1000] for name, text in data["sql"].items()}
-    for key in ("upstream", "sources", "relations", "sql", "dependency_plan", "package_models", "flags"):
+    for key in (
+        "possible_joins",
+        "upstream",
+        "sources",
+        "relations",
+        "input_fields",
+        "sql",
+        "dependency_plan",
+        "package_models",
+        "flags",
+    ):
         while size() > limit and data.get(key):
             data[key].popitem()
     return data
+
+
+def inspect_contract(project, database, objective):
+    """Preview exactly the metadata used by generation in a disposable copy."""
+    from tempfile import TemporaryDirectory
+    from pathlib import Path
+    from .repository import Catalog, workspace, inspect_repo, project_root
+
+    with TemporaryDirectory() as tmp:
+        root = Path(tmp) / "project"
+        db = workspace(project_root(project.resolve()), root, database.resolve())
+        recover_metadata(root)
+        return build_contract(root, inspect_repo(root, objective), objective, Catalog().load(db))
 
 
 def validate_outputs(db, contract, steps, project):
@@ -203,7 +263,11 @@ def validate_outputs(db, contract, steps, project):
             extra = sorted(actual.keys() - expected.keys())
             if absent:
                 issues.append(f"{name}: missing {absent}")
-            if extra and expected:
+            if doc.get("projection_mode") == "minimum" and len(actual) < len(doc["input_fields"]):
+                issues.append(
+                    f"{name}: staging projection has {len(actual)} fields for {len(doc['input_fields'])} inputs"
+                )
+            if extra and expected and doc.get("projection_mode") != "minimum":
                 issues.append(f"{name}: unexpected {extra}")
             for k, v in expected.items():
                 typ = v["type"]
