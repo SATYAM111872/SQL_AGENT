@@ -15,7 +15,7 @@ from .execution import Proposal, classify, dbt, patch, verify
 from .provider import Stop, redact
 from .repository import Catalog, context, inspect_repo, workspace
 
-VARIANTS = tuple(f"v{i}" for i in range(10))
+VARIANTS = tuple(f"v{i}" for i in range(10)) + ("grounded",)
 
 
 class Plan(BaseModel):
@@ -163,7 +163,7 @@ def solve(run, task, objective, source, db, folder, variant, client):
 
     try:
         local = tool("workspace_created", workspace, source, root, db)
-        if variant in ("v6", "v7", "v8", "v9"):
+        if variant in ("v6", "v7", "v8", "v9", "grounded"):
             from .contracts import recover_metadata
 
             recover_metadata(root)
@@ -186,14 +186,26 @@ def solve(run, task, objective, source, db, folder, variant, client):
                 "Use listed local refs or installed package_models. Qualify package refs with ref('package','model'). Only call source with a listed source pair. Implement missing dependencies required by downstream models in the same batch. Reuse exact paths in allowed_local_refs. Use declared sources or existing physical input tables in SQL, never an existing output as its own input. Do not recreate a raw table or edit _agent_inputs."
             )
         contract = None
-        if variant in ("v6", "v7", "v8", "v9"):
+        if variant in ("v6", "v7", "v8", "v9", "grounded"):
             from .contracts import build_contract, plan_context, validate_outputs
 
             contract = tool("contract_created", build_contract, root, repo, objective, schema)
+            if variant == "grounded":
+                from .grounding import reconcile, guide
+
+                tool("input_profiled", reconcile, contract, schema, local)
             save(folder / "contract.json", contract)
             prompt["context"] = plan_context(
-                root, repo, schema, contract, data, variant != "v6", cfg.max_input - 6500
+                root,
+                repo,
+                schema,
+                contract,
+                data,
+                variant not in ("v6", "grounded"),
+                cfg.max_input - 6500,
             )
+            if variant == "grounded":
+                guide(prompt["context"], contract, cfg.max_input - 6500)
             trace(
                 "source_map",
                 included=bool(prompt["context"].get("input_fields")),
@@ -208,7 +220,7 @@ def solve(run, task, objective, source, db, folder, variant, client):
             0
             if variant in ("v0", "v1", "v5", "v6", "v7", "v8")
             else min(1, cfg.repairs)
-            if variant == "v9"
+            if variant in ("v9", "grounded")
             else cfg.repairs
         )
         for turn in range(rounds + 1):
@@ -267,7 +279,7 @@ def solve(run, task, objective, source, db, folder, variant, client):
                             "stderr": safe_error(step["stderr"]),
                         }
                     )
-                if not error and variant in ("v8", "v9"):
+                if not error and variant in ("v8", "v9", "grounded"):
                     issues = tool(
                         "contract_checked", validate_outputs, local, contract, steps, repo["project"]
                     )
@@ -317,7 +329,7 @@ def solve(run, task, objective, source, db, folder, variant, client):
             if signature in seen or error == "no_progress":
                 state.reason = "repeated_failure"
                 break
-            if variant == "v9" and error not in {
+            if variant in ("v9", "grounded") and error not in {
                 "contract",
                 "missing_column",
                 "missing_table",
@@ -345,6 +357,8 @@ def solve(run, task, objective, source, db, folder, variant, client):
                 prompt["context"] = plan_context(
                     root, repo, schema, contract, prompt["context"], True, room
                 )
+                if variant == "grounded":
+                    guide(prompt["context"], contract, room)
             save(folder / "checkpoint.json", asdict(state))
         if state.status == "running":
             state.status = "failed"

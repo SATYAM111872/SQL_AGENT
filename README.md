@@ -1,30 +1,40 @@
 # SQL Engineering Agent
 
-**[Public dbt reconstruction study](reports/public_models/results.md)** | [Method and reproduction](reports/public_models/method.md)
+A Python agent for generating and repairing dbt models in DuckDB. It inspects repository metadata, proposes SQL edits, checks dependencies and Jinja, runs dbt on an isolated copy and records the evidence for each candidate.
 
-On 30 models from four public repositories, V6 compiled 30, executed 28 and exactly matched seven. The frozen run covered 204 of 295 typed columns. A separate repair experiment recovered one more model. The independent references expose a gap between generating SQL from complete contracts and reconstructing models from partial documentation.
+[Evaluation results](reports/grounded/results.md) ? [Interactive model explorer](reports/grounded/explorer.html) ? [Reproduce the study](reports/grounded/method.md)
 
-**[Custom analytics evaluation](reports/analytics/results.md)** | [Reproduction guide](reports/analytics/method.md)
+## Results at a glance
 
-V9 generated 30 single-model dbt transformations from explicit contracts over Chinook and Northwind. All 30 matched separate SQLite queries across 87 typed columns and 21,289 rows. Mean agent latency was 11.64 seconds. We authored the tasks and reference queries. Generalization to independently authored dbt projects remains open.
+The grounded policy improved strict matches from **7 to 12 of 30** on the same development models across four repositories. All seven baseline successes were retained. The new run compiled 30, executed 29 and matched 232 of 295 typed columns. Mean latency was 13.22 seconds, including rate-limit waits. An exact match requires every named column and type plus the complete multiset of rows.
 
-**Earlier project reconstruction** | [Source mapping and paired results](reports/lineage/results.md) | [Offline interactive comparison](reports/lineage/comparison.html)
+On a **separate 17-model transfer check**, all 17 ran and three matched exactly. Sparse documentation remains a major limitation. Across the two evaluations, generated SQL is graded against independently authored public model implementations. No official leaderboard score is implied.
 
-V6 now follows upstream SQL aliases, distinguishes seed refs from declared sources and recognizes partially documented staging models. Preview a local output contract without sending any model requests.
+Download the HTML explorer and open it locally to compare the archived V6 baseline, first attempts and selected candidates. Filter by project, error category, gains, losses or repairs. The second tab reports a separate 17-model transfer check.
+
+## Try it on your own dbt project
+
+After setup, preview a contract without a model request. Replace the paths and model name with your own.
 
 ```powershell
-sql-agent contract --project PATH_TO_DBT_PROJECT --database PATH_TO_INPUT.duckdb --objective "Build stg_invoices"
+sql-agent contract --grounded --project ./shop --database ./inputs.duckdb --objective "Build stg_orders"
+sql-agent local --variant grounded --project ./shop --database ./inputs.duckdb --objective "Build stg_orders"
 ```
 
-The command stages a temporary project and prints a JSON plan. For generation, use `sql-agent local` with the same arguments plus `--variant v6`. The general default remains V1. Download the comparison HTML and open it in a browser for task filters and before-and-after measurements.
+The first command profiles date formats locally and shows when a staging declaration appears incomplete. The second uses hosted inference and allows one targeted repair. Review the suggested fields before enabling generation on private data. The general CLI default remains V1.
 
-**Earlier schema-aware study** — [Latest development and external results](reports/contracts/results.md) · [Policies and reproduction](docs/contracts.md). The selected V6 policy exactly reconstructed 1/5 targets on a separate public project, including all nine columns and 99 rows of orders. V5 is the frozen V1 baseline. V6–V9 are experiment options. All Spider2 results are development measurements.
+<details>
+<summary>Previous experiments and baselines</summary>
 
-**Earlier measurements** are in the [paired V1 and V2 development study](reports/development.md). All previously inspected tasks count as development data. The old test label records the original split only. Upstream credit, execution attribution and exact reference comparison are reported separately. V1 remains the default.
+- [Original public V6 run](reports/public_models/results.md) and [adaptation details](reports/public_models/method.md)
+- [30 explicit custom analytics contracts](reports/analytics/results.md) and [SQLite oracle method](reports/analytics/method.md)
+- [Source mapping](reports/lineage/results.md) and [model comparison](reports/lineage/comparison.html)
+- [Schema-aware V5 through V9 study](reports/contracts/results.md) and [policies](docs/contracts.md)
+- [Paired V1 and V2 development study](reports/development.md)
 
-A Python agent that changes dbt projects, runs the changes against an isolated DuckDB copy and records exactly what happened. It supports hosted Gemini generation, bounded repair, reproducible comparisons and a key-free offline demonstration.
+For historical reproduction use the documented release or commit `014a935` for the previous public study. All previously inspected Spider2 tasks count as development data.
 
-A repository task can span sources, intermediate models, tests and undocumented conventions. A SQL statement can compile while referring to the wrong grain or missing an upstream column. This project separates local execution evidence from correctness measured by the Spider2-DBT evaluator.
+</details>
 
 ## Quick start
 

@@ -35,7 +35,7 @@ def verify(ids=()):
         raise ValueError("Defaults changed")
     if frozen["system_sha256"] != hashlib.sha256(SYSTEM.encode()).hexdigest():
         raise ValueError("Prompt changed")
-    release = Path("configs/lineage_release.json")
+    release = Path("configs/grounded_release.json")
     active = load(release)
     if active["source_sha256"] != fingerprint():
         raise ValueError("Source changed")

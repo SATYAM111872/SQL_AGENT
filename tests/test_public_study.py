@@ -18,7 +18,9 @@ from sql_engineering_agent.provider import Config
 
 def test_release_manifest():
     lock = load(study.LOCK)
-    assert lock["policy"] == study.policy(Config(**lock["policy"]["config"]))
+    current = study.policy(Config(**lock["policy"]["config"]))
+    archived = load(Path("configs/lineage_release.json"))["source_sha256"]
+    assert lock["policy"] == {**current, "source": archived}
     assert len(lock["cases"]) == len({e["name"] for e in lock["cases"]}) == 30
     assert len({e["repo"] for e in lock["cases"]}) == 4
     for e in lock["cases"]:

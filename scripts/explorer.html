@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>SQL Agent | Model evaluation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,sans-serif;color:#152e36;background:#f4f6f5}
+main{max-width:1190px;width:94%;margin:auto;padding:42px 0}
+h1{font-size:clamp(26px,4vw,46px);letter-spacing:-.045em;line-height:1.12;margin:12px 0}
+small,label,th{font-size:12px;font-weight:650;color:#486169}header small{text-transform:uppercase;letter-spacing:.18em;color:#08665c}
+p{color:#476069;max-width:85ch}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #cbd7d7;border-radius:7px;padding:8px 13px;max-width:100%}button,select,summary{cursor:pointer}
+button[aria-pressed=true]{background:#103f42;color:white;border-color:#103f42}nav,.tools{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 14px}
+.tools{align-items:end}label{display:grid;gap:4px}input,select{font-size:14px;font-weight:400}#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+article,.box{background:#fff;border:1px solid #dce4e1;border-radius:12px}article{padding:16px}b{display:block;font-size:24px;letter-spacing:-.04em}article span{font-size:13px;color:#526971}
+.box{overflow:auto;max-height:63vh}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}
+th,td{padding:11px 15px;border-bottom:1px solid #e5ece9}th{background:#ebf1ef;position:sticky;top:0;z-index:1}tbody tr:hover{background:#f5fbf8}
+td:first-child{font:13px ui-monospace,Consolas,monospace}td small{display:block;font:11px system-ui;margin-top:5px}
+meter{width:80px;display:block;height:10px;accent-color:#137864}
+.good{color:#09624c}.bad{color:#a03c28}.muted{color:#506777}td.good,td.bad{font-weight:650}details{margin-top:20px}footer{margin-top:20px;color:#526971;font-size:13px}
+</style>
+<main>
+<header><small>SQL Agent &nbsp; / &nbsp; dbt + DuckDB</small><h1>Model reconstruction</h1>
+<p>Strict matches require a changed file, successful execution, every named column and type, and the same rows including duplicate counts.</p></header>
+<nav aria-label="Evaluation cohort"><button id="paired">Development · 30 models</button><button id="transfer">Transfer · 17 models</button></nav>
+<p id="note"></p>
+<section id="stats" aria-label="Selection metrics" aria-live="polite"></section>
+<div class="tools">
+<label>Repository<select id="repo"></select></label>
+<label>Result<select id="result"><option value="">All results</option><option>Exact</option><option>Schema mismatch</option><option>Row mismatch</option><option>Execution failure</option><option>Repaired</option><option>Gained</option><option>Lost</option></select></label>
+<label>Model<input type="search" id="search" placeholder="Filter by model name"></label>
+<label>Order<select id="sort"><option>Model</option><option>Missing fields</option><option>Wrong types</option><option>Latency</option></select></label>
+<button id="reset">Clear</button>
+</div>
+<div class="box" tabindex="0" role="region" aria-label="Scrollable model results"><table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
+<details><summary>How to read this report</summary>
+<p>The baseline is the archived V6 result on the same development model. First and final refer to the grounded policy before and after candidate selection. A repair attempt can leave the original candidate selected. Gained and Lost compare final correctness against V6 on development data.</p>
+<p>Typed coverage counts the required column names with matching DuckDB types. For execution failures all required fields count as missing. Latency includes provider waits and dbt checks. Cost estimates use configured token rates.</p>
+</details>
+<footer>Offline snapshot · No official upstream score · See the accompanying results and method for scope and limitations.</footer></main>
+<script type="application/json" id="data">__CASES__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), data=JSON.parse($("data").textContent);
+const base=new Map(data.base.map(c=>[c.repo+"/"+c.task,c]));
+let cohort="paired";
+function add(parent,tag,text,cls=""){
+ const e=document.createElement(tag);e.textContent=text;e.className=cls;parent.append(e);return e
+}
+const result=c=>c.strict?"Exact":!c.ran?"Execution failure":c.exact_schema?"Row mismatch":"Schema mismatch";
+const pct=(a,b)=>b?(100*a/b).toFixed(1)+"%":"—";
+const mark=(r,ok)=>add(r,"td",ok?"Exact":"Miss",ok?"good":"muted");
+function render(){
+ const dev=cohort==="paired", f=$("result").value, term=$("search").value.trim().toLowerCase();
+ const prior=c=>base.get(c.repo+"/"+c.task);
+ const list=data[cohort].filter(c=>(!$("repo").value||c.repo===$("repo").value)&&c.task.toLowerCase().includes(term)&&
+ (!f||f===result(c)||(f==="Repaired"&&c.repaired)||(dev&&((f==="Gained"&&c.strict&&!prior(c).strict)||(f==="Lost"&&!c.strict&&prior(c).strict)))));
+ const by=["task","missing","wrong_types","seconds"][$("sort").selectedIndex];
+ list.sort((a,b)=>by==="task"?a.task.localeCompare(b.task):b[by]-a[by]);
+ const n=list.length,sum=k=>list.reduce((a,c)=>a+Number(c[k]),0);
+ $("stats").replaceChildren();
+ function metric(label,value,hint){const el=add($("stats"),"article","");add(el,"small",label);add(el,"b",value);add(el,"span",hint)}
+ if(dev)metric("Baseline",pct(list.filter(c=>prior(c).strict).length,n),list.filter(c=>prior(c).strict).length+" / "+n+" exact");
+ metric("Final",pct(sum("strict"),n),sum("strict")+" / "+n+" exact");
+ metric("Typed coverage",pct(sum("covered"),sum("expected")),sum("covered")+" / "+sum("expected")+" fields");
+ metric("Execution",pct(sum("ran"),n),sum("repaired")+" repairs attempted");
+ metric("Mean time",n?(sum("seconds")/n).toFixed(2)+" s":"—",n?"$"+(sum("usd")/n).toFixed(6)+" per task":"No selection");
+ $("head").replaceChildren();$("rows").replaceChildren();
+ for(const h of ["Model",...(dev?["V6"]:[]),"First","Final","Typed","Missing","Wrong type","Extra","Repair","Seconds"])add($("head"),"th",h);
+ for(const c of list){
+  const r=add($("rows"),"tr","");add(add(r,"td",c.task),"small",c.repo);
+  if(dev)mark(r,prior(c).strict);mark(r,c.first_strict);add(r,"td",result(c),c.strict?"good":"bad");
+  const m=add(add(r,"td",c.covered+" / "+c.expected),"meter","");m.max=c.expected;m.value=c.covered;
+  for(const value of [c.missing,c.wrong_types,c.extra,c.trigger||"—",c.seconds.toFixed(2)])add(r,"td",value);
+ }
+ if(!n)add(add($("rows"),"tr",""),"td","No matching models").colSpan=10
+}
+function choose(id){
+ cohort=id;
+ for(const k of ["paired","transfer"])$(k).setAttribute("aria-pressed",String(k===id));
+ $("note").textContent=id==="paired"?"Identical inputs and tasks across four repositories. These models informed development.":"Two additional repositories with different fixtures. One shares the Jaffle Shop theme with earlier work. No paired baseline.";
+ $("repo").replaceChildren(new Option("All repositories",""));
+ for(const r of [...new Set(data[id].map(c=>c.repo))].sort())$("repo").add(new Option(r,r));
+ for(const o of $("result").options)o.disabled=id!=="paired"&&["Gained","Lost"].includes(o.value);
+ $("search").value="";$("result").selectedIndex=0;$("sort").selectedIndex=0;render()
+}
+for(const k of ["paired","transfer"])$(k).onclick=()=>choose(k);
+for(const k of ["repo","result","search","sort"])$(k).oninput=render;
+$("reset").onclick=()=>choose(cohort);choose(cohort)
+</script></html>

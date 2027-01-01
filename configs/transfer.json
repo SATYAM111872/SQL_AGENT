@@ -1,0 +1,227 @@
+{
+  "revisions": {
+    "hoangcodeit/dbt-duckdb": "558653296d398cc2b9cda2e2bf84a7ea7455fc5b",
+    "dbt-labs/jaffle-shop": "5beb145b00f5465ec759cfcdd9745e858818cf95"
+  },
+  "runner": "8f88160fcc492479f0858c291a964e21f93ee1e010d1fee2acfdda7aa95316b1",
+  "release": "3fe8e66706dfa367026b285807f8b0969648b25c76e98c41eedfe5ed8821a0bf",
+  "cases": [
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "name": "dim_customers",
+      "deps": [
+        "stg_customers",
+        "stg_orders"
+      ],
+      "path": "models/marts/dim_customers.sql",
+      "objective_hash": "fa3d45e23c5d167834bb526d94ad249797b31ecfe88bf0c48eb4b77c898b5d32"
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "name": "fct_orders",
+      "deps": [
+        "stg_orders",
+        "stg_payments"
+      ],
+      "path": "models/marts/fct_orders.sql",
+      "objective_hash": "1e3a3c787576cdc9d71b7f21d03144d7b216b4adfc0bf64940781052fa1905e2"
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "7d38087f00d42d52b0ca0310db91cf25e42d4d409e335149861e976cae06037b"
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "a4ec0a64f99a343a9144d81bb0b555e8b4376660bc44d8162cb39efe3548847d"
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "name": "stg_payments",
+      "deps": [
+        "raw_payments"
+      ],
+      "path": "models/staging/stg_payments.sql",
+      "objective_hash": "a72ba9b88d58ee52b2fb0f4f24311050769c778d3b8edff17ef5a8e2fde89c71"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "customers",
+      "deps": [
+        "orders",
+        "stg_customers"
+      ],
+      "path": "models/marts/customers.sql",
+      "objective_hash": "13befc26e8554f05fd3688a34a79663c99d0ae62af28980ef50cb8a8f5561249"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "locations",
+      "deps": [
+        "stg_locations"
+      ],
+      "path": "models/marts/locations.sql",
+      "objective_hash": "ec1ed9bc9a2ce464d4e5bc572fd915a92113b8ea563227d4aec22929b3bd0afd"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "order_items",
+      "deps": [
+        "stg_order_items",
+        "stg_orders",
+        "stg_products",
+        "stg_supplies"
+      ],
+      "path": "models/marts/order_items.sql",
+      "objective_hash": "a5ec0da5be561337a85aaa7908bbb39909a48eb0a62aceb1485ee5b1fc39b2c9"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "orders",
+      "deps": [
+        "order_items",
+        "stg_orders"
+      ],
+      "path": "models/marts/orders.sql",
+      "objective_hash": "906af02153a01622315a0d628e779480034df0658d061fd3a65dffee01402c59"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "products",
+      "deps": [
+        "stg_products"
+      ],
+      "path": "models/marts/products.sql",
+      "objective_hash": "1b60d48b5d544b3fb8918ad4c56e1c58ff6302d8e8776a8b3519dd0db3a4597d"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "1fbad46abd165cbe604d506a65072ec8b6e67aaf36e435b5ba30785a06db8bf6"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "stg_locations",
+      "deps": [
+        "raw_stores"
+      ],
+      "path": "models/staging/stg_locations.sql",
+      "objective_hash": "9584f7b802af3c5a57e02a7653e8d927c3449f45e7622e87ca36446b1945bcde"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "stg_order_items",
+      "deps": [
+        "raw_items"
+      ],
+      "path": "models/staging/stg_order_items.sql",
+      "objective_hash": "ced57c9273ac2c321b71d06276db341d849f5ebcd031256c7ca828dd845a1df1"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "f0700f674285270a7c1065d991c4f339a536c66d079d248f0a9ba22e3db5f52b"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "stg_products",
+      "deps": [
+        "raw_products"
+      ],
+      "path": "models/staging/stg_products.sql",
+      "objective_hash": "8b9513c41e2e3dd5a567c4b0a0cc34804ff9f4bafbc0df4249bb55ff3d6724ff"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "stg_supplies",
+      "deps": [
+        "raw_supplies"
+      ],
+      "path": "models/staging/stg_supplies.sql",
+      "objective_hash": "cc12a94f7f6cb0dbf1a987a39a21bd283f84f713a84bb1b089196d006764471a"
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "name": "supplies",
+      "deps": [
+        "stg_supplies"
+      ],
+      "path": "models/marts/supplies.sql",
+      "objective_hash": "d77d87fddf7cd078cf8e2bb76b3920a974803dc4870b70286643487139131a82"
+    }
+  ],
+  "inputs": {
+    "hoangcodeit/dbt-duckdb": {
+      "dbt_project.yml": "842077e5aa2108448cda87f95d314c37184d151de435e440aeefa85122fd564b",
+      "models/marts/dim_customers.sql": "75b9a5cb16a1c745e91932c5676b8f5e031f1da2c2671472b7b270d338e3d3c3",
+      "models/marts/fct_orders.sql": "49062971cf021e47c53a94e5587b57739e32141a111fa7ebb6441dceef22049c",
+      "models/marts/schema.yml": "06f0d7c6e2f5a4dc9269430a03e87dc374cbffd8c209f29d79d9d53c0ec4ae9a",
+      "models/staging/schema.yml": "67a33377bf944a4cd2309e87ebb7de547c151de51fa99f3ec2eb77dbb2b7ceb0",
+      "models/staging/stg_customers.sql": "178ba07dd626f816ea528c905da24c4c5d0f91f9603f9e98022c26ec1b419744",
+      "models/staging/stg_orders.sql": "bb54b7795dfdc1e593042302b88dcd8e44d65b2e294e189f714d944d6da7af84",
+      "models/staging/stg_payments.sql": "efd6ca2233cb8de7644c458632e08ee32298e4677ea3e81299b8e7986affd3b3",
+      "seeds/raw_customers.csv": "f9f0c3e8d98066dbbf90eeb12b7f5c0eb3c31b1b2a137c790ab6e18804a2f7bb",
+      "seeds/raw_orders.csv": "939d93f4bba98ee6d2c565b70a6e423c99e11915fc312459cf1e8b41ce373040",
+      "seeds/raw_payments.csv": "f13b3a994c5c9dc21661d4d8816066394dc1443a4d78d9f3e68b8bf2f2da51ec"
+    },
+    "dbt-labs/jaffle-shop": {
+      "dbt_project.yml": "4ef498cd66a1f7badfde6d3d366ed908db07f598b9b63657ee89f7407c47f01c",
+      "models/marts/customers.sql": "bd1c178be89d34b01e1ab848e37f1b629512af12a2825f8823b79b52b275dca3",
+      "models/marts/customers.yml": "698f0aef0f2b05076b8ef53c00b21fcae160f075f2d867bf3770a04851d4f4fd",
+      "models/marts/locations.sql": "a782e7cd9b6ecee5bb0160d08c54af0f8208df1ec41eedcc09fd46d5b811bf04",
+      "models/marts/locations.yml": "72f3543ae5a15ad2de7e961dff3646015e8da65cebffbfd0731de89f3f194969",
+      "models/marts/metricflow_time_spine.sql": "9bcda5677facabcac3c7e1994b5d084c1578e32d57a6c1e5dc74c08b7bfe043b",
+      "models/marts/metricflow_time_spine.yml": "89c27b8d89b9df6069f69a3dd5601e0113fac458a8e352490fb2ec917c1715af",
+      "models/marts/order_items.sql": "7f39a62b3fcf4ed61a50f9717938e327d35ee6ecb7545bc2870ceec8a10ed639",
+      "models/marts/order_items.yml": "6a1db5efe79c134073f5ecd7dcd7724541b7e09cae60cc55ccf58531ec6e4a78",
+      "models/marts/orders.sql": "a1196f297da67c4a55c1e1011202f4fa7cf29c9ad3a0282970de4f947cc2ef1b",
+      "models/marts/orders.yml": "ed9fe782567b5372301f53c7afbf5406ea754ed48fbd66fc04f83bc98c0adcac",
+      "models/marts/products.sql": "eb533033f6fb5d6c53bbb598781eed5d00d50d7cbe044d9c7a0c8544e2f54ca5",
+      "models/marts/products.yml": "acd974cdbbfa7d0b5f5443b1482d3e33a603f0bf35b0b81dd62b52b3173d3026",
+      "models/marts/supplies.sql": "ebf68fd0f3188dd99339f046eb6dab4dadc504f4bcf6e86824d25038a7fff4d9",
+      "models/marts/supplies.yml": "b07abbdb2cb46f918847ab00a3eb2e4a4734ee58d969c263f44e77df24f151a1",
+      "models/staging/__sources.yml": "10adce12d0a2c35b2c4e1e6039b02c903617ada4fc8eacc5a9a6e1cfc14b78dc",
+      "models/staging/stg_customers.sql": "dd23b85696edfd88a570941770ff440ebc2998c9926ce1500823fb0761809021",
+      "models/staging/stg_customers.yml": "f7d0a82bf5390ec52acf685f97f3586acc01bb3618d00d139c1e3803a87767c2",
+      "models/staging/stg_locations.sql": "4fa2d23f56fe06816ae55f95d4674b35216a62d27a6182a46aa3bb229ced4d11",
+      "models/staging/stg_locations.yml": "3d2415cceb6ee5d9677458ef8c630549b2248fe1e09d8f8e24e3d3f223cd3725",
+      "models/staging/stg_order_items.sql": "102a386f0423d233aae94e6312cc028470aacc120df5692532296a2d8ed61b04",
+      "models/staging/stg_order_items.yml": "9615aa52b7920f63d8c357df21c7f37fbef4259451dd063d7a3552587ec718bf",
+      "models/staging/stg_orders.sql": "9b1b41c48e4463f736d9304a898da2d979b29b9377f1576951f959ff5cc7c327",
+      "models/staging/stg_orders.yml": "65bada56817d47606654c64f33bcaef8e8bfb0a379eb0a4673ac20087e24ab1b",
+      "models/staging/stg_products.sql": "062c753f5014b17e4df4266503cf6f48f191b95aa86f3ddeada063ed844d5cd6",
+      "models/staging/stg_products.yml": "d27d88955037c0e6b2ce54010dcf73aab6e320fa4759e5b4c747019f80705294",
+      "models/staging/stg_supplies.sql": "1835f7e81a9116987eedf053b3630e26cff26dbcac38f6a5895c51f181bec5a4",
+      "models/staging/stg_supplies.yml": "df15043b6aa5a59497f96ceeaf35ddf112966435084f7a5868bc7c6e8d4d6b87",
+      "seeds/jaffle-data/raw_customers.csv": "095040bccc984e2f654e4f6d9081f5476a7f577398d2a0fb5a19fb32af2c763f",
+      "seeds/jaffle-data/raw_items.csv": "bc18d101291697036d97e9fd0e6deb43fef6d1b5ce2282167462a882513980ca",
+      "seeds/jaffle-data/raw_orders.csv": "e8ee89233d417fd695d016588649c008d930110d50027480bb95b443ec0dc76b",
+      "seeds/jaffle-data/raw_products.csv": "01825b18e182090b6770cee6aaf7bd52d5781a0c74bb1ff2872aac4b47809f0d",
+      "seeds/jaffle-data/raw_stores.csv": "bb7139663957360115b1085baa287bdfa953544e7a10d895c2880ac2ecd3a21c",
+      "seeds/jaffle-data/raw_supplies.csv": "309a2d1cfd330da2b493b411d2fe5e0aef1b463ed0281760691793f8b423bde1"
+    }
+  },
+  "excluded": {
+    "hoangcodeit/dbt-duckdb": {},
+    "dbt-labs/jaffle-shop": {
+      "metricflow_time_spine": "unsupported"
+    }
+  }
+}

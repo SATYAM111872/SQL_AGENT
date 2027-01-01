@@ -222,7 +222,7 @@ def plan_context(root, repo, schema, contract, data, aware, limit):
     return data
 
 
-def inspect_contract(project, database, objective):
+def inspect_contract(project, database, objective, *, grounded=False):
     """Preview exactly the metadata used by generation in a disposable copy."""
     from tempfile import TemporaryDirectory
     from pathlib import Path
@@ -232,7 +232,13 @@ def inspect_contract(project, database, objective):
         root = Path(tmp) / "project"
         db = workspace(project_root(project.resolve()), root, database.resolve())
         recover_metadata(root)
-        return build_contract(root, inspect_repo(root, objective), objective, Catalog().load(db))
+        schema = Catalog().load(db)
+        contract = build_contract(root, inspect_repo(root, objective), objective, schema)
+        if grounded:
+            from .grounding import reconcile
+
+            reconcile(contract, schema, db)
+        return contract
 
 
 def validate_outputs(db, contract, steps, project):
@@ -267,7 +273,9 @@ def validate_outputs(db, contract, steps, project):
                 issues.append(
                     f"{name}: staging projection has {len(actual)} fields for {len(doc['input_fields'])} inputs"
                 )
-            if extra and expected and doc.get("projection_mode") != "minimum":
+            if doc.get("projection_mode") == "partial" and not extra:
+                issues.append(f"{name}: only documented subset present, check missing source attributes")
+            if extra and expected and doc.get("projection_mode") not in ("minimum", "partial"):
                 issues.append(f"{name}: unexpected {extra}")
             for k, v in expected.items():
                 typ = v["type"]

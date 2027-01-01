@@ -83,6 +83,12 @@ def main(argv=None):
             p.add_argument("--task", required=True)
         if cmd in ("run", "evaluate", "demo", "local"):
             p.add_argument("--variant", choices=VARIANTS, default="v2" if cmd == "demo" else DEFAULT)
+        if cmd == "contract":
+            p.add_argument(
+                "--grounded",
+                action="store_true",
+                help="Profile date formats and resolve partial staging declarations",
+            )
         if cmd in ("local", "contract"):
             p.add_argument("--project", type=Path, required=True)
             p.add_argument("--database", type=Path, required=True)
@@ -119,7 +125,13 @@ def main(argv=None):
 
         if not a.database.is_file() or a.database.suffix != ".duckdb":
             root.error("Expected an existing DuckDB file")
-        print(json.dumps(inspect_contract(a.project, a.database, a.objective), indent=2, default=str))
+        print(
+            json.dumps(
+                inspect_contract(a.project, a.database, a.objective, grounded=a.grounded),
+                indent=2,
+                default=str,
+            )
+        )
     if a.cmd == "local":
         local(a)
     if a.cmd == "inspect":

@@ -23,7 +23,11 @@ def test_release_and_task_inventory():
     assert len({x[1] for x in entries}) == len(entries)
     assert {x[1] for x in entries} == set(score.queries())
     frozen = load(analytics.LOCK)
-    assert analytics.freeze(Config(**frozen["config"])) == frozen
+    # This study was published at 014a935. Its source is pinned independently
+    # from the active release, while the runner, tasks and config remain unchanged.
+    current = analytics.freeze(Config(**frozen["config"]))
+    assert frozen["source"] == load(Path("configs/lineage_release.json"))["source_sha256"]
+    assert {**current, "source": frozen["source"]} == frozen
 
 
 @pytest.mark.parametrize(
@@ -96,6 +100,8 @@ def test_replica_validates_lock(tmp_path, monkeypatch):
     original = analytics.LOCK
     cfg = Config(**load(original)["config"])
     monkeypatch.setattr(replica, "configuration", lambda: (cfg, ""))
+    # Reproduce the source identity of the archived checkout for this unit test.
+    monkeypatch.setattr(analytics, "fingerprint", lambda: load(original)["source"])
     monkeypatch.setattr(analytics, "ROOT", tmp_path)
     monkeypatch.setattr(analytics, "prepare", lambda cfg: save(analytics.LOCK, analytics.freeze(cfg)))
     replica.prepare_inputs()
