@@ -2,31 +2,23 @@
 
 A Python agent for generating and repairing dbt models in DuckDB. It inspects repository metadata, proposes SQL edits, checks dependencies and Jinja, runs dbt on an isolated copy and records the evidence for each candidate.
 
-[Paired results and failure analysis](reports/planning/results.md) | [Offline explorer](reports/planning/explorer.html) | [Frozen protocol](docs/planning_protocol.md)
+[Input profiling](docs/context.md) | [Independent results](reports/context/results.md) | [Type policy](reports/context/width.md) | [Decimal precision](reports/context/currency.md) | [Planning explorer](reports/planning/explorer.html)
 
-## Type policy follow-up
+## Evaluation
 
-A [129-task development replay and separate 16-task check](reports/context/width.md) tested whether to preserve integer widths and infer staging field types from published peer declarations. It gained nine strict matches and lost one on development. On the 16 new tasks, all compiled and ran, but only **3/16** matched the full schema and rows. Typed coverage was **91/109 (83.49%)**. Use `--review-types` with `--profile --generate` to try this policy. It remains optional.
+The agent is reliable at producing runnable SQL. Exact business logic and complete typed outputs remain open problems. A strict match requires a changed model, successful execution, exact column names and DuckDB types, and every row with the correct multiplicity.
 
-## Previous prospective evaluation
+| Separate prospective studies | Compiled / ran | Strict matches | Correct fields | Mean latency |
+| --- | ---: | ---: | ---: | ---: |
+| [Planning and declared casts](reports/planning/results.md) | 34 / 33 | 14/35 (40.00%) | 211/282 (74.82%) | 12.58 s |
+| [Profiling, revision and declared casts](reports/context/results.md) | 47 / 47 | 11/47 (23.40%) | 297/380 (78.16%) | 12.99 s |
+| [Conservative type replication](reports/context/width.md) | 16 / 16 | 3/16 (18.75%) | 91/109 (83.49%) | 11.42 s |
 
-The [input profiling trial](reports/context/results.md) ran 47 additional models from six repositories. All 47 compiled and ran. The agent matched **15/47** before automatic casts and **11/47** after casts. Four losses came from integer-width conflicts between public declarations and the adapted source queries. Final typed coverage was **297/380 (78.16%)** and mean completion time was **12.99 seconds**. Both correctness targets remain open. See the [profiling guide](docs/context.md) for local preview and optional revision.
+Every scheduled task was attempted and independently graded. There is no official upstream score for these adapted public projects. The cohorts differ, so the table cannot isolate the effect of changing prompts. All three are now development data. The 60% strict and 90% typed coverage targets remain unmet.
 
-## Earlier 35-task planning evaluation
+**What the replays changed.** Declared casts lost four previously correct results in the profiling study. A conservative policy recovered those and five more on that development set, reaching 20/47. It regressed one task in the earlier planning set. A later [staging-only monetary policy](reports/context/currency.md) recovered four more matches in one project, moving the 16-task development replay to 7/16 with 95/109 typed fields. It has no fresh evaluation yet. The CLI default remains V1.
 
-On 35 newly sourced dbt tasks from seven public repositories, planning from downstream SQL and tests plus verified casts increased strict matches from **12/35 to 14/35**. Each policy generated one proposal per task. Three outputs became correct and one regressed. All 35 tasks were attempted and graded. This cohort is now development data.
-
-| Prospective result | First proposal | Planning and verified casts |
-| --- | ---: | ---: |
-| Exact schema and all rows | 34.29% | **40.00%** |
-| Complete schemas | 16/35 | **21/35** |
-| Correct column names and types | 197/282 | **211/282** |
-| Type mismatches | 11 | **8** |
-| Mean time per task | 11.88 s | 12.58 s |
-
-A strict match requires a changed target, successful execution, exactly the required columns and types, and every row including duplicates. Seven outputs matched the full schema but failed row comparison. The 60% strict and 90% typed coverage targets remain open.
-
-On the separate 47-task development set, the [earlier reviewer](reports/review/results.md) still led on strict matches, 19 versus 17. The single-proposal workflow reduced mean latency from 17.46 to 12.56 seconds and requests from 70 to 49 including retries. Download the explorer and open it locally to compare the same models across policies.
+Download the [earlier interactive explorer](reports/planning/explorer.html) and open it locally to compare the same models across planning policies, including regressions.
 
 ## Try it on your own dbt project
 
@@ -37,7 +29,9 @@ sql-agent-plan --project ./shop --model orders --objective "One row per order wi
 sql-agent-plan --project ./shop --model orders --objective "One row per order with total and fee" --generate --database ./inputs.duckdb --input raw_orders --input raw_fees --output ./runs/orders-plan
 ```
 
-The new command accepts one documented model and selected physical DuckDB tables. It keeps the source project unchanged. A reversible cast requires a published type, checks on every generated value and a successful local rebuild that preserves the rows. Inspect `checks.json` and `selected.json` in the new output directory. Keep this directory private. Read the [usage and evaluation guide](docs/planning.md) before using hosted inference.
+The command accepts one documented model and selected physical DuckDB tables. It keeps the source project unchanged. A reversible cast requires a published type, checks on every generated value and a successful local rebuild that preserves the rows. Inspect `checks.json` and `selected.json` in the new output directory. Keep this directory private. Read the [usage and evaluation guide](docs/planning.md) before using hosted inference.
+
+Add `--profile` for a local input profile. With `--profile --generate`, the optional `--revise`, `--review-types` and `--money-types` flags enable targeted revision, conservative type review and staging decimal inference respectively. See the [profiling guide](docs/context.md) and [currency example](reports/context/currency.md) for their limits.
 
 For a full dbt project, `sql-agent contract --grounded` previews source mappings and `sql-agent local --variant grounded` allows one targeted model repair. The general CLI default remains V1.
 
@@ -222,7 +216,7 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/tasks/run -Headers $he
 
 ## Limits and reproducibility
 
-The offline suite passed 228 tests with 87.52% line coverage and one Starlette/AnyIO deprecation warning. CI verifies the frozen policies, paired report summaries and interactive explorer.
+The offline suite passed 241 tests with 88.93% line coverage and one Starlette/AnyIO deprecation warning. CI verifies the frozen policies, paired report summaries and interactive explorer.
 
 Measured on Windows 11 x64, 12 logical CPUs, Python 3.12.1, no local GPU inference. Versions are recorded in requirements.lock. Timings include model rate waits and varied during concurrent database downloads and scoring. The model endpoint does not guarantee deterministic output. The split seed applies only to data selection.
 

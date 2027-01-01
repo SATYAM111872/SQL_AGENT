@@ -157,6 +157,16 @@ def profiled_run(args, root, doc, output, client):
     chosen = output / ("revision" if result["accepted"] else "initial")
     if result["typed"]:
         chosen = output / "types/candidate"
+    if args.money_types:
+        from ..semantics.currency import apply_money
+
+        currency = apply_money(
+            root, output / "task", name, args.currency_example, chosen, output / "currency", client.cfg
+        )
+        result["currency"] = currency
+        if currency["accepted"]:
+            chosen = output / "currency/candidate"
+            save(output / "selected.json", load(output / "currency/selected.json"))
     info = collect(root, name)
     info["enforced"] = contract["projection"] == "exact"
     info["consumers"] = {k: [] for k in contract["required_by_consumers"]}
@@ -194,7 +204,24 @@ def main(argv=None):
         action="store_true",
         help="Preserve integer widths and check staging types against project declarations",
     )
+    parser.add_argument(
+        "--money-types",
+        action="store_true",
+        help="Check monetary decimal precision from inputs or named local examples",
+    )
+    parser.add_argument(
+        "--currency-example",
+        action="append",
+        default=[],
+        help="Existing model with relevant DECIMAL casts, repeat as needed",
+    )
     args = parser.parse_args(argv)
+    if args.currency_example and not args.money_types:
+        parser.error("--currency-example requires --money-types")
+    if args.money_types and not args.model.startswith("stg_"):
+        parser.error("--money-types applies only to stg_ models")
+    if args.money_types and not (args.profile and args.generate):
+        parser.error("--money-types requires --profile and --generate")
     if args.review_types and not (args.generate and args.profile):
         parser.error("--review-types requires --profile and --generate")
     root = project_root(args.project.resolve())
@@ -229,6 +256,10 @@ def main(argv=None):
     objective = args.objective
     if info["enforced"]:
         objective += " Return only documented columns. The published dbt contract is enforced."
+    if args.currency_example:
+        from ..semantics.currency import example_types
+
+        example_types(root, name, args.currency_example)
     client = Gemini(cfg, key, Ledger(Path("runs/budget.sqlite"), cfg))
     if args.profile:
         result = profiled_run(args, root, doc, out, client)
