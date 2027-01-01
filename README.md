@@ -2,30 +2,40 @@
 
 A Python agent for generating and repairing dbt models in DuckDB. It inspects repository metadata, proposes SQL edits, checks dependencies and Jinja, runs dbt on an isolated copy and records the evidence for each candidate.
 
-[Results and failure analysis](reports/review/results.md) ? [Interactive model explorer](reports/grounded/explorer.html) ? [Experiment plan](reports/review/plan.md)
+[Paired results and failure analysis](reports/planning/results.md) | [Offline explorer](reports/planning/explorer.html) | [Frozen protocol](docs/planning_protocol.md)
 
 ## Results at a glance
 
-On 47 development models across six repositories, an optional review of downstream SQL and published dbt tests raised strict matches from **15 to 19**. Typed field coverage went from 71.8% to 77.5%. The reviewer requested 16 revisions and kept 13. Four fixed the entire output. All 15 prior successes were retained without edits.
+On 35 newly sourced dbt tasks from seven public repositories, planning from downstream SQL and tests plus verified casts increased strict matches from **12/35 to 14/35**. Each policy generated one proposal per task. Three outputs became correct and one regressed. All 35 tasks were attempted and graded. This cohort is now development data.
 
-A strict match requires a changed target, successful execution, every required column and type, no extras and all rows including duplicates. Review adds latency. Average total time was 17.07 seconds for the first cohort and 18.14 seconds for the second. Both cohorts have informed development.
+| Prospective result | First proposal | Planning and verified casts |
+| --- | ---: | ---: |
+| Exact schema and all rows | 34.29% | **40.00%** |
+| Complete schemas | 16/35 | **21/35** |
+| Correct column names and types | 197/282 | **211/282** |
+| Type mismatches | 11 | **8** |
+| Mean time per task | 11.88 s | 12.58 s |
 
-Download the HTML explorer and open it locally. Select **With review** to compare the prior output and reviewed selection, or **Grounded only** to inspect the [earlier experiment](reports/grounded/results.md).
+A strict match requires a changed target, successful execution, exactly the required columns and types, and every row including duplicates. Seven outputs matched the full schema but failed row comparison. The 60% strict and 90% typed coverage targets remain open.
+
+On the separate 47-task development set, the [earlier reviewer](reports/review/results.md) still led on strict matches, 19 versus 17. The single-proposal workflow reduced mean latency from 17.46 to 12.56 seconds and requests from 70 to 49 including retries. Download the explorer and open it locally to compare the same models across policies.
 
 ## Try it on your own dbt project
 
-After setup, preview a contract without a model request. Replace the paths and model name with your own.
+After setup, inspect the fields required by downstream consumers, dbt column tests and explicit types. The first command is local. The second sends a single generation request with provider retries. Replace these example paths with your own.
 
 ```powershell
-sql-agent contract --grounded --project ./shop --database ./inputs.duckdb --objective "Build stg_orders"
-sql-agent local --variant grounded --project ./shop --database ./inputs.duckdb --objective "Build stg_orders"
+sql-agent-plan --project ./shop --model orders --objective "One row per order with total and fee"
+sql-agent-plan --project ./shop --model orders --objective "One row per order with total and fee" --generate --database ./inputs.duckdb --input raw_orders --input raw_fees --output ./runs/orders-plan
 ```
 
-The first command profiles date formats locally and shows when a staging declaration appears incomplete. The second uses hosted inference and allows one targeted repair. Review the suggested fields before enabling generation on private data. The general CLI default remains V1.
+The new command accepts one documented model and selected physical DuckDB tables. It keeps the source project unchanged. A reversible cast requires a published type, checks on every generated value and a successful local rebuild that preserves the rows. Inspect `checks.json` and `selected.json` in the new output directory. Keep this directory private. Read the [usage and evaluation guide](docs/planning.md) before using hosted inference.
+
+For a full dbt project, `sql-agent contract --grounded` previews source mappings and `sql-agent local --variant grounded` allows one targeted model repair. The general CLI default remains V1.
 
 ### Review an existing prediction
 
-For one top-level SQL file backed by physical DuckDB inputs, inspect the generated model against the real project?s downstream field references, declared types and supported tests. Use the folder containing `contract.json`, `prediction.json` and `prediction.duckdb` from the original run. Pick a new output directory.
+For one top-level SQL file backed by physical DuckDB inputs, inspect the generated model against the real project's downstream field references, declared types and supported tests. Use the folder containing `contract.json`, `prediction.json` and `prediction.duckdb` from the original run. Pick a new output directory.
 
 ```powershell
 sql-agent-review --project ./shop --model stg_orders --prediction ./runs/RUN_ID/local --output ./runs/orders-check
@@ -36,6 +46,7 @@ The default is local and read-only with respect to your project. Inspect `review
 <details>
 <summary>Previous experiments and baselines</summary>
 
+- [Downstream reviewer](reports/review/results.md) and the [earlier interactive comparison](reports/grounded/explorer.html)
 - [Original public V6 run](reports/public_models/results.md) and [adaptation details](reports/public_models/method.md)
 - [30 explicit custom analytics contracts](reports/analytics/results.md) and [SQLite oracle method](reports/analytics/method.md)
 - [Source mapping](reports/lineage/results.md) and [model comparison](reports/lineage/comparison.html)
@@ -203,13 +214,13 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/tasks/run -Headers $he
 
 ## Limits and reproducibility
 
-The latest offline suite passed 100 tests with one Starlette/AnyIO deprecation warning. The CLI demo and dashboard were verified locally.
+The offline suite passed 205 tests with 88.27% line coverage and one Starlette/AnyIO deprecation warning. CI verifies the frozen policies, paired report summaries and interactive explorer.
 
 Measured on Windows 11 x64, 12 logical CPUs, Python 3.12.1, no local GPU inference. Versions are recorded in requirements.lock. Timings include model rate waits and varied during concurrent database downloads and scoring. The model endpoint does not guarantee deterministic output. The split seed applies only to data selection.
 
 Static analysis misses dynamic Jinja, package-specific conventions and some aliases. The policy can reject valid projects. Heuristic verification cannot prove semantics. dbt executes code and the local process is not a hostile-code sandbox. See the [security boundary and provenance](docs/benchmark.md) before use. Traces and private workspaces should stay out of version control.
 
-The delivery includes [the final report](reports/final_report.md) and [per-task measurements](reports/task_results.jsonl). With the original ignored run directories present, `python scripts/audit_repairs.py` replays only repaired development candidates and `python scripts/build_reports.py` rebuilds the curated tables and chart. With new run IDs use the report command instead.
+The original Spider2 study includes [the final report](reports/final_report.md) and [per-task measurements](reports/task_results.jsonl). With the original ignored run directories present, `python scripts/audit_repairs.py` replays only repaired development candidates and `python scripts/build_reports.py` rebuilds the curated tables and chart. With new run IDs use the report command instead.
 
 Run `python scripts/scan_secrets.py` before publishing curated files. The check covers several known formats and cannot detect arbitrary credentials. Raw runs, upstream assets, .env and the virtual environment are ignored.
 
@@ -232,7 +243,7 @@ python scripts/compare_repair.py --run-id 04b7aa226714 --out reports/repair_dev
 
 For a new independent development run, use `sql-agent evaluate --split dev --variant v2` and pass its printed run ID to `python scripts/compare_repair.py --run-id RUN_ID --out runs/RUN_ID/paired`. The evaluation command uses hosted requests. Updated dependency handling and provider variability can change the result. The [measurement guide](docs/metrics.md) defines the evidence fields.
 
-## Reproduce the latest development study
+## Reproduce the Spider2 development study
 
 With the saved private runs and matched evaluator files, use the following offline commands. Run each command from the project root with the virtual environment active.
 

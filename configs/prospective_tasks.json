@@ -1,0 +1,512 @@
+{
+  "repos": {
+    "wonderfulstory/duckdb_project_toy": "8cbbcd2e7dd3863a6e4130fde892d391bf118fc4",
+    "juansvelasquez67-eng/saas-revenue-dbt": "735674c055cba9a21f59804d5288131a40f5fc39",
+    "jackptoke/ifq719-assignment2-dbt-streamlit": "6fe8638f04a52c8eba80883802243eb7510516e6",
+    "hjoaquim/dbt-airlines-pipeline": "135ec2755b1e2cbc9e8396371864b287c8e33b5b",
+    "meiradania/ai-readiness-observatory": "bbd088e7225c6bb0abbd7d05600d8ff03ac5eaa0",
+    "thibeaults96/stellar-pipeline-dbt": "1d528de8b722095d5a53fe2652872cff43fb330f",
+    "sidekick0361/invoice-ledger": "7c61d669b6236b5040e4c950777536f6d8b737c9",
+    "ethanstuart/takeHomeAssessment-dataEngineer": "96b6abef5ff9596b99d8f0808d47b7a2c91b044b",
+    "R-Geri/brewcraft-analytics-warehouse": "fb13ab06c915f44513ba3133568c007df9bd8770"
+  },
+  "loader": "7ffe275a81d626edd50ceaa78bf27ad6be0339ec006dfca93ddc9f00531b6fa8",
+  "inputs": {
+    "wonderfulstory/duckdb_project_toy": {
+      "dbt_project.yml": "96c5b6fb3b50d604ce47657788db4d894961d896976752f7f839ad7e3003f314",
+      "models/bronze/_sources.yml": "1319e8ef4c8b8750e93795267272c53347a4eeba65b0e32d2edc2e381acefbac",
+      "models/bronze/bronze_customers.sql": "e8b826786ad4b5a974d91adcd7e8768626e7d208a6a5c84431c598319fe6a45e",
+      "models/bronze/bronze_orders.sql": "0050c560ff6f391ece6e3b19757d2f1e2d9efbf38d52b6dcf4a69e6a4a2ab066",
+      "models/gold/gold_customer_summary.sql": "8c3035ce3cd99646d6cf46f3b3a1536d01ca3f6cf77832949b2b52f83cecf196",
+      "models/gold/schema.yml": "1a0869d9e62f10ead997c6ef1ae7d5c8a340b5136279072140db4c5c5170d1c6",
+      "models/silver/silver_customers.sql": "fb339c749d1a09fbc5ffbe22ab4ae6b7dc5b0d8939aa4df9179e70a8a2692a0b",
+      "models/silver/silver_orders.sql": "2407d06a962ae194a84a5a0c77eb03c3a2cb99f2813ce2856bef223533aea910",
+      "seeds/customers/new_customers_2024.csv": "6e61f0bc4b603a1b4dab6b3bb6f75967287cbae40949105f38f743da05748d5d",
+      "seeds/ecom/raw_customers.csv": "97b842c95684add60721e5c717749dda3d24f3beaaf28cb309d1c7751b71c883",
+      "seeds/products/product_catalog.csv": "c0774dba066c44a855b3162c454df78a1b7cd3f4337e310765e6256fec1d0956",
+      "seeds/regions/sales_regions.csv": "bcf966fa933119104c24ee58cce827617a9bc5895e45f8b75ecc59a6623f6d4c"
+    },
+    "juansvelasquez67-eng/saas-revenue-dbt": {
+      "dbt_project.yml": "45bd9ce0648d10ed1f76124ba30055c1ec42e430f835fce8e7ec14fb744dd6c5",
+      "models/intermediate/_intermediate.yml": "d2ea9cc5befdd837b89d8e1447b0e2de26f4a749aa47aa7a9a292e94417cdbfc",
+      "models/intermediate/int_account_months.sql": "f4b571b7c0e35714b9bf3054f1ec0e8fa0e62e1aac9f9e97c1eb1286382911af",
+      "models/marts/_marts.yml": "30adbcf2937a3aacde4f9813cf7e18e4338324c4d98c6efe7a3eeee7ebaea25f",
+      "models/marts/_marts__unit_tests.yml": "cbd666c909f67c019d385838ade4120638d37d3d166608151c763cd73f1c8157",
+      "models/marts/fct_funnel_by_source.sql": "22ab74930c5dd1779cc2ed18a6805e93728bae8c4594b9cdb932829a143b837b",
+      "models/marts/fct_mrr_movements.sql": "d9a4d018c8c02a519083a8b60f91f39b480d37cab093819294b186b7707342a6",
+      "models/marts/fct_retention_cohorts.sql": "433852069467466de3ccd3b3e575ddf56a0aca398fe0e9f5f9c44b51f40ddfd5",
+      "models/marts/fct_sales_cycle.sql": "54480b607cc3cc12af429d0202cf3b8e60cbcf79a8e5b0307071a9b865539c04",
+      "models/staging/_sources_and_staging.yml": "c0473fecd7291631588ff8d1b0b84e43d60dfca8475025a519dcd45a1bd52980",
+      "models/staging/stg_accounts.sql": "e8b45bc73bc8a2c585c04531570fe674ee4a3080c6e43a8f6844c0ffbefa51fe",
+      "models/staging/stg_leads.sql": "d4ca46fbf4c01098bfc4ada1ea06d3f1685305a00a6fdc01e9ce1a9696b2e05a",
+      "models/staging/stg_opportunities.sql": "7c88d85c8576b9364a060285c05353a629df64c01a968de10bd42e6e2d8f4a25",
+      "models/staging/stg_subscriptions.sql": "2007d8f80b3f7e21123c5a195759aa3072499c2156c7c3663f184938749a3be7",
+      "seeds/raw_accounts.csv": "728e4ee8c3fe5c9b307a6731e6e1d96650da725f8071e75c609a4d0b2e351f30",
+      "seeds/raw_leads.csv": "9e9f5bd2ff934755ebaebef8b8c39755411d895e42f54fbad89e74cfbb798a32",
+      "seeds/raw_opportunities.csv": "58445b1614bdebe8d203c8469e8cb75d118509531d93a6683f76d873ae5ee606",
+      "seeds/raw_subscriptions.csv": "8996ba0cd6ec89333341bee4d17bd248b6fa2080692c0da795ac5dfde5aa8f8e",
+      "tests/assert_cohorts_start_at_full_retention.sql": "b455d58ef0319ced9d7f1d90e4f2146ed79691e7ecb6c818db66d197fe092c7f",
+      "tests/assert_funnel_is_monotonic.sql": "f7344fecf1b858ac076766b5059735ffda587bc8c066c2c39fb82212a842e5ad",
+      "tests/assert_mrr_bridge_reconciles.sql": "6964bf109c62175edf61e2a136e388e1063ad9e8a6a833677c0bb6608b58f282",
+      "tests/generic/unique_combination.sql": "6e0fef003488f345cc3d7797f1f3b4d931a14124af7639b5cdf46387ae956901"
+    },
+    "jackptoke/ifq719-assignment2-dbt-streamlit": {
+      "dbt_project.yml": "c683db46f5d902439c2de11b3db0209a0b04ad33b2d3cc083d348ed2563f3877",
+      "models/cleansed/cleansed_listings.sql": "ef1a05a536f965cf0552d113e97a56e47d2aa8d3255503b28ac4c0804597423a",
+      "models/cleansed/nta_neighbourhoods.sql": "a8c4685505333b580ddfc2bf4ad55c33b62af9c4c4fe595ff12d95ba315bb76d",
+      "models/cleansed/schema.yml": "8a6698e6df4c71c647c312db466316d2b861a7b01a234c171d28896d86d83099",
+      "models/listing.sql": "c038cbad8b821a4f340508872b864f59c0f7c21c4bacac54fa053cdd8dd26073",
+      "models/listing_neighbourhood.sql": "1214e16e153558eb2f6f7c2f8c8259c417ed2eee0ce70d13b18831d645e2f216",
+      "models/neighbourhood.sql": "ea0666c72fb81f6ed59e49873472011c3c7a3a43c2c1e97e48fb1b9afcf0048e",
+      "models/schema.yml": "9d5d8db113339ca8f557c11792a57d9f59832e8a5625e626ba472c09d166f910",
+      "models/staging/schema.yml": "8186ee28dd76f3f6c2b883d96b9e30320e72b8eb1b0ab285513df5aa5456c1aa",
+      "models/staging/stg_listings.sql": "49e45408a376b97bd8ac2db8878679fe3f625d60927be951471fe50ad3302fd7",
+      "models/staging/stg_nyc_neighbourhoods.sql": "928e41bbd72f289471a47b0f1caf3b667f159529f73fa42af918461fc956390c",
+      "seeds/airbnb_nyc_2019.csv": "1dad1a33c81c15abd642a01eb8a72e1c1f5a0ef14ab60cf7caad5da0aa5ee4ed"
+    },
+    "hjoaquim/dbt-airlines-pipeline": {
+      "dbt_project.yml": "f214bda4eb93f828d3e2204e291193547191f06c7ec529746706ff392f1b968d",
+      "models/dimensions/dim_airline.sql": "80e20bd157efc4607cc363aa3ff28c87decc82078930073e3c59d99f35d403ad",
+      "models/dimensions/dim_airport.sql": "72d1b79e7c7a88c15464b1d70cc93a81d61aba77c1e0a799dfd2b1255bab1aee",
+      "models/facts/fact_flights.sql": "90d21ca4b2b7f72c4be12354b478c8ac557fd9d55e9320ae922d73351e14cefe",
+      "models/schema.yml": "1bbcbcb1e54837f317a470f36d58352f6726dbde2b4a1495e750b7898d2de3e3",
+      "models/sources.yml": "ae9f8885d0ad2354e31e94b57e4b34e47c92bbd1b49ebf5fa0214395da57e93f",
+      "models/staging/stg_airlines.sql": "6a0fdb42a9eb7844d1a7a53834268e1155cc90480f8b95f78cef451b07287d82",
+      "models/staging/stg_airports.sql": "05cc7c2a4f5c7d286dabbd111c108fd14343367180cef53f1b5457a85691cf29",
+      "models/staging/stg_flights.sql": "d749963d8fbfdcf64a2ab7656cfc2e872fda160479e3b74a2cfa41a1cfabc430",
+      "seeds/airlines.csv": "07d9ebd8cf51637a3db74c02a70c738c4e0a64ffcfc96e95a5b1756569a955ce",
+      "seeds/airports.csv": "c4e57df9f60eb5dcb9941fcb82250ec52d9725f0cfbe6b07bb58676a3d576dae",
+      "seeds/flights.csv": "71d0a77086676d6df413969f9bf584d8a4d282b40447c8ec491420ee5af13adf",
+      "tests/assert_flight_count_within_range.sql": "6c981c5ca3c2405f7f58270185974e64cccbe2284c72c52a4e2c1985d0a42d4a",
+      "tests/assert_revenue_not_negative.sql": "c8f4cdc941a0229f3458674177dd7418ca7678cd1b4a94260913a50c6be472f5"
+    },
+    "meiradania/ai-readiness-observatory": {
+      "dbt_project.yml": "3fff633fa91339d545824e4e025e12dd03f4fde155a21a3043635edfc05967e0",
+      "models/marts/dim_country.sql": "f3e3d53b164b11913a8fd07a0615e7abbc7843f51228d102295de0d6f81454da",
+      "models/marts/fct_country_ai_readiness.sql": "d75467fc929ffa10ba7a92003a15d560479f9b7f1fa925c95a190e13d3a67955",
+      "models/marts/schema.yml": "775a22da3eca35132b45b1a1ddf66b6ca8f14a9d0615fd368fa9dfbee82163ad",
+      "models/marts/time_spine.sql": "f84ccbf4a17bdb1ba92c3675256ec7508f6680f79db58ffcf9202d0c002e96c8",
+      "models/semantic_models/ai_readiness.yml": "82dc8a7a8a6daef2ba3c8fd2c2a00ee04925292af5030872bf41f75bc9c4d2a8",
+      "models/semantic_models/metrics.yml": "4c0e796874bf19224babe5e05190b55ab728d695a3b2da81beb164f8f4fa6be2",
+      "models/staging/schema.yml": "94296d1906329f2c0b561145ce713440da201bf72b35b4ad556325bed6f23f12",
+      "models/staging/stg_ai_readiness.sql": "d20ca316bcaac1f7a8efa50cfb4f2a6960420f238c8ae5db30a5021b5321d06f",
+      "models/staging/stg_countries.sql": "64ba938d60edf2df439bcd5177f58e1b0c8db658f1af457bf1a2b110da868891",
+      "models/staging/stg_country_dictionary.sql": "f6640c199704acee84997b4d0a110a876707b241ef0ea9bc9e0b90d2430ac529",
+      "models/staging/stg_labour_market.sql": "882e4dad7d2fbfa802214ff11e83af02c321c2bb4ab2dd0753aed28df8c38c05",
+      "seeds/ai_readiness_2024.csv": "2e74871a1ac2cfa1c4dc691126d7ead4f9efa79cd51a907833133edfbbb64ead",
+      "seeds/ai_readiness_2025.csv": "96f1694e4ee270f826d5ed3967d340be55980c3cd9c4c6b09254bdd3762d1c5d",
+      "seeds/countries.csv": "2ab14e5bf8b3ca90c86b9109ef78a2d1b3bd42160c15528ce56b1d6a258adcbc",
+      "seeds/country_dictionary.csv": "d8f8fc288dd47e2fb915c458a93fbd464bd11c5afcbd698ba125c5a81e697f2f",
+      "seeds/labour_market.csv": "9641f780b2121362fc5e8479a3fac28026f970c2d6dfdf6e2437904448287499"
+    },
+    "thibeaults96/stellar-pipeline-dbt": {
+      "dbt_project.yml": "311f8926ff81c25f2b0869e08c0c8cace7455e03d72b88f4a0e2eed4df5b4ab4",
+      "models/marts/fct_trade_routes.sql": "1edbb3f56b4f853029f0f210c7d91579cd34a236b2d4a1128e9d29491282ea07",
+      "models/sources/federation_sources.yml": "73471d198ac31db899235be2ae9d61e6f6e43de982548de09e74e4875f883f3f",
+      "models/staging/stg_planets.sql": "576b09aa91355d8bb3a004ada880881de85dded9fac5417f2fb2dd22a8b7d84d",
+      "models/staging/stg_shipments.sql": "f791a6d2f90c0abaeea0110aeccf135b4baeda9e0e4e3066c8a1b642ef1074d4",
+      "seeds/raw_planets.csv": "b58ad930d1e38e21c478f64c3a4dae21d2465145ab819ef49f0b18e03fb20ce7",
+      "seeds/raw_shipments.csv": "d34fc69764fd370259e6063e725035dd6f1e091462e590a017ccdbc416ac07b6"
+    },
+    "sidekick0361/invoice-ledger": {
+      "dbt_project.yml": "6a254f81460948c573a6b35b344afd72fb12ce0a9568a347d9de8181b15a5e04",
+      "models/intermediate/int_invoice_payments.sql": "7d0ce412685a9526fb4cff2ad27d507882fc589d7f9fff0af9a983d4ae17cca5",
+      "models/intermediate/schema.yml": "8e89e8cc1a9c4a883d320a9c45fbf76fd57557ab1ff8f08022be3920e164c79c",
+      "models/marts/mart_invoice_ledger.sql": "455beefd47d90b547a36c0756e0a823fdd65ac10620beb36915d21776f8868c7",
+      "models/marts/schema.yml": "953b30d807d0a94ecd4f9d6b3af173c6b9c8ee640b9b550f90193b48498b3dea",
+      "models/staging/schema.yml": "c8cd257fe452612fa57360ceaa196caf90a139517115e92d8dea02575401a6a3",
+      "models/staging/stg_clients.sql": "d0925d35770a9259d045f0f301344f5cd715be9eef7987eaedf971a4319fe4a2",
+      "models/staging/stg_invoices.sql": "18c1cc5a39e66efa70fda43f2b643e5816f5c807096fbfe59d79110c7a2973bf",
+      "models/staging/stg_payments.sql": "100ff52c0c7e2a594f8ae98f42c3fa5c74d98d953bdc0c218d3d33ab8cc2e802",
+      "seeds/raw_clients.csv": "4e69525d845513e7c302e05d68f8ef5c8f04d1c332ae2f3cebc5d2f724af1d2f",
+      "seeds/raw_invoices.csv": "a8eb3d34fe443dbf9814e687717c94f2ffbc7a5f32b9032dc0fba168a6353d4d",
+      "seeds/raw_payments.csv": "df94d2524718a29d756bb8bd0743bf891b464709281e91a302fb7ac33f14ba07"
+    },
+    "ethanstuart/takeHomeAssessment-dataEngineer": {
+      "dbt_project.yml": "d7d61694823600a0d9b86c593653c961f226f9b973f953f12fd13c94e1af7235",
+      "models/marts/_marts__models.yml": "b6f957ab9113c598e96e70d400867424e29a35ec0e7ffbdd0cddd43f128fd2dc",
+      "models/marts/dim_devices.sql": "2e558feda7b22f9f412809261af78822a29181ed5547ee1a417582e17a1840ad",
+      "models/marts/dim_users.sql": "7a49c75acc3d57b24ab6eb20dfbcb5d7fed3fb9d91af3ba291152aa17bacbb4a",
+      "models/marts/fact_events.sql": "5d1653d40f10bf412b4123c0ca20882ebaa3f64d378ae30ab236ad78f102e7c2",
+      "models/staging/_staging__models.yml": "8ff7c208e1fcd91210a27955eeca8a9dc97e69a9dffdf24681613149bade6b67",
+      "models/staging/_staging__sources.yml": "e3d95ea90e7cff990dd69c15987c4217dd8306d750239ac8648715058d4f3be7",
+      "models/staging/stg_events.sql": "9f7d1fedf6b0d48eddc91629e084309f5ec5f5699a97b0267504c593690b507b",
+      "seeds/raw_events.csv": "bbd5d172f8b5694a78193ab0171b0e4701f3c8dc6e473fe4040c6148bdd9bf38"
+    },
+    "R-Geri/brewcraft-analytics-warehouse": {
+      "dbt_project.yml": "8d6fc709304369a49b031585ce3cb55b0fa2e2d1090aa732e9daaab5620643b3",
+      "models/marts/_marts_models.yml": "e2c37c5a58c7ec15ffe7ac31f75712afc1054b976f7849596dca621be567c73f",
+      "models/marts/agg_country_revenue.sql": "721e3c8ad5b4bb6f89a2c6398e5b7f1bcff56eb7d95c25cb3c8a969a4f3fdd9c",
+      "models/marts/agg_top_revenue_customers_by_country.sql": "f1cda6f2d0e48d01fef2875970815d10128eca6bb4fa41cb246f5b5937072c01",
+      "models/marts/fct_sales.sql": "12a0e61ceeafb848eeeba438fc29d5ad8623d929ef9c2c27e9e765b512901221",
+      "models/staging/_stg_models.yml": "8a963c58e5155037fe73c2796ee0a20b934bf6f5b463619ad30eb3fe23f4cd58",
+      "models/staging/stg_customers.sql": "e148cc3104c25f53083109e86acb09bba45f36298d50067cc16d418fcaefc94a",
+      "models/staging/stg_orders.sql": "fb3eb418ad5b36599aff463fd75aa21d484cd2f0bf7fe27c344efa818131602e",
+      "models/staging/stg_products.sql": "909a3fad2752385754ae4f54088939b52ddb341652dd5023b37c6b0d9eaa9259",
+      "seeds/raw_customers.csv": "d89b56133ef6ad2c6b30e778ae795ea0f4e993589184ecd6d3ef356c58411d92",
+      "seeds/raw_orders.csv": "ee380fd78c51baf51353aebe07ab8805b26a464a5a1a997065105b2289202f52",
+      "seeds/raw_products.csv": "5a98d17dbd897357423bb28b1677847b7ac45202eb0b6067d8f331a723d3eda1",
+      "tests/assert_country_revenue_matches_fct_sales.sql": "ae25c7c075eb0fc06e68fee374d1ce54c26b1da5861e983270a2899edc0c5f2a",
+      "tests/assert_order_date_not_before_signup.sql": "ee74265ee0d21713910511bfc0955b3a2029dbe083fd85fc5f1be0b40f05decc"
+    }
+  },
+  "cases": [
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "fct_funnel_by_source",
+      "deps": [
+        "stg_leads",
+        "stg_opportunities"
+      ],
+      "path": "models/marts/fct_funnel_by_source.sql",
+      "objective_hash": "4b6cc53c7d3a6478531de9d108ad44783323e20ee8c49ab3dd10c2c10fe36d60"
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "fct_mrr_movements",
+      "deps": [
+        "int_account_months"
+      ],
+      "path": "models/marts/fct_mrr_movements.sql",
+      "objective_hash": "07e40a89c56f34adfb0322c497508f897c9a117bec37814022a4100028933a20"
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "fct_retention_cohorts",
+      "deps": [
+        "int_account_months"
+      ],
+      "path": "models/marts/fct_retention_cohorts.sql",
+      "objective_hash": "9c31d7537252ece34d5a6cf067e4ccbe864d0d7ddf60672b68a3d8a86472b431"
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "fct_sales_cycle",
+      "deps": [
+        "stg_accounts",
+        "stg_opportunities"
+      ],
+      "path": "models/marts/fct_sales_cycle.sql",
+      "objective_hash": "3bddfde0dfca521f034b2840dc8c135526b30d0a15472acd3f1fefea89bd49c4"
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "int_account_months",
+      "deps": [
+        "stg_subscriptions"
+      ],
+      "path": "models/intermediate/int_account_months.sql",
+      "objective_hash": "d40c434d7e2a65f8a9b763144ff38d91e4a4a7c5c48e68e395bc65da8963ffe0"
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "stg_accounts",
+      "deps": [
+        "raw_accounts"
+      ],
+      "path": "models/staging/stg_accounts.sql",
+      "objective_hash": "76ba5d53d9cc9f1ab88be5da3e8669c263c503fdf8d5c5a27e38feef1636c1af"
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "stg_leads",
+      "deps": [
+        "raw_leads"
+      ],
+      "path": "models/staging/stg_leads.sql",
+      "objective_hash": "4e269dee0b768d8e7dd164c3a1351020bfa21ecd0a68c0431a0d24c89135b540"
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "stg_opportunities",
+      "deps": [
+        "raw_opportunities"
+      ],
+      "path": "models/staging/stg_opportunities.sql",
+      "objective_hash": "5be12cc7aa7501b0d107a8cc4fb49d3d2c078c61c17cf040b4ccc37ae9864ed2"
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "name": "stg_subscriptions",
+      "deps": [
+        "raw_subscriptions"
+      ],
+      "path": "models/staging/stg_subscriptions.sql",
+      "objective_hash": "a264a9bac2a9abdba394997f98be6f49c6f79436aedaabf257077024822c06c6"
+    },
+    {
+      "repo": "jackptoke/ifq719-assignment2-dbt-streamlit",
+      "name": "cleansed_listings",
+      "deps": [
+        "stg_listings"
+      ],
+      "path": "models/cleansed/cleansed_listings.sql",
+      "objective_hash": "83e0aed0e92eff792eed110c3e980ed3d3972eb16a2376bee64def28681bd426"
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "name": "dim_airline",
+      "deps": [
+        "stg_airlines"
+      ],
+      "path": "models/dimensions/dim_airline.sql",
+      "objective_hash": "599f59341c8977c2744e3ba783433ef2b781d2ba187427a0b4d4411135c82449"
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "name": "dim_airport",
+      "deps": [
+        "stg_airports"
+      ],
+      "path": "models/dimensions/dim_airport.sql",
+      "objective_hash": "4b14ac308aa3bfba22a64517fead09663efa9b579563f2d1db76441886df69f7"
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "name": "fact_flights",
+      "deps": [
+        "dim_airline",
+        "dim_airport",
+        "stg_flights"
+      ],
+      "path": "models/facts/fact_flights.sql",
+      "objective_hash": "462b5c5ac62861e1fcd853e0dae09f6b61f2588a3e3b4f6751c24503a232b776"
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "name": "stg_airlines",
+      "deps": [
+        "airlines"
+      ],
+      "path": "models/staging/stg_airlines.sql",
+      "objective_hash": "8cd772692a6baba739e556ac3f858b7a27c389b3a85caccfd692533c367d7970"
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "name": "stg_airports",
+      "deps": [
+        "airports"
+      ],
+      "path": "models/staging/stg_airports.sql",
+      "objective_hash": "25160194fd6f3874ca09c4e676fe3788db3bce57aaaf85f3d2c1d676bb97c143"
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "name": "stg_flights",
+      "deps": [
+        "flights"
+      ],
+      "path": "models/staging/stg_flights.sql",
+      "objective_hash": "5f0f29446eafc91acb4b35b9d52fe63a991706d35123cc68aa9c82b321c1f4a2"
+    },
+    {
+      "repo": "meiradania/ai-readiness-observatory",
+      "name": "dim_country",
+      "deps": [
+        "stg_countries"
+      ],
+      "path": "models/marts/dim_country.sql",
+      "objective_hash": "7f62f1783d4818437b0d3ca2546246ff1b4577918bdb5e99e5ef409ddecbda10"
+    },
+    {
+      "repo": "meiradania/ai-readiness-observatory",
+      "name": "stg_ai_readiness",
+      "deps": [
+        "ai_readiness_2024",
+        "ai_readiness_2025",
+        "stg_countries"
+      ],
+      "path": "models/staging/stg_ai_readiness.sql",
+      "objective_hash": "5140effb2ea7e4c3125e0d17b386a40841648d39aad80a01db487fe23e5002c0"
+    },
+    {
+      "repo": "meiradania/ai-readiness-observatory",
+      "name": "stg_countries",
+      "deps": [
+        "countries"
+      ],
+      "path": "models/staging/stg_countries.sql",
+      "objective_hash": "8a5bdba6a5cf61cf200e733cddcb3d7045a1cd64e3ec47466fd0f9e66aacf867"
+    },
+    {
+      "repo": "meiradania/ai-readiness-observatory",
+      "name": "stg_labour_market",
+      "deps": [
+        "labour_market"
+      ],
+      "path": "models/staging/stg_labour_market.sql",
+      "objective_hash": "5ef4081f9fd9eb559b5bc59d8f79c509d5adcb69bab7a7e03c70f4237487298a"
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "name": "int_invoice_payments",
+      "deps": [
+        "stg_invoices",
+        "stg_payments"
+      ],
+      "path": "models/intermediate/int_invoice_payments.sql",
+      "objective_hash": "2d55b2192a869960d6cf24471454594111acb398b999f1230239280878237ae7"
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "name": "mart_invoice_ledger",
+      "deps": [
+        "int_invoice_payments",
+        "stg_clients"
+      ],
+      "path": "models/marts/mart_invoice_ledger.sql",
+      "objective_hash": "138cc75d3b70cb4c72946f51fd41770e66a7f994626c12c47a3fb17fcbb3f837"
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "name": "stg_clients",
+      "deps": [
+        "raw_clients"
+      ],
+      "path": "models/staging/stg_clients.sql",
+      "objective_hash": "a1071b33202f92705cd9eb8ac8bc9b4b318a9483ffbbdb7c633c0356f83e8866"
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "name": "stg_invoices",
+      "deps": [
+        "raw_invoices"
+      ],
+      "path": "models/staging/stg_invoices.sql",
+      "objective_hash": "20e3802c1e374acb858ee860de575f02fef853fc5538187ca9a8c48f845bbb94"
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "name": "stg_payments",
+      "deps": [
+        "raw_payments"
+      ],
+      "path": "models/staging/stg_payments.sql",
+      "objective_hash": "ae4ee8d2649daf7ab55fb7a1517e190a86e710afa076b65c52b965f3018f3500"
+    },
+    {
+      "repo": "ethanstuart/takeHomeAssessment-dataEngineer",
+      "name": "dim_devices",
+      "deps": [
+        "stg_events"
+      ],
+      "path": "models/marts/dim_devices.sql",
+      "objective_hash": "4af3033891a409c4357abe19d5b961e545477a0dc24702e3987d4b025ceb91ba"
+    },
+    {
+      "repo": "ethanstuart/takeHomeAssessment-dataEngineer",
+      "name": "dim_users",
+      "deps": [
+        "stg_events"
+      ],
+      "path": "models/marts/dim_users.sql",
+      "objective_hash": "873a6312b907390ba93f95e94837a159d698cf207aa313c1150aa14b555b15cf"
+    },
+    {
+      "repo": "ethanstuart/takeHomeAssessment-dataEngineer",
+      "name": "fact_events",
+      "deps": [
+        "stg_events"
+      ],
+      "path": "models/marts/fact_events.sql",
+      "objective_hash": "d13f9d2916637100ad80c55d2a04fd4418ce571969e927e5eb3ab3960013f73c"
+    },
+    {
+      "repo": "ethanstuart/takeHomeAssessment-dataEngineer",
+      "name": "stg_events",
+      "deps": [
+        "raw_events"
+      ],
+      "path": "models/staging/stg_events.sql",
+      "objective_hash": "8295a1c15d724fae5dd8afd74cf4d3c4a504c66c8082fab9af351c9cc5260fc5"
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "name": "agg_country_revenue",
+      "deps": [
+        "fct_sales"
+      ],
+      "path": "models/marts/agg_country_revenue.sql",
+      "objective_hash": "4e1ad6815933ea967be12358e35c54de1e06515e628efb4cdcf14242e477e3af"
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "name": "agg_top_revenue_customers_by_country",
+      "deps": [
+        "fct_sales"
+      ],
+      "path": "models/marts/agg_top_revenue_customers_by_country.sql",
+      "objective_hash": "b060657e8fe17287a683b97400779dd8927c56bb41e8a2707108d21e44eaf595"
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "name": "fct_sales",
+      "deps": [
+        "stg_customers",
+        "stg_orders",
+        "stg_products"
+      ],
+      "path": "models/marts/fct_sales.sql",
+      "objective_hash": "8ff935f2763dfde9f9ad2fa03e0a7eeea235531a8a878d8f3c41544f28c2af8c"
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "182275c7d611cd462430f114cad0e3fa016c7eeb8390291a992f63e605a41688"
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "ca813cf620c3cf5c0bf1c134d42e6d06d5ce737dde11edfc7b2787fed3e01984"
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "name": "stg_products",
+      "deps": [
+        "raw_products"
+      ],
+      "path": "models/staging/stg_products.sql",
+      "objective_hash": "bdb52c312e291ff21db5a1996e271de475e4069461ba003b511a8df2d19e958c"
+    }
+  ],
+  "excluded": {
+    "wonderfulstory/duckdb_project_toy": {
+      "bronze_orders": "unsupported",
+      "gold_customer_summary": "unsupported",
+      "bronze_customers": "undocumented",
+      "silver_customers": "undocumented",
+      "silver_orders": "unresolved"
+    },
+    "juansvelasquez67-eng/saas-revenue-dbt": {},
+    "jackptoke/ifq719-assignment2-dbt-streamlit": {
+      "stg_nyc_neighbourhoods": "unsupported",
+      "stg_listings": "undocumented",
+      "listing": "undocumented",
+      "nta_neighbourhoods": "unresolved",
+      "listing_neighbourhood": "unresolved",
+      "neighbourhood": "unresolved"
+    },
+    "hjoaquim/dbt-airlines-pipeline": {},
+    "meiradania/ai-readiness-observatory": {
+      "fct_country_ai_readiness": "unsupported",
+      "time_spine": "unsupported",
+      "stg_country_dictionary": "undocumented"
+    },
+    "thibeaults96/stellar-pipeline-dbt": {
+      "fct_trade_routes": "unsupported",
+      "stg_planets": "undocumented",
+      "stg_shipments": "undocumented"
+    },
+    "sidekick0361/invoice-ledger": {},
+    "ethanstuart/takeHomeAssessment-dataEngineer": {},
+    "R-Geri/brewcraft-analytics-warehouse": {}
+  }
+}

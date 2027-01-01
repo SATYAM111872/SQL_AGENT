@@ -1,0 +1,26 @@
+{
+  "config": {
+    "model": "gemini-3.1-flash-lite",
+    "project": "shared",
+    "daily": 400,
+    "usd": 3,
+    "per_task": 12,
+    "rpm": 5,
+    "tpm": 200000,
+    "max_input": 36000,
+    "max_output": 8192,
+    "retries": 2,
+    "repairs": 3,
+    "task_seconds": 600,
+    "dbt_seconds": 120,
+    "input_price": 0.25,
+    "output_price": 1.5,
+    "temperature": 0.0
+  },
+  "files": {
+    "grounded_release.json": "3fe8e66706dfa367026b285807f8b0969648b25c76e98c41eedfe5ed8821a0bf",
+    "review_release.json": "8659fb64ee220948143f8180bdadb6a06af42742e459bfa171f43b53619fa7ce",
+    "planning_study.py": "db54db473ac0137bd932af9d67592e071d2eb6ca31f1d1458d47263f3dfab523",
+    "generate.py": "47610a5d9221f3cc93fa0375970af3414fb6bf965e9e47c501ea9ce4278a57af"
+  }
+}

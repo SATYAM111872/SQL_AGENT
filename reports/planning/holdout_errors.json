@@ -1,0 +1,20 @@
+{
+  "failures": {
+    "types_with_matching_names": 4,
+    "rows_with_matching_schema": 7,
+    "field_set": 8,
+    "execution": 2
+  },
+  "conversions": {
+    "BIGINT to INTEGER": 3,
+    "BIGINT to HUGEINT": 2,
+    "HUGEINT to BIGINT": 2,
+    "DOUBLE to INTEGER": 1
+  },
+  "evidence": {
+    "undeclared": 8,
+    "reversible": 7,
+    "matching_names_all_reversible": 3,
+    "unsupported_or_lossy": 1
+  }
+}

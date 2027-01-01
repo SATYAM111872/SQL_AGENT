@@ -18,6 +18,7 @@ dev = ["pytest==9.0.2","ruff==0.14.8","coverage==7.13.1"]
 [project.scripts]
 sql-agent = "sql_engineering_agent.cli:main"
 sql-agent-review = "sql_engineering_agent.review.__main__:main"
+sql-agent-plan = "sql_engineering_agent.planning.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

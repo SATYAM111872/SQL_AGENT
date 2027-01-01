@@ -1,0 +1,24 @@
+{
+  "failures": {
+    "field_set": 16,
+    "rows_with_matching_schema": 3,
+    "types_with_matching_names": 10,
+    "execution": 1
+  },
+  "conversions": {
+    "BIGINT to INTEGER": 20,
+    "BIGINT to VARCHAR": 4,
+    "DOUBLE to DECIMAL(12,2)": 4,
+    "BIGINT to DECIMAL(16,2)": 4,
+    "DOUBLE to DECIMAL(10,2)": 2,
+    "DOUBLE to DECIMAL(28,6)": 1,
+    "VARCHAR to DATE": 1,
+    "TIMESTAMP to DATE": 1
+  },
+  "evidence": {
+    "undeclared": 37,
+    "reversible": 35,
+    "matching_names_all_reversible": 9,
+    "unsupported_or_lossy": 2
+  }
+}

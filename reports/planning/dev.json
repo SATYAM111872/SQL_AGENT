@@ -1,0 +1,4901 @@
+{
+  "release": "bca06e36a7d383365d8443240ba02470afacd0c20808bc83cd6208ffc71bdb49",
+  "summary": {
+    "A": {
+      "scheduled": 47,
+      "attempted": 47,
+      "graded": 47,
+      "changed": 47,
+      "upstream_credit": null,
+      "compiled": 47,
+      "ran": 45,
+      "strict": 13,
+      "exact_schema": 15,
+      "covered": 283,
+      "expected": 418,
+      "missing": 103,
+      "extra": 29,
+      "wrong_types": 32,
+      "requests": 48,
+      "tokens": 113320,
+      "usd": 0.04612875,
+      "seconds": 582.0819999999367,
+      "accuracy": 0.2765957446808511,
+      "coverage": 0.6770334928229665,
+      "mean_seconds": 12.384723404253972,
+      "median_seconds": 9.344000000011874,
+      "mean_usd": 0.0009814627659574468,
+      "cast_models": 0,
+      "cast_columns": 0
+    },
+    "B": {
+      "scheduled": 47,
+      "attempted": 47,
+      "graded": 47,
+      "changed": 47,
+      "upstream_credit": null,
+      "compiled": 47,
+      "ran": 46,
+      "strict": 16,
+      "exact_schema": 19,
+      "covered": 314,
+      "expected": 418,
+      "missing": 66,
+      "extra": 15,
+      "wrong_types": 38,
+      "requests": 49,
+      "tokens": 123194,
+      "usd": 0.04895975,
+      "seconds": 576.2990000000573,
+      "accuracy": 0.3404255319148936,
+      "coverage": 0.7511961722488039,
+      "mean_seconds": 12.261680851065048,
+      "median_seconds": 10.094000000011874,
+      "mean_usd": 0.0010416968085106384,
+      "cast_models": 0,
+      "cast_columns": 0
+    },
+    "C": {
+      "scheduled": 47,
+      "attempted": 47,
+      "graded": 47,
+      "changed": 47,
+      "upstream_credit": null,
+      "compiled": 47,
+      "ran": 45,
+      "strict": 14,
+      "exact_schema": 16,
+      "covered": 284,
+      "expected": 418,
+      "missing": 103,
+      "extra": 29,
+      "wrong_types": 31,
+      "requests": 48,
+      "tokens": 113320,
+      "usd": 0.04612875,
+      "seconds": 596.2669999999925,
+      "accuracy": 0.2978723404255319,
+      "coverage": 0.6794258373205742,
+      "mean_seconds": 12.68653191489346,
+      "median_seconds": 9.53100000001723,
+      "mean_usd": 0.0009814627659574468,
+      "cast_models": 1,
+      "cast_columns": 1
+    },
+    "D": {
+      "scheduled": 47,
+      "attempted": 47,
+      "graded": 47,
+      "changed": 47,
+      "upstream_credit": null,
+      "compiled": 47,
+      "ran": 46,
+      "strict": 17,
+      "exact_schema": 20,
+      "covered": 315,
+      "expected": 418,
+      "missing": 66,
+      "extra": 15,
+      "wrong_types": 37,
+      "requests": 49,
+      "tokens": 123194,
+      "usd": 0.04895975,
+      "seconds": 590.2019999999611,
+      "accuracy": 0.3617021276595745,
+      "coverage": 0.7535885167464115,
+      "mean_seconds": 12.5574893617013,
+      "median_seconds": 10.188000000023749,
+      "mean_usd": 0.0010416968085106384,
+      "cast_models": 1,
+      "cast_columns": 1
+    },
+    "R": {
+      "scheduled": 47,
+      "attempted": 47,
+      "graded": 47,
+      "changed": 47,
+      "upstream_credit": null,
+      "compiled": 47,
+      "ran": 46,
+      "strict": 19,
+      "exact_schema": 22,
+      "covered": 324,
+      "expected": 418,
+      "missing": 58,
+      "extra": 18,
+      "wrong_types": 36,
+      "requests": 70,
+      "tokens": 154879,
+      "usd": 0.065021,
+      "seconds": 820.5970000000088,
+      "accuracy": 0.40425531914893614,
+      "coverage": 0.7751196172248804,
+      "mean_seconds": 17.45951063829806,
+      "median_seconds": 17.78200000000652,
+      "mean_usd": 0.0013834255319148936,
+      "cast_models": 0,
+      "cast_columns": 0
+    }
+  },
+  "changes": {
+    "AB": {
+      "fixed": [
+        "kamilmoses/revops-analytics/stg_deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_members",
+        "hoangcodeit/dbt-duckdb/stg_customers",
+        "dbt-labs/jaffle-shop/stg_order_items"
+      ],
+      "lost": [
+        "jkimdatadev/healthcare-claims-dbt/stg_plans"
+      ],
+      "retained": [
+        "kamilmoses/revops-analytics/stg_accounts",
+        "kamilmoses/revops-analytics/stg_contacts",
+        "nikakarumidze/yt_analytics/stg_dim_category",
+        "nikakarumidze/yt_analytics/stg_dim_channel",
+        "jkimdatadev/healthcare-claims-dbt/stg_eligibility_segments",
+        "jkimdatadev/healthcare-claims-dbt/dim_members",
+        "jkimdatadev/healthcare-claims-dbt/dim_plans",
+        "nikakarumidze/yt_analytics/dim_video",
+        "jkimdatadev/healthcare-claims-dbt/fct_medical_claim_lines",
+        "dbt-labs/jaffle-shop/customers",
+        "dbt-labs/jaffle-shop/products",
+        "dbt-labs/jaffle-shop/supplies"
+      ],
+      "neither": [
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__events",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__users",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__workspaces",
+        "nikakarumidze/yt_analytics/stg_dim_video",
+        "nikakarumidze/yt_analytics/stg_fact_daily_video_metrics",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__companies",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deal_stage_history",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_medical_claim_lines",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__customers",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__invoice_line_items",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__subscriptions",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_cost",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_provider_type_claim_volume",
+        "nikakarumidze/yt_analytics/dim_category",
+        "nikakarumidze/yt_analytics/dim_date",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_month",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_plan_month",
+        "hoangcodeit/dbt-duckdb/dim_customers",
+        "hoangcodeit/dbt-duckdb/fct_orders",
+        "hoangcodeit/dbt-duckdb/stg_orders",
+        "hoangcodeit/dbt-duckdb/stg_payments",
+        "dbt-labs/jaffle-shop/locations",
+        "dbt-labs/jaffle-shop/order_items",
+        "dbt-labs/jaffle-shop/orders",
+        "dbt-labs/jaffle-shop/stg_customers",
+        "dbt-labs/jaffle-shop/stg_locations",
+        "dbt-labs/jaffle-shop/stg_orders",
+        "dbt-labs/jaffle-shop/stg_products",
+        "dbt-labs/jaffle-shop/stg_supplies"
+      ]
+    },
+    "CD": {
+      "fixed": [
+        "kamilmoses/revops-analytics/stg_deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_members",
+        "hoangcodeit/dbt-duckdb/stg_customers",
+        "dbt-labs/jaffle-shop/stg_order_items"
+      ],
+      "lost": [
+        "jkimdatadev/healthcare-claims-dbt/stg_plans"
+      ],
+      "retained": [
+        "kamilmoses/revops-analytics/stg_accounts",
+        "kamilmoses/revops-analytics/stg_contacts",
+        "nikakarumidze/yt_analytics/stg_dim_category",
+        "nikakarumidze/yt_analytics/stg_dim_channel",
+        "jkimdatadev/healthcare-claims-dbt/stg_eligibility_segments",
+        "nikakarumidze/yt_analytics/dim_date",
+        "jkimdatadev/healthcare-claims-dbt/dim_members",
+        "jkimdatadev/healthcare-claims-dbt/dim_plans",
+        "nikakarumidze/yt_analytics/dim_video",
+        "jkimdatadev/healthcare-claims-dbt/fct_medical_claim_lines",
+        "dbt-labs/jaffle-shop/customers",
+        "dbt-labs/jaffle-shop/products",
+        "dbt-labs/jaffle-shop/supplies"
+      ],
+      "neither": [
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__events",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__users",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__workspaces",
+        "nikakarumidze/yt_analytics/stg_dim_video",
+        "nikakarumidze/yt_analytics/stg_fact_daily_video_metrics",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__companies",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deal_stage_history",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_medical_claim_lines",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__customers",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__invoice_line_items",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__subscriptions",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_cost",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_provider_type_claim_volume",
+        "nikakarumidze/yt_analytics/dim_category",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_month",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_plan_month",
+        "hoangcodeit/dbt-duckdb/dim_customers",
+        "hoangcodeit/dbt-duckdb/fct_orders",
+        "hoangcodeit/dbt-duckdb/stg_orders",
+        "hoangcodeit/dbt-duckdb/stg_payments",
+        "dbt-labs/jaffle-shop/locations",
+        "dbt-labs/jaffle-shop/order_items",
+        "dbt-labs/jaffle-shop/orders",
+        "dbt-labs/jaffle-shop/stg_customers",
+        "dbt-labs/jaffle-shop/stg_locations",
+        "dbt-labs/jaffle-shop/stg_orders",
+        "dbt-labs/jaffle-shop/stg_products",
+        "dbt-labs/jaffle-shop/stg_supplies"
+      ]
+    },
+    "AC": {
+      "fixed": [
+        "nikakarumidze/yt_analytics/dim_date"
+      ],
+      "lost": [],
+      "retained": [
+        "kamilmoses/revops-analytics/stg_accounts",
+        "kamilmoses/revops-analytics/stg_contacts",
+        "nikakarumidze/yt_analytics/stg_dim_category",
+        "nikakarumidze/yt_analytics/stg_dim_channel",
+        "jkimdatadev/healthcare-claims-dbt/stg_eligibility_segments",
+        "jkimdatadev/healthcare-claims-dbt/stg_plans",
+        "jkimdatadev/healthcare-claims-dbt/dim_members",
+        "jkimdatadev/healthcare-claims-dbt/dim_plans",
+        "nikakarumidze/yt_analytics/dim_video",
+        "jkimdatadev/healthcare-claims-dbt/fct_medical_claim_lines",
+        "dbt-labs/jaffle-shop/customers",
+        "dbt-labs/jaffle-shop/products",
+        "dbt-labs/jaffle-shop/supplies"
+      ],
+      "neither": [
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__events",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__users",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__workspaces",
+        "kamilmoses/revops-analytics/stg_deals",
+        "nikakarumidze/yt_analytics/stg_dim_video",
+        "nikakarumidze/yt_analytics/stg_fact_daily_video_metrics",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__companies",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deal_stage_history",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_medical_claim_lines",
+        "jkimdatadev/healthcare-claims-dbt/stg_members",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__customers",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__invoice_line_items",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__subscriptions",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_cost",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_provider_type_claim_volume",
+        "nikakarumidze/yt_analytics/dim_category",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_month",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_plan_month",
+        "hoangcodeit/dbt-duckdb/dim_customers",
+        "hoangcodeit/dbt-duckdb/fct_orders",
+        "hoangcodeit/dbt-duckdb/stg_customers",
+        "hoangcodeit/dbt-duckdb/stg_orders",
+        "hoangcodeit/dbt-duckdb/stg_payments",
+        "dbt-labs/jaffle-shop/locations",
+        "dbt-labs/jaffle-shop/order_items",
+        "dbt-labs/jaffle-shop/orders",
+        "dbt-labs/jaffle-shop/stg_customers",
+        "dbt-labs/jaffle-shop/stg_locations",
+        "dbt-labs/jaffle-shop/stg_order_items",
+        "dbt-labs/jaffle-shop/stg_orders",
+        "dbt-labs/jaffle-shop/stg_products",
+        "dbt-labs/jaffle-shop/stg_supplies"
+      ]
+    },
+    "BD": {
+      "fixed": [
+        "nikakarumidze/yt_analytics/dim_date"
+      ],
+      "lost": [],
+      "retained": [
+        "kamilmoses/revops-analytics/stg_accounts",
+        "kamilmoses/revops-analytics/stg_contacts",
+        "kamilmoses/revops-analytics/stg_deals",
+        "nikakarumidze/yt_analytics/stg_dim_category",
+        "nikakarumidze/yt_analytics/stg_dim_channel",
+        "jkimdatadev/healthcare-claims-dbt/stg_eligibility_segments",
+        "jkimdatadev/healthcare-claims-dbt/stg_members",
+        "jkimdatadev/healthcare-claims-dbt/dim_members",
+        "jkimdatadev/healthcare-claims-dbt/dim_plans",
+        "nikakarumidze/yt_analytics/dim_video",
+        "jkimdatadev/healthcare-claims-dbt/fct_medical_claim_lines",
+        "hoangcodeit/dbt-duckdb/stg_customers",
+        "dbt-labs/jaffle-shop/customers",
+        "dbt-labs/jaffle-shop/products",
+        "dbt-labs/jaffle-shop/stg_order_items",
+        "dbt-labs/jaffle-shop/supplies"
+      ],
+      "neither": [
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__events",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__users",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__workspaces",
+        "nikakarumidze/yt_analytics/stg_dim_video",
+        "nikakarumidze/yt_analytics/stg_fact_daily_video_metrics",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__companies",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deal_stage_history",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_medical_claim_lines",
+        "jkimdatadev/healthcare-claims-dbt/stg_plans",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__customers",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__invoice_line_items",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__subscriptions",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_cost",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_provider_type_claim_volume",
+        "nikakarumidze/yt_analytics/dim_category",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_month",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_plan_month",
+        "hoangcodeit/dbt-duckdb/dim_customers",
+        "hoangcodeit/dbt-duckdb/fct_orders",
+        "hoangcodeit/dbt-duckdb/stg_orders",
+        "hoangcodeit/dbt-duckdb/stg_payments",
+        "dbt-labs/jaffle-shop/locations",
+        "dbt-labs/jaffle-shop/order_items",
+        "dbt-labs/jaffle-shop/orders",
+        "dbt-labs/jaffle-shop/stg_customers",
+        "dbt-labs/jaffle-shop/stg_locations",
+        "dbt-labs/jaffle-shop/stg_orders",
+        "dbt-labs/jaffle-shop/stg_products",
+        "dbt-labs/jaffle-shop/stg_supplies"
+      ]
+    },
+    "AD": {
+      "fixed": [
+        "kamilmoses/revops-analytics/stg_deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_members",
+        "nikakarumidze/yt_analytics/dim_date",
+        "hoangcodeit/dbt-duckdb/stg_customers",
+        "dbt-labs/jaffle-shop/stg_order_items"
+      ],
+      "lost": [
+        "jkimdatadev/healthcare-claims-dbt/stg_plans"
+      ],
+      "retained": [
+        "kamilmoses/revops-analytics/stg_accounts",
+        "kamilmoses/revops-analytics/stg_contacts",
+        "nikakarumidze/yt_analytics/stg_dim_category",
+        "nikakarumidze/yt_analytics/stg_dim_channel",
+        "jkimdatadev/healthcare-claims-dbt/stg_eligibility_segments",
+        "jkimdatadev/healthcare-claims-dbt/dim_members",
+        "jkimdatadev/healthcare-claims-dbt/dim_plans",
+        "nikakarumidze/yt_analytics/dim_video",
+        "jkimdatadev/healthcare-claims-dbt/fct_medical_claim_lines",
+        "dbt-labs/jaffle-shop/customers",
+        "dbt-labs/jaffle-shop/products",
+        "dbt-labs/jaffle-shop/supplies"
+      ],
+      "neither": [
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__events",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__users",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__workspaces",
+        "nikakarumidze/yt_analytics/stg_dim_video",
+        "nikakarumidze/yt_analytics/stg_fact_daily_video_metrics",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__companies",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deal_stage_history",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_medical_claim_lines",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__customers",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__invoice_line_items",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__subscriptions",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_cost",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_provider_type_claim_volume",
+        "nikakarumidze/yt_analytics/dim_category",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_month",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_plan_month",
+        "hoangcodeit/dbt-duckdb/dim_customers",
+        "hoangcodeit/dbt-duckdb/fct_orders",
+        "hoangcodeit/dbt-duckdb/stg_orders",
+        "hoangcodeit/dbt-duckdb/stg_payments",
+        "dbt-labs/jaffle-shop/locations",
+        "dbt-labs/jaffle-shop/order_items",
+        "dbt-labs/jaffle-shop/orders",
+        "dbt-labs/jaffle-shop/stg_customers",
+        "dbt-labs/jaffle-shop/stg_locations",
+        "dbt-labs/jaffle-shop/stg_orders",
+        "dbt-labs/jaffle-shop/stg_products",
+        "dbt-labs/jaffle-shop/stg_supplies"
+      ]
+    },
+    "RD": {
+      "fixed": [],
+      "lost": [
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__events",
+        "jkimdatadev/healthcare-claims-dbt/stg_plans"
+      ],
+      "retained": [
+        "kamilmoses/revops-analytics/stg_accounts",
+        "kamilmoses/revops-analytics/stg_contacts",
+        "kamilmoses/revops-analytics/stg_deals",
+        "nikakarumidze/yt_analytics/stg_dim_category",
+        "nikakarumidze/yt_analytics/stg_dim_channel",
+        "jkimdatadev/healthcare-claims-dbt/stg_eligibility_segments",
+        "jkimdatadev/healthcare-claims-dbt/stg_members",
+        "nikakarumidze/yt_analytics/dim_date",
+        "jkimdatadev/healthcare-claims-dbt/dim_members",
+        "jkimdatadev/healthcare-claims-dbt/dim_plans",
+        "nikakarumidze/yt_analytics/dim_video",
+        "jkimdatadev/healthcare-claims-dbt/fct_medical_claim_lines",
+        "hoangcodeit/dbt-duckdb/stg_customers",
+        "dbt-labs/jaffle-shop/customers",
+        "dbt-labs/jaffle-shop/products",
+        "dbt-labs/jaffle-shop/stg_order_items",
+        "dbt-labs/jaffle-shop/supplies"
+      ],
+      "neither": [
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__users",
+        "danydegheady08-lang/saas-analytics-dbt/stg_app__workspaces",
+        "nikakarumidze/yt_analytics/stg_dim_video",
+        "nikakarumidze/yt_analytics/stg_fact_daily_video_metrics",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__companies",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deal_stage_history",
+        "danydegheady08-lang/saas-analytics-dbt/stg_hubspot__deals",
+        "jkimdatadev/healthcare-claims-dbt/stg_medical_claim_lines",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__customers",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__invoice_line_items",
+        "danydegheady08-lang/saas-analytics-dbt/stg_stripe__subscriptions",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_cost",
+        "jkimdatadev/healthcare-claims-dbt/agg_plan_month_provider_type_claim_volume",
+        "nikakarumidze/yt_analytics/dim_category",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_month",
+        "jkimdatadev/healthcare-claims-dbt/fct_member_plan_month",
+        "hoangcodeit/dbt-duckdb/dim_customers",
+        "hoangcodeit/dbt-duckdb/fct_orders",
+        "hoangcodeit/dbt-duckdb/stg_orders",
+        "hoangcodeit/dbt-duckdb/stg_payments",
+        "dbt-labs/jaffle-shop/locations",
+        "dbt-labs/jaffle-shop/order_items",
+        "dbt-labs/jaffle-shop/orders",
+        "dbt-labs/jaffle-shop/stg_customers",
+        "dbt-labs/jaffle-shop/stg_locations",
+        "dbt-labs/jaffle-shop/stg_orders",
+        "dbt-labs/jaffle-shop/stg_products",
+        "dbt-labs/jaffle-shop/stg_supplies"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "repo": "kamilmoses/revops-analytics",
+      "task": "stg_accounts",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1308,
+        "usd": 0.00052325,
+        "seconds": 9.062000000005355
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1308,
+        "usd": 0.00052325,
+        "seconds": 9.12400000001071,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1479,
+        "usd": 0.000561,
+        "seconds": 10.187999999994645
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1479,
+        "usd": 0.000561,
+        "seconds": 10.23499999998603,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_app__events",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__events.sql"
+        ],
+        "reference_rows": 56330,
+        "expected": 6,
+        "covered": 5,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1753,
+        "usd": 0.00076575,
+        "seconds": 8.625
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__events.sql"
+        ],
+        "reference_rows": 56330,
+        "expected": 6,
+        "covered": 5,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1753,
+        "usd": 0.00076575,
+        "seconds": 8.76600000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__events.sql"
+        ],
+        "reference_rows": 56330,
+        "expected": 6,
+        "covered": 5,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 2,
+        "tokens": 2064,
+        "usd": 0.00097225,
+        "seconds": 13.01600000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__events.sql"
+        ],
+        "reference_rows": 56330,
+        "expected": 6,
+        "covered": 5,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 2,
+        "tokens": 2064,
+        "usd": 0.00097225,
+        "seconds": 13.14100000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 3,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_app__users",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__users.sql"
+        ],
+        "reference_rows": 2621,
+        "expected": 5,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1512,
+        "usd": 0.0006005,
+        "seconds": 8.078000000008615
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__users.sql"
+        ],
+        "reference_rows": 2621,
+        "expected": 5,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1512,
+        "usd": 0.0006005,
+        "seconds": 8.187000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__users.sql"
+        ],
+        "reference_rows": 2621,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1688,
+        "usd": 0.000672,
+        "seconds": 9.703999999997905
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__users.sql"
+        ],
+        "reference_rows": 2621,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1688,
+        "usd": 0.000672,
+        "seconds": 9.813999999983935,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 1,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_app__workspaces",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__workspaces.sql"
+        ],
+        "reference_rows": 620,
+        "expected": 4,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1485,
+        "usd": 0.000585,
+        "seconds": 8.921999999991385
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__workspaces.sql"
+        ],
+        "reference_rows": 620,
+        "expected": 4,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1485,
+        "usd": 0.000585,
+        "seconds": 9.01600000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__workspaces.sql"
+        ],
+        "reference_rows": 620,
+        "expected": 4,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1662,
+        "usd": 0.000633,
+        "seconds": 9.078999999997905
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_app__workspaces.sql"
+        ],
+        "reference_rows": 620,
+        "expected": 4,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1662,
+        "usd": 0.000633,
+        "seconds": 9.171999999991385,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 3,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "kamilmoses/revops-analytics",
+      "task": "stg_contacts",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_contacts.sql"
+        ],
+        "reference_rows": 11,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1324,
+        "usd": 0.000526,
+        "seconds": 8.26600000000326
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_contacts.sql"
+        ],
+        "reference_rows": 11,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1324,
+        "usd": 0.000526,
+        "seconds": 8.328000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_contacts.sql"
+        ],
+        "reference_rows": 11,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1502,
+        "usd": 0.00056925,
+        "seconds": 26.344000000011874
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_contacts.sql"
+        ],
+        "reference_rows": 11,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1502,
+        "usd": 0.00056925,
+        "seconds": 26.39100000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 3,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "kamilmoses/revops-analytics",
+      "task": "stg_deals",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_deals.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 9,
+        "covered": 7,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1532,
+        "usd": 0.00057425,
+        "seconds": 25.25
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_deals.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 9,
+        "covered": 7,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1532,
+        "usd": 0.00057425,
+        "seconds": 25.312000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_deals.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1805,
+        "usd": 0.00066125,
+        "seconds": 11.030999999988126
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_deals.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1805,
+        "usd": 0.00066125,
+        "seconds": 11.09299999999348,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 9,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 7
+      }
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "task": "stg_dim_category",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_category.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1412,
+        "usd": 0.0005755,
+        "seconds": 9.062999999994645
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_category.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1412,
+        "usd": 0.0005755,
+        "seconds": 9.187999999994645,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_category.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 2,
+        "tokens": 1587,
+        "usd": 0.000638,
+        "seconds": 13.030999999988126
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_category.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 2,
+        "tokens": 1587,
+        "usd": 0.000638,
+        "seconds": 13.171000000002095,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "task": "stg_dim_channel",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_channel.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1633,
+        "usd": 0.00064075,
+        "seconds": 8.812999999994645
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_channel.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1633,
+        "usd": 0.00064075,
+        "seconds": 8.953999999997905,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_channel.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1800,
+        "usd": 0.00069625,
+        "seconds": 8.969000000011874
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_channel.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1800,
+        "usd": 0.00069625,
+        "seconds": 9.094000000011874,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 1,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "task": "stg_dim_video",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_video.sql"
+        ],
+        "reference_rows": 764,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3663,
+        "usd": 0.001562,
+        "seconds": 9.39100000000326
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_video.sql"
+        ],
+        "reference_rows": 764,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3663,
+        "usd": 0.001562,
+        "seconds": 9.53100000001723,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_video.sql"
+        ],
+        "reference_rows": 764,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4012,
+        "usd": 0.00177675,
+        "seconds": 28.187000000005355
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_dim_video.sql"
+        ],
+        "reference_rows": 764,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4012,
+        "usd": 0.00177675,
+        "seconds": 28.327000000019325,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 8,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 6
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "stg_eligibility_segments",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_eligibility_segments.sql"
+        ],
+        "reference_rows": 2447,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1832,
+        "usd": 0.0006905,
+        "seconds": 24.421999999991385
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_eligibility_segments.sql"
+        ],
+        "reference_rows": 2447,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1832,
+        "usd": 0.0006905,
+        "seconds": 24.64100000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_eligibility_segments.sql"
+        ],
+        "reference_rows": 2447,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2054,
+        "usd": 0.0007635,
+        "seconds": 9.577999999979511
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_eligibility_segments.sql"
+        ],
+        "reference_rows": 2447,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2054,
+        "usd": 0.0007635,
+        "seconds": 9.780999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 5
+      }
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "task": "stg_fact_daily_video_metrics",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_fact_daily_video_metrics.sql"
+        ],
+        "reference_rows": 34509,
+        "expected": 12,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 6,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4140,
+        "usd": 0.0016625,
+        "seconds": 9.25
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_fact_daily_video_metrics.sql"
+        ],
+        "reference_rows": 34509,
+        "expected": 12,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 6,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4140,
+        "usd": 0.0016625,
+        "seconds": 9.375,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_fact_daily_video_metrics.sql"
+        ],
+        "reference_rows": 34509,
+        "expected": 12,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 6,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4390,
+        "usd": 0.00175125,
+        "seconds": 9.577999999979511
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_fact_daily_video_metrics.sql"
+        ],
+        "reference_rows": 34509,
+        "expected": 12,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 6,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4390,
+        "usd": 0.00175125,
+        "seconds": 9.71899999998277,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 1,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 10
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_hubspot__companies",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__companies.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 8,
+        "covered": 3,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2098,
+        "usd": 0.0009995,
+        "seconds": 9.219000000011874
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__companies.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 8,
+        "covered": 3,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2098,
+        "usd": 0.0009995,
+        "seconds": 9.359000000025844,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__companies.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 8,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2373,
+        "usd": 0.00109075,
+        "seconds": 9.60899999999674
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__companies.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 8,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2373,
+        "usd": 0.00109075,
+        "seconds": 9.764999999984866,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 8,
+        "additional": 4,
+        "conflicts": 0,
+        "tests": 4
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_hubspot__deal_stage_history",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deal_stage_history.sql"
+        ],
+        "reference_rows": 4282,
+        "expected": 5,
+        "covered": 2,
+        "missing": 1,
+        "extra": 3,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1768,
+        "usd": 0.00081325,
+        "seconds": 8.625
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deal_stage_history.sql"
+        ],
+        "reference_rows": 4282,
+        "expected": 5,
+        "covered": 2,
+        "missing": 1,
+        "extra": 3,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1768,
+        "usd": 0.00081325,
+        "seconds": 8.719000000011874,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deal_stage_history.sql"
+        ],
+        "reference_rows": 4282,
+        "expected": 5,
+        "covered": 3,
+        "missing": 0,
+        "extra": 2,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1920,
+        "usd": 0.000855,
+        "seconds": 8.64100000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deal_stage_history.sql"
+        ],
+        "reference_rows": 4282,
+        "expected": 5,
+        "covered": 3,
+        "missing": 0,
+        "extra": 2,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1920,
+        "usd": 0.000855,
+        "seconds": 8.73399999999674,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 3,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 0
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_hubspot__deals",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deals.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 11,
+        "covered": 2,
+        "missing": 7,
+        "extra": 5,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2110,
+        "usd": 0.00086,
+        "seconds": 24.796000000002095
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deals.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 11,
+        "covered": 2,
+        "missing": 7,
+        "extra": 5,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2110,
+        "usd": 0.00086,
+        "seconds": 24.921000000002095,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deals.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 11,
+        "covered": 6,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2464,
+        "usd": 0.00111225,
+        "seconds": 22.328999999997905
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deals.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 11,
+        "covered": 6,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2464,
+        "usd": 0.00111225,
+        "seconds": 22.42300000000978,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 9,
+        "additional": 5,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "stg_medical_claim_lines",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_medical_claim_lines.sql"
+        ],
+        "reference_rows": 42163,
+        "expected": 26,
+        "covered": 18,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 8,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3208,
+        "usd": 0.00153075,
+        "seconds": 9.344000000011874
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_medical_claim_lines.sql"
+        ],
+        "reference_rows": 42163,
+        "expected": 26,
+        "covered": 18,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 8,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3208,
+        "usd": 0.00153075,
+        "seconds": 9.547000000020489,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_medical_claim_lines.sql"
+        ],
+        "reference_rows": 42163,
+        "expected": 26,
+        "covered": 18,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 8,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3431,
+        "usd": 0.00126275,
+        "seconds": 9.78100000001723
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_medical_claim_lines.sql"
+        ],
+        "reference_rows": 42163,
+        "expected": 26,
+        "covered": 18,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 8,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3431,
+        "usd": 0.00126275,
+        "seconds": 9.98399999999674,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 26,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 17
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "stg_members",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_members.sql"
+        ],
+        "reference_rows": 1500,
+        "expected": 8,
+        "covered": 4,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1682,
+        "usd": 0.00062175,
+        "seconds": 8.73399999999674
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_members.sql"
+        ],
+        "reference_rows": 1500,
+        "expected": 8,
+        "covered": 4,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1682,
+        "usd": 0.00062175,
+        "seconds": 8.905999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_members.sql"
+        ],
+        "reference_rows": 1500,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1987,
+        "usd": 0.00076425,
+        "seconds": 9.78100000001723
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_members.sql"
+        ],
+        "reference_rows": 1500,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1987,
+        "usd": 0.00076425,
+        "seconds": 9.953000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 8,
+        "additional": 4,
+        "conflicts": 0,
+        "tests": 4
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "stg_plans",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_plans.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2806,
+        "usd": 0.00099025,
+        "seconds": 9.203999999997905
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_plans.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2806,
+        "usd": 0.00099025,
+        "seconds": 9.40700000000652,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_plans.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 13,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3212,
+        "usd": 0.0010805,
+        "seconds": 9.26600000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_plans.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 13,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3212,
+        "usd": 0.0010805,
+        "seconds": 9.501000000018394,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 13,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 12
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_stripe__customers",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__customers.sql"
+        ],
+        "reference_rows": 319,
+        "expected": 6,
+        "covered": 1,
+        "missing": 4,
+        "extra": 3,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1698,
+        "usd": 0.0006695,
+        "seconds": 23.562000000005355
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__customers.sql"
+        ],
+        "reference_rows": 319,
+        "expected": 6,
+        "covered": 1,
+        "missing": 4,
+        "extra": 3,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1698,
+        "usd": 0.0006695,
+        "seconds": 23.671000000002095,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__customers.sql"
+        ],
+        "reference_rows": 319,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1906,
+        "usd": 0.00075525,
+        "seconds": 8.64000000001397
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__customers.sql"
+        ],
+        "reference_rows": 319,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1906,
+        "usd": 0.00075525,
+        "seconds": 8.73300000000745,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 3,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_stripe__invoice_line_items",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__invoice_line_items.sql"
+        ],
+        "reference_rows": 2032,
+        "expected": 17,
+        "covered": 11,
+        "missing": 6,
+        "extra": 4,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2062,
+        "usd": 0.00088425,
+        "seconds": 8.952999999979511
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__invoice_line_items.sql"
+        ],
+        "reference_rows": 2032,
+        "expected": 17,
+        "covered": 11,
+        "missing": 6,
+        "extra": 4,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2062,
+        "usd": 0.00088425,
+        "seconds": 9.077999999979511,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__invoice_line_items.sql"
+        ],
+        "reference_rows": 2032,
+        "expected": 17,
+        "covered": 10,
+        "missing": 7,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2320,
+        "usd": 0.000975,
+        "seconds": 22.328000000008615
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__invoice_line_items.sql"
+        ],
+        "reference_rows": 2032,
+        "expected": 17,
+        "covered": 10,
+        "missing": 7,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2320,
+        "usd": 0.000975,
+        "seconds": 22.453000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 8,
+        "additional": 4,
+        "conflicts": 0,
+        "tests": 4
+      }
+    },
+    {
+      "repo": "danydegheady08-lang/saas-analytics-dbt",
+      "task": "stg_stripe__subscriptions",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__subscriptions.sql"
+        ],
+        "reference_rows": 320,
+        "expected": 6,
+        "covered": 5,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1549,
+        "usd": 0.00063225,
+        "seconds": 8.48499999998603
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__subscriptions.sql"
+        ],
+        "reference_rows": 320,
+        "expected": 6,
+        "covered": 5,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1549,
+        "usd": 0.00063225,
+        "seconds": 8.577999999979511,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__subscriptions.sql"
+        ],
+        "reference_rows": 320,
+        "expected": 6,
+        "covered": 5,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1716,
+        "usd": 0.0006865,
+        "seconds": 9.125
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__subscriptions.sql"
+        ],
+        "reference_rows": 320,
+        "expected": 6,
+        "covered": 5,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1716,
+        "usd": 0.0006865,
+        "seconds": 9.203000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "agg_plan_month_cost",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_plan_month_cost.sql"
+        ],
+        "reference_rows": 1024,
+        "expected": 16,
+        "covered": 15,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 7504,
+        "usd": 0.0033635,
+        "seconds": 11.046999999991385
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_plan_month_cost.sql"
+        ],
+        "reference_rows": 1024,
+        "expected": 16,
+        "covered": 15,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 7504,
+        "usd": 0.0033635,
+        "seconds": 11.265999999974156,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_plan_month_cost.sql"
+        ],
+        "reference_rows": 1024,
+        "expected": 16,
+        "covered": 15,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 7545,
+        "usd": 0.003125,
+        "seconds": 10.671999999991385
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_plan_month_cost.sql"
+        ],
+        "reference_rows": 1024,
+        "expected": 16,
+        "covered": 15,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 7545,
+        "usd": 0.003125,
+        "seconds": 10.87599999998929,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 10,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "agg_plan_month_provider_type_claim_volume",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_plan_month_provider_type_claim_volume.sql"
+        ],
+        "reference_rows": 3840,
+        "expected": 15,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 7358,
+        "usd": 0.00284325,
+        "seconds": 9.0
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_plan_month_provider_type_claim_volume.sql"
+        ],
+        "reference_rows": 3840,
+        "expected": 15,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 7358,
+        "usd": 0.00284325,
+        "seconds": 9.203000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_plan_month_provider_type_claim_volume.sql"
+        ],
+        "reference_rows": 3840,
+        "expected": 15,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 7683,
+        "usd": 0.0030245,
+        "seconds": 10.60899999999674
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_plan_month_provider_type_claim_volume.sql"
+        ],
+        "reference_rows": 3840,
+        "expected": 15,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 7683,
+        "usd": 0.0030245,
+        "seconds": 10.796999999991385,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 9,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "task": "dim_category",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_category.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1285,
+        "usd": 0.00055875,
+        "seconds": 21.98499999998603
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_category.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1285,
+        "usd": 0.00055875,
+        "seconds": 22.187999999994645,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 2
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_category.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1451,
+        "usd": 0.0006065,
+        "seconds": 9.344000000011874
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_category.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1451,
+        "usd": 0.0006065,
+        "seconds": 9.53100000001723,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 2
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "task": "dim_date",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_date.sql"
+        ],
+        "reference_rows": 182,
+        "expected": 9,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2814,
+        "usd": 0.00122475,
+        "seconds": 9.312999999994645
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_date.sql"
+        ],
+        "reference_rows": 182,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2814,
+        "usd": 0.00122475,
+        "seconds": 17.578999999997905,
+        "decision": "verified",
+        "planned": 1,
+        "skipped": 0,
+        "declared": 9
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_date.sql"
+        ],
+        "reference_rows": 182,
+        "expected": 9,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2948,
+        "usd": 0.001237,
+        "seconds": 19.828000000008615
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_date.sql"
+        ],
+        "reference_rows": 182,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2948,
+        "usd": 0.001237,
+        "seconds": 28.01500000001397,
+        "decision": "verified",
+        "planned": 1,
+        "skipped": 0,
+        "declared": 9
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "dim_members",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_members.sql"
+        ],
+        "reference_rows": 1500,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 3951,
+        "usd": 0.00153775,
+        "seconds": 9.405999999988126
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_members.sql"
+        ],
+        "reference_rows": 1500,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 3951,
+        "usd": 0.00153775,
+        "seconds": 9.562000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_members.sql"
+        ],
+        "reference_rows": 1500,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 4118,
+        "usd": 0.0016045,
+        "seconds": 10.171000000002095
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_members.sql"
+        ],
+        "reference_rows": 1500,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 4118,
+        "usd": 0.0016045,
+        "seconds": 10.373999999981606,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 1,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "dim_plans",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_plans.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2941,
+        "usd": 0.0009615,
+        "seconds": 8.985000000015134
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_plans.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2941,
+        "usd": 0.0009615,
+        "seconds": 9.188000000023749,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_plans.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 3141,
+        "usd": 0.00103525,
+        "seconds": 9.75
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_plans.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 3141,
+        "usd": 0.00103525,
+        "seconds": 9.921000000002095,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 7,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "nikakarumidze/yt_analytics",
+      "task": "dim_video",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_video.sql"
+        ],
+        "reference_rows": 764,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2251,
+        "usd": 0.0009365,
+        "seconds": 9.90600000001723
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_video.sql"
+        ],
+        "reference_rows": 764,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2251,
+        "usd": 0.0009365,
+        "seconds": 10.093000000022585,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 8
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_video.sql"
+        ],
+        "reference_rows": 764,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2463,
+        "usd": 0.000977,
+        "seconds": 9.812000000005355
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_video.sql"
+        ],
+        "reference_rows": 764,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2463,
+        "usd": 0.000977,
+        "seconds": 9.98399999999674,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 8
+      },
+      "evidence": {
+        "consumed": 7,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 5
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "fct_medical_claim_lines",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_medical_claim_lines.sql"
+        ],
+        "reference_rows": 42163,
+        "expected": 33,
+        "covered": 33,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 6731,
+        "usd": 0.00216025,
+        "seconds": 23.98499999998603
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_medical_claim_lines.sql"
+        ],
+        "reference_rows": 42163,
+        "expected": 33,
+        "covered": 33,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 6731,
+        "usd": 0.00216025,
+        "seconds": 24.2039999999688,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_medical_claim_lines.sql"
+        ],
+        "reference_rows": 42163,
+        "expected": 33,
+        "covered": 33,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 7110,
+        "usd": 0.00227375,
+        "seconds": 12.48399999999674
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_medical_claim_lines.sql"
+        ],
+        "reference_rows": 42163,
+        "expected": 33,
+        "covered": 33,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 7110,
+        "usd": 0.00227375,
+        "seconds": 12.703000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 15,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 13
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "fct_member_month",
+      "A": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_member_month.sql"
+        ],
+        "reference_rows": 42467,
+        "expected": 12,
+        "covered": 0,
+        "missing": 12,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 5320,
+        "usd": 0.00233,
+        "seconds": 9.39100000000326
+      },
+      "C": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_member_month.sql"
+        ],
+        "reference_rows": 42467,
+        "expected": 12,
+        "covered": 0,
+        "missing": 12,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 5320,
+        "usd": 0.00233,
+        "seconds": 9.562000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_member_month.sql"
+        ],
+        "reference_rows": 42467,
+        "expected": 12,
+        "covered": 0,
+        "missing": 12,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 5439,
+        "usd": 0.00214975,
+        "seconds": 18.687999999994645
+      },
+      "D": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_member_month.sql"
+        ],
+        "reference_rows": 42467,
+        "expected": 12,
+        "covered": 0,
+        "missing": 12,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 5439,
+        "usd": 0.00214975,
+        "seconds": 18.85999999998603,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 10,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 8
+      }
+    },
+    {
+      "repo": "jkimdatadev/healthcare-claims-dbt",
+      "task": "fct_member_plan_month",
+      "A": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_member_plan_month.sql"
+        ],
+        "reference_rows": 42614,
+        "expected": 10,
+        "covered": 0,
+        "missing": 10,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3343,
+        "usd": 0.00172075,
+        "seconds": 9.202999999979511
+      },
+      "C": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_member_plan_month.sql"
+        ],
+        "reference_rows": 42614,
+        "expected": 10,
+        "covered": 0,
+        "missing": 10,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3343,
+        "usd": 0.00172075,
+        "seconds": 9.421999999962281,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_member_plan_month.sql"
+        ],
+        "reference_rows": 42614,
+        "expected": 10,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3669,
+        "usd": 0.001846,
+        "seconds": 9.98399999999674
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_member_plan_month.sql"
+        ],
+        "reference_rows": 42614,
+        "expected": 10,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3669,
+        "usd": 0.001846,
+        "seconds": 10.203000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 9,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 10
+      }
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "task": "dim_customers",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 12,
+        "covered": 4,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1594,
+        "usd": 0.0007685,
+        "seconds": 9.969000000011874
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 12,
+        "covered": 4,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1594,
+        "usd": 0.0007685,
+        "seconds": 10.0,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 12,
+        "covered": 4,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1765,
+        "usd": 0.00081,
+        "seconds": 9.46899999998277
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 12,
+        "covered": 4,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1765,
+        "usd": 0.00081,
+        "seconds": 9.5,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 4
+      }
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "task": "fct_orders",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 10,
+        "covered": 4,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1602,
+        "usd": 0.00074925,
+        "seconds": 19.46799999999348
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 10,
+        "covered": 4,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1602,
+        "usd": 0.00074925,
+        "seconds": 19.48399999999674,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 10,
+        "covered": 4,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1807,
+        "usd": 0.00082175,
+        "seconds": 10.15600000001723
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 10,
+        "covered": 4,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1807,
+        "usd": 0.00082175,
+        "seconds": 10.171999999991385,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 4
+      }
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "task": "stg_customers",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 3,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1377,
+        "usd": 0.00053175,
+        "seconds": 8.96899999998277
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 3,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1377,
+        "usd": 0.00053175,
+        "seconds": 9.015999999974156,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1631,
+        "usd": 0.00067025,
+        "seconds": 9.546999999991385
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1631,
+        "usd": 0.00067025,
+        "seconds": 9.577999999979511,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 6,
+        "additional": 3,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "task": "stg_orders",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1407,
+        "usd": 0.0005655,
+        "seconds": 9.01600000000326
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1407,
+        "usd": 0.0005655,
+        "seconds": 9.062999999994645,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1590,
+        "usd": 0.000595,
+        "seconds": 18.96899999998277
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1590,
+        "usd": 0.000595,
+        "seconds": 19.014999999984866,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "hoangcodeit/dbt-duckdb",
+      "task": "stg_payments",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payments.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1421,
+        "usd": 0.000574,
+        "seconds": 11.35999999998603
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payments.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1421,
+        "usd": 0.000574,
+        "seconds": 11.39199999999255,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payments.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1588,
+        "usd": 0.00059075,
+        "seconds": 9.96799999999348
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payments.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1588,
+        "usd": 0.00059075,
+        "seconds": 9.998999999981606,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "customers",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/customers.sql"
+        ],
+        "reference_rows": 935,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 2,
+        "tokens": 3477,
+        "usd": 0.00136925,
+        "seconds": 30.45299999997951
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/customers.sql"
+        ],
+        "reference_rows": 935,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 2,
+        "tokens": 3477,
+        "usd": 0.00136925,
+        "seconds": 30.56199999997625,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/customers.sql"
+        ],
+        "reference_rows": 935,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 3627,
+        "usd": 0.001398,
+        "seconds": 10.53200000000652
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/customers.sql"
+        ],
+        "reference_rows": 935,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 3627,
+        "usd": 0.001398,
+        "seconds": 10.625,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "locations",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/locations.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1211,
+        "usd": 0.00045775,
+        "seconds": 8.953999999997905
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/locations.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1211,
+        "usd": 0.00045775,
+        "seconds": 9.064000000013039,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/locations.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1362,
+        "usd": 0.0005205,
+        "seconds": 8.78100000001723
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/locations.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1362,
+        "usd": 0.0005205,
+        "seconds": 8.89000000001397,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 0
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "order_items",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/order_items.sql"
+        ],
+        "reference_rows": 90900,
+        "expected": 9,
+        "covered": 6,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1837,
+        "usd": 0.0008205,
+        "seconds": 9.5
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/order_items.sql"
+        ],
+        "reference_rows": 90900,
+        "expected": 9,
+        "covered": 6,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1837,
+        "usd": 0.0008205,
+        "seconds": 9.60899999999674,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/order_items.sql"
+        ],
+        "reference_rows": 90900,
+        "expected": 9,
+        "covered": 6,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2021,
+        "usd": 0.000869,
+        "seconds": 10.76600000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/order_items.sql"
+        ],
+        "reference_rows": 90900,
+        "expected": 9,
+        "covered": 6,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2021,
+        "usd": 0.000869,
+        "seconds": 10.89100000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 6,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "orders",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/orders.sql"
+        ],
+        "reference_rows": 61948,
+        "expected": 18,
+        "covered": 9,
+        "missing": 9,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3088,
+        "usd": 0.001292,
+        "seconds": 10.469000000011874
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/orders.sql"
+        ],
+        "reference_rows": 61948,
+        "expected": 18,
+        "covered": 9,
+        "missing": 9,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3088,
+        "usd": 0.001292,
+        "seconds": 10.594000000011874,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/orders.sql"
+        ],
+        "reference_rows": 61948,
+        "expected": 18,
+        "covered": 9,
+        "missing": 9,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3286,
+        "usd": 0.001374,
+        "seconds": 19.453999999997905
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/orders.sql"
+        ],
+        "reference_rows": 61948,
+        "expected": 18,
+        "covered": 9,
+        "missing": 9,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3286,
+        "usd": 0.001374,
+        "seconds": 19.563999999983935,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 6,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "products",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1437,
+        "usd": 0.00055925,
+        "seconds": 20.46899999998277
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1437,
+        "usd": 0.00055925,
+        "seconds": 20.59399999998277,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1562,
+        "usd": 0.000583,
+        "seconds": 10.28100000001723
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1562,
+        "usd": 0.000583,
+        "seconds": 10.39000000001397,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 0
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "stg_customers",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 935,
+        "expected": 2,
+        "covered": 1,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1496,
+        "usd": 0.0005515,
+        "seconds": 11.328000000008615
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 935,
+        "expected": 2,
+        "covered": 1,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1496,
+        "usd": 0.0005515,
+        "seconds": 11.453000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 935,
+        "expected": 2,
+        "covered": 1,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1642,
+        "usd": 0.00058675,
+        "seconds": 9.40700000000652
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 935,
+        "expected": 2,
+        "covered": 1,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1642,
+        "usd": 0.00058675,
+        "seconds": 9.51600000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 1,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "stg_locations",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_locations.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 2,
+        "missing": 2,
+        "extra": 2,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1373,
+        "usd": 0.000527,
+        "seconds": 9.562000000005355
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_locations.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 2,
+        "missing": 2,
+        "extra": 2,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1373,
+        "usd": 0.000527,
+        "seconds": 9.687000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_locations.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 2,
+        "missing": 2,
+        "extra": 2,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1529,
+        "usd": 0.00058225,
+        "seconds": 9.625
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_locations.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 2,
+        "missing": 2,
+        "extra": 2,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1529,
+        "usd": 0.00058225,
+        "seconds": 9.73499999998603,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "stg_order_items",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 90900,
+        "expected": 3,
+        "covered": 2,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1530,
+        "usd": 0.0005675,
+        "seconds": 12.578000000008615
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 90900,
+        "expected": 3,
+        "covered": 2,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1530,
+        "usd": 0.0005675,
+        "seconds": 12.703000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 90900,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1727,
+        "usd": 0.00065675,
+        "seconds": 11.046999999991385
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 90900,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1727,
+        "usd": 0.00065675,
+        "seconds": 11.171999999991385,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 1,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "stg_orders",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 61948,
+        "expected": 10,
+        "covered": 1,
+        "missing": 5,
+        "extra": 2,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1593,
+        "usd": 0.00063075,
+        "seconds": 20.03100000001723
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 61948,
+        "expected": 10,
+        "covered": 1,
+        "missing": 5,
+        "extra": 2,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1593,
+        "usd": 0.00063075,
+        "seconds": 20.15600000001723,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 61948,
+        "expected": 10,
+        "covered": 1,
+        "missing": 5,
+        "extra": 2,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1764,
+        "usd": 0.00069475,
+        "seconds": 19.14000000001397
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 61948,
+        "expected": 10,
+        "covered": 1,
+        "missing": 5,
+        "extra": 2,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1764,
+        "usd": 0.00069475,
+        "seconds": 19.26500000001397,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 1,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "stg_products",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 1,
+        "missing": 6,
+        "extra": 4,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1581,
+        "usd": 0.0005815,
+        "seconds": 9.327999999979511
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 1,
+        "missing": 6,
+        "extra": 4,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1581,
+        "usd": 0.0005815,
+        "seconds": 9.452999999979511,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 4,
+        "missing": 2,
+        "extra": 2,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1843,
+        "usd": 0.000742,
+        "seconds": 10.25
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 4,
+        "missing": 2,
+        "extra": 2,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1843,
+        "usd": 0.000742,
+        "seconds": 10.35999999998603,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 4,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "stg_supplies",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_supplies.sql"
+        ],
+        "reference_rows": 65,
+        "expected": 6,
+        "covered": 1,
+        "missing": 5,
+        "extra": 4,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1797,
+        "usd": 0.000663,
+        "seconds": 8.953000000008615
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_supplies.sql"
+        ],
+        "reference_rows": 65,
+        "expected": 6,
+        "covered": 1,
+        "missing": 5,
+        "extra": 4,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1797,
+        "usd": 0.000663,
+        "seconds": 9.062999999994645,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_supplies.sql"
+        ],
+        "reference_rows": 65,
+        "expected": 6,
+        "covered": 1,
+        "missing": 5,
+        "extra": 4,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1964,
+        "usd": 0.000716,
+        "seconds": 10.094000000011874
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_supplies.sql"
+        ],
+        "reference_rows": 65,
+        "expected": 6,
+        "covered": 1,
+        "missing": 5,
+        "extra": 4,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1964,
+        "usd": 0.000716,
+        "seconds": 10.188000000023749,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "dbt-labs/jaffle-shop",
+      "task": "supplies",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/supplies.sql"
+        ],
+        "reference_rows": 65,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1426,
+        "usd": 0.00057525,
+        "seconds": 9.39000000001397
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/supplies.sql"
+        ],
+        "reference_rows": 65,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1426,
+        "usd": 0.00057525,
+        "seconds": 9.49900000001071,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/supplies.sql"
+        ],
+        "reference_rows": 65,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1547,
+        "usd": 0.000593,
+        "seconds": 9.26600000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/supplies.sql"
+        ],
+        "reference_rows": 65,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1547,
+        "usd": 0.000593,
+        "seconds": 9.39100000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,3630 @@
+{
+  "release": "bca06e36a7d383365d8443240ba02470afacd0c20808bc83cd6208ffc71bdb49",
+  "summary": {
+    "A": {
+      "scheduled": 35,
+      "attempted": 35,
+      "graded": 35,
+      "changed": 35,
+      "upstream_credit": null,
+      "compiled": 33,
+      "ran": 32,
+      "strict": 12,
+      "exact_schema": 16,
+      "covered": 197,
+      "expected": 282,
+      "missing": 74,
+      "extra": 29,
+      "wrong_types": 11,
+      "requests": 35,
+      "tokens": 72000,
+      "usd": 0.02952125,
+      "seconds": 415.7070000000531,
+      "accuracy": 0.34285714285714286,
+      "coverage": 0.6985815602836879,
+      "mean_seconds": 11.877342857144374,
+      "median_seconds": 10.780999999988126,
+      "mean_usd": 0.0008434642857142857,
+      "cast_models": 0,
+      "cast_columns": 0
+    },
+    "B": {
+      "scheduled": 35,
+      "attempted": 35,
+      "graded": 35,
+      "changed": 35,
+      "upstream_credit": null,
+      "compiled": 34,
+      "ran": 33,
+      "strict": 13,
+      "exact_schema": 18,
+      "covered": 207,
+      "expected": 282,
+      "missing": 63,
+      "extra": 29,
+      "wrong_types": 12,
+      "requests": 35,
+      "tokens": 78714,
+      "usd": 0.031551,
+      "seconds": 417.9409999999916,
+      "accuracy": 0.37142857142857144,
+      "coverage": 0.7340425531914894,
+      "mean_seconds": 11.94117142857119,
+      "median_seconds": 11.01600000000326,
+      "mean_usd": 0.0009014571428571429,
+      "cast_models": 0,
+      "cast_columns": 0
+    },
+    "C": {
+      "scheduled": 35,
+      "attempted": 35,
+      "graded": 35,
+      "changed": 35,
+      "upstream_credit": null,
+      "compiled": 33,
+      "ran": 32,
+      "strict": 13,
+      "exact_schema": 19,
+      "covered": 201,
+      "expected": 282,
+      "missing": 74,
+      "extra": 29,
+      "wrong_types": 7,
+      "requests": 35,
+      "tokens": 72000,
+      "usd": 0.02952125,
+      "seconds": 438.3289999999688,
+      "accuracy": 0.37142857142857144,
+      "coverage": 0.7127659574468085,
+      "mean_seconds": 12.523685714284824,
+      "median_seconds": 10.98399999999674,
+      "mean_usd": 0.0008434642857142857,
+      "cast_models": 3,
+      "cast_columns": 4
+    },
+    "D": {
+      "scheduled": 35,
+      "attempted": 35,
+      "graded": 35,
+      "changed": 35,
+      "upstream_credit": null,
+      "compiled": 34,
+      "ran": 33,
+      "strict": 14,
+      "exact_schema": 21,
+      "covered": 211,
+      "expected": 282,
+      "missing": 63,
+      "extra": 29,
+      "wrong_types": 8,
+      "requests": 35,
+      "tokens": 78714,
+      "usd": 0.031551,
+      "seconds": 440.34699999992154,
+      "accuracy": 0.4,
+      "coverage": 0.74822695035461,
+      "mean_seconds": 12.581342857140616,
+      "median_seconds": 11.84399999998277,
+      "mean_usd": 0.0009014571428571429,
+      "cast_models": 3,
+      "cast_columns": 4
+    }
+  },
+  "changes": {
+    "AB": {
+      "fixed": [
+        "juansvelasquez67-eng/saas-revenue-dbt/int_account_months",
+        "sidekick0361/invoice-ledger/int_invoice_payments"
+      ],
+      "lost": [
+        "hjoaquim/dbt-airlines-pipeline/fact_flights"
+      ],
+      "retained": [
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_accounts",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_leads",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_opportunities",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_subscriptions",
+        "hjoaquim/dbt-airlines-pipeline/dim_airline",
+        "hjoaquim/dbt-airlines-pipeline/stg_airlines",
+        "hjoaquim/dbt-airlines-pipeline/stg_airports",
+        "hjoaquim/dbt-airlines-pipeline/stg_flights",
+        "meiradania/ai-readiness-observatory/dim_country",
+        "sidekick0361/invoice-ledger/stg_invoices",
+        "R-Geri/brewcraft-analytics-warehouse/agg_top_revenue_customers_by_country"
+      ],
+      "neither": [
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_funnel_by_source",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_mrr_movements",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_retention_cohorts",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_sales_cycle",
+        "jackptoke/ifq719-assignment2-dbt-streamlit/cleansed_listings",
+        "hjoaquim/dbt-airlines-pipeline/dim_airport",
+        "meiradania/ai-readiness-observatory/stg_ai_readiness",
+        "meiradania/ai-readiness-observatory/stg_countries",
+        "meiradania/ai-readiness-observatory/stg_labour_market",
+        "sidekick0361/invoice-ledger/mart_invoice_ledger",
+        "sidekick0361/invoice-ledger/stg_clients",
+        "sidekick0361/invoice-ledger/stg_payments",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_devices",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_users",
+        "ethanstuart/takeHomeAssessment-dataEngineer/fact_events",
+        "ethanstuart/takeHomeAssessment-dataEngineer/stg_events",
+        "R-Geri/brewcraft-analytics-warehouse/agg_country_revenue",
+        "R-Geri/brewcraft-analytics-warehouse/fct_sales",
+        "R-Geri/brewcraft-analytics-warehouse/stg_customers",
+        "R-Geri/brewcraft-analytics-warehouse/stg_orders",
+        "R-Geri/brewcraft-analytics-warehouse/stg_products"
+      ]
+    },
+    "CD": {
+      "fixed": [
+        "juansvelasquez67-eng/saas-revenue-dbt/int_account_months",
+        "sidekick0361/invoice-ledger/int_invoice_payments"
+      ],
+      "lost": [
+        "hjoaquim/dbt-airlines-pipeline/fact_flights"
+      ],
+      "retained": [
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_accounts",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_leads",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_opportunities",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_subscriptions",
+        "hjoaquim/dbt-airlines-pipeline/dim_airline",
+        "hjoaquim/dbt-airlines-pipeline/stg_airlines",
+        "hjoaquim/dbt-airlines-pipeline/stg_airports",
+        "hjoaquim/dbt-airlines-pipeline/stg_flights",
+        "meiradania/ai-readiness-observatory/dim_country",
+        "sidekick0361/invoice-ledger/stg_invoices",
+        "R-Geri/brewcraft-analytics-warehouse/agg_top_revenue_customers_by_country",
+        "R-Geri/brewcraft-analytics-warehouse/stg_products"
+      ],
+      "neither": [
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_funnel_by_source",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_mrr_movements",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_retention_cohorts",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_sales_cycle",
+        "jackptoke/ifq719-assignment2-dbt-streamlit/cleansed_listings",
+        "hjoaquim/dbt-airlines-pipeline/dim_airport",
+        "meiradania/ai-readiness-observatory/stg_ai_readiness",
+        "meiradania/ai-readiness-observatory/stg_countries",
+        "meiradania/ai-readiness-observatory/stg_labour_market",
+        "sidekick0361/invoice-ledger/mart_invoice_ledger",
+        "sidekick0361/invoice-ledger/stg_clients",
+        "sidekick0361/invoice-ledger/stg_payments",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_devices",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_users",
+        "ethanstuart/takeHomeAssessment-dataEngineer/fact_events",
+        "ethanstuart/takeHomeAssessment-dataEngineer/stg_events",
+        "R-Geri/brewcraft-analytics-warehouse/agg_country_revenue",
+        "R-Geri/brewcraft-analytics-warehouse/fct_sales",
+        "R-Geri/brewcraft-analytics-warehouse/stg_customers",
+        "R-Geri/brewcraft-analytics-warehouse/stg_orders"
+      ]
+    },
+    "AC": {
+      "fixed": [
+        "R-Geri/brewcraft-analytics-warehouse/stg_products"
+      ],
+      "lost": [],
+      "retained": [
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_accounts",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_leads",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_opportunities",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_subscriptions",
+        "hjoaquim/dbt-airlines-pipeline/dim_airline",
+        "hjoaquim/dbt-airlines-pipeline/fact_flights",
+        "hjoaquim/dbt-airlines-pipeline/stg_airlines",
+        "hjoaquim/dbt-airlines-pipeline/stg_airports",
+        "hjoaquim/dbt-airlines-pipeline/stg_flights",
+        "meiradania/ai-readiness-observatory/dim_country",
+        "sidekick0361/invoice-ledger/stg_invoices",
+        "R-Geri/brewcraft-analytics-warehouse/agg_top_revenue_customers_by_country"
+      ],
+      "neither": [
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_funnel_by_source",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_mrr_movements",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_retention_cohorts",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_sales_cycle",
+        "juansvelasquez67-eng/saas-revenue-dbt/int_account_months",
+        "jackptoke/ifq719-assignment2-dbt-streamlit/cleansed_listings",
+        "hjoaquim/dbt-airlines-pipeline/dim_airport",
+        "meiradania/ai-readiness-observatory/stg_ai_readiness",
+        "meiradania/ai-readiness-observatory/stg_countries",
+        "meiradania/ai-readiness-observatory/stg_labour_market",
+        "sidekick0361/invoice-ledger/int_invoice_payments",
+        "sidekick0361/invoice-ledger/mart_invoice_ledger",
+        "sidekick0361/invoice-ledger/stg_clients",
+        "sidekick0361/invoice-ledger/stg_payments",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_devices",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_users",
+        "ethanstuart/takeHomeAssessment-dataEngineer/fact_events",
+        "ethanstuart/takeHomeAssessment-dataEngineer/stg_events",
+        "R-Geri/brewcraft-analytics-warehouse/agg_country_revenue",
+        "R-Geri/brewcraft-analytics-warehouse/fct_sales",
+        "R-Geri/brewcraft-analytics-warehouse/stg_customers",
+        "R-Geri/brewcraft-analytics-warehouse/stg_orders"
+      ]
+    },
+    "BD": {
+      "fixed": [
+        "R-Geri/brewcraft-analytics-warehouse/stg_products"
+      ],
+      "lost": [],
+      "retained": [
+        "juansvelasquez67-eng/saas-revenue-dbt/int_account_months",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_accounts",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_leads",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_opportunities",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_subscriptions",
+        "hjoaquim/dbt-airlines-pipeline/dim_airline",
+        "hjoaquim/dbt-airlines-pipeline/stg_airlines",
+        "hjoaquim/dbt-airlines-pipeline/stg_airports",
+        "hjoaquim/dbt-airlines-pipeline/stg_flights",
+        "meiradania/ai-readiness-observatory/dim_country",
+        "sidekick0361/invoice-ledger/int_invoice_payments",
+        "sidekick0361/invoice-ledger/stg_invoices",
+        "R-Geri/brewcraft-analytics-warehouse/agg_top_revenue_customers_by_country"
+      ],
+      "neither": [
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_funnel_by_source",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_mrr_movements",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_retention_cohorts",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_sales_cycle",
+        "jackptoke/ifq719-assignment2-dbt-streamlit/cleansed_listings",
+        "hjoaquim/dbt-airlines-pipeline/dim_airport",
+        "hjoaquim/dbt-airlines-pipeline/fact_flights",
+        "meiradania/ai-readiness-observatory/stg_ai_readiness",
+        "meiradania/ai-readiness-observatory/stg_countries",
+        "meiradania/ai-readiness-observatory/stg_labour_market",
+        "sidekick0361/invoice-ledger/mart_invoice_ledger",
+        "sidekick0361/invoice-ledger/stg_clients",
+        "sidekick0361/invoice-ledger/stg_payments",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_devices",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_users",
+        "ethanstuart/takeHomeAssessment-dataEngineer/fact_events",
+        "ethanstuart/takeHomeAssessment-dataEngineer/stg_events",
+        "R-Geri/brewcraft-analytics-warehouse/agg_country_revenue",
+        "R-Geri/brewcraft-analytics-warehouse/fct_sales",
+        "R-Geri/brewcraft-analytics-warehouse/stg_customers",
+        "R-Geri/brewcraft-analytics-warehouse/stg_orders"
+      ]
+    },
+    "AD": {
+      "fixed": [
+        "juansvelasquez67-eng/saas-revenue-dbt/int_account_months",
+        "sidekick0361/invoice-ledger/int_invoice_payments",
+        "R-Geri/brewcraft-analytics-warehouse/stg_products"
+      ],
+      "lost": [
+        "hjoaquim/dbt-airlines-pipeline/fact_flights"
+      ],
+      "retained": [
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_accounts",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_leads",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_opportunities",
+        "juansvelasquez67-eng/saas-revenue-dbt/stg_subscriptions",
+        "hjoaquim/dbt-airlines-pipeline/dim_airline",
+        "hjoaquim/dbt-airlines-pipeline/stg_airlines",
+        "hjoaquim/dbt-airlines-pipeline/stg_airports",
+        "hjoaquim/dbt-airlines-pipeline/stg_flights",
+        "meiradania/ai-readiness-observatory/dim_country",
+        "sidekick0361/invoice-ledger/stg_invoices",
+        "R-Geri/brewcraft-analytics-warehouse/agg_top_revenue_customers_by_country"
+      ],
+      "neither": [
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_funnel_by_source",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_mrr_movements",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_retention_cohorts",
+        "juansvelasquez67-eng/saas-revenue-dbt/fct_sales_cycle",
+        "jackptoke/ifq719-assignment2-dbt-streamlit/cleansed_listings",
+        "hjoaquim/dbt-airlines-pipeline/dim_airport",
+        "meiradania/ai-readiness-observatory/stg_ai_readiness",
+        "meiradania/ai-readiness-observatory/stg_countries",
+        "meiradania/ai-readiness-observatory/stg_labour_market",
+        "sidekick0361/invoice-ledger/mart_invoice_ledger",
+        "sidekick0361/invoice-ledger/stg_clients",
+        "sidekick0361/invoice-ledger/stg_payments",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_devices",
+        "ethanstuart/takeHomeAssessment-dataEngineer/dim_users",
+        "ethanstuart/takeHomeAssessment-dataEngineer/fact_events",
+        "ethanstuart/takeHomeAssessment-dataEngineer/stg_events",
+        "R-Geri/brewcraft-analytics-warehouse/agg_country_revenue",
+        "R-Geri/brewcraft-analytics-warehouse/fct_sales",
+        "R-Geri/brewcraft-analytics-warehouse/stg_customers",
+        "R-Geri/brewcraft-analytics-warehouse/stg_orders"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "fct_funnel_by_source",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_funnel_by_source.sql"
+        ],
+        "reference_rows": 132,
+        "expected": 11,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4053,
+        "usd": 0.00174575,
+        "seconds": 14.984000000025844
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_funnel_by_source.sql"
+        ],
+        "reference_rows": 132,
+        "expected": 11,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4053,
+        "usd": 0.00174575,
+        "seconds": 15.047000000020489,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_funnel_by_source.sql"
+        ],
+        "reference_rows": 132,
+        "expected": 11,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4272,
+        "usd": 0.001893,
+        "seconds": 10.26500000001397
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_funnel_by_source.sql"
+        ],
+        "reference_rows": 132,
+        "expected": 11,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4272,
+        "usd": 0.001893,
+        "seconds": 10.328000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 0
+      }
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "fct_mrr_movements",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_mrr_movements.sql"
+        ],
+        "reference_rows": 21,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 5887,
+        "usd": 0.002698,
+        "seconds": 10.687000000005355
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_mrr_movements.sql"
+        ],
+        "reference_rows": 21,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 5887,
+        "usd": 0.002698,
+        "seconds": 10.75,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_mrr_movements.sql"
+        ],
+        "reference_rows": 21,
+        "expected": 12,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 5897,
+        "usd": 0.002463,
+        "seconds": 10.40600000001723
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_mrr_movements.sql"
+        ],
+        "reference_rows": 21,
+        "expected": 12,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 5897,
+        "usd": 0.002463,
+        "seconds": 10.468000000022585,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 7,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "fct_retention_cohorts",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_retention_cohorts.sql"
+        ],
+        "reference_rows": 231,
+        "expected": 8,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4279,
+        "usd": 0.00177975,
+        "seconds": 9.546999999991385
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_retention_cohorts.sql"
+        ],
+        "reference_rows": 231,
+        "expected": 8,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4279,
+        "usd": 0.00177975,
+        "seconds": 9.60899999999674,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_retention_cohorts.sql"
+        ],
+        "reference_rows": 231,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4525,
+        "usd": 0.00193,
+        "seconds": 14.64100000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_retention_cohorts.sql"
+        ],
+        "reference_rows": 231,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 4525,
+        "usd": 0.00193,
+        "seconds": 14.703999999997905,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "fct_sales_cycle",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales_cycle.sql"
+        ],
+        "reference_rows": 3,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2243,
+        "usd": 0.001052,
+        "seconds": 9.921999999991385
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales_cycle.sql"
+        ],
+        "reference_rows": 3,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2243,
+        "usd": 0.001052,
+        "seconds": 9.96899999998277,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales_cycle.sql"
+        ],
+        "reference_rows": 3,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2378,
+        "usd": 0.001077,
+        "seconds": 14.140999999974156
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales_cycle.sql"
+        ],
+        "reference_rows": 3,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2378,
+        "usd": 0.001077,
+        "seconds": 14.2039999999688,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "int_account_months",
+      "A": {
+        "ran": false,
+        "compiled": false,
+        "changed_files": [
+          "models/int_account_months.sql"
+        ],
+        "reference_rows": 745,
+        "expected": 5,
+        "covered": 0,
+        "missing": 5,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3003,
+        "usd": 0.00137825,
+        "seconds": 9.34399999998277
+      },
+      "C": {
+        "ran": false,
+        "compiled": false,
+        "changed_files": [
+          "models/int_account_months.sql"
+        ],
+        "reference_rows": 745,
+        "expected": 5,
+        "covered": 0,
+        "missing": 5,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3003,
+        "usd": 0.00137825,
+        "seconds": 9.405999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_account_months.sql"
+        ],
+        "reference_rows": 745,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 3159,
+        "usd": 0.0014035,
+        "seconds": 11.76600000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_account_months.sql"
+        ],
+        "reference_rows": 745,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 3159,
+        "usd": 0.0014035,
+        "seconds": 11.84399999998277,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "stg_accounts",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 900,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1675,
+        "usd": 0.00065125,
+        "seconds": 15.390999999974156
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 900,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1675,
+        "usd": 0.00065125,
+        "seconds": 15.452999999979511,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 900,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1802,
+        "usd": 0.00063675,
+        "seconds": 12.469000000011874
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 900,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1802,
+        "usd": 0.00063675,
+        "seconds": 12.53100000001723,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "stg_leads",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_leads.sql"
+        ],
+        "reference_rows": 1785,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2010,
+        "usd": 0.00074375,
+        "seconds": 10.171999999991385
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_leads.sql"
+        ],
+        "reference_rows": 1785,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2010,
+        "usd": 0.00074375,
+        "seconds": 10.23499999998603,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_leads.sql"
+        ],
+        "reference_rows": 1785,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2187,
+        "usd": 0.000808,
+        "seconds": 10.625
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_leads.sql"
+        ],
+        "reference_rows": 1785,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2187,
+        "usd": 0.000808,
+        "seconds": 10.687000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "stg_opportunities",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_opportunities.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1737,
+        "usd": 0.000638,
+        "seconds": 13.15600000001723
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_opportunities.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1737,
+        "usd": 0.000638,
+        "seconds": 13.234000000025844,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_opportunities.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1934,
+        "usd": 0.0006885,
+        "seconds": 10.719000000011874
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_opportunities.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1934,
+        "usd": 0.0006885,
+        "seconds": 10.78200000000652,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 5,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 4
+      }
+    },
+    {
+      "repo": "juansvelasquez67-eng/saas-revenue-dbt",
+      "task": "stg_subscriptions",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_subscriptions.sql"
+        ],
+        "reference_rows": 699,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2092,
+        "usd": 0.00071175,
+        "seconds": 15.578000000008615
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_subscriptions.sql"
+        ],
+        "reference_rows": 699,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2092,
+        "usd": 0.00071175,
+        "seconds": 15.64000000001397,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_subscriptions.sql"
+        ],
+        "reference_rows": 699,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2264,
+        "usd": 0.000786,
+        "seconds": 9.875
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_subscriptions.sql"
+        ],
+        "reference_rows": 699,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2264,
+        "usd": 0.000786,
+        "seconds": 9.937000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "jackptoke/ifq719-assignment2-dbt-streamlit",
+      "task": "cleansed_listings",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/cleansed_listings.sql"
+        ],
+        "reference_rows": 48884,
+        "expected": 16,
+        "covered": 16,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1898,
+        "usd": 0.000732,
+        "seconds": 10.953000000008615
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/cleansed_listings.sql"
+        ],
+        "reference_rows": 48884,
+        "expected": 16,
+        "covered": 16,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1898,
+        "usd": 0.000732,
+        "seconds": 10.98399999999674,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/cleansed_listings.sql"
+        ],
+        "reference_rows": 48884,
+        "expected": 16,
+        "covered": 16,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2251,
+        "usd": 0.00083275,
+        "seconds": 10.65600000001723
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/cleansed_listings.sql"
+        ],
+        "reference_rows": 48884,
+        "expected": 16,
+        "covered": 16,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2251,
+        "usd": 0.00083275,
+        "seconds": 10.687000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 16,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 14
+      }
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "task": "dim_airline",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_airline.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1022,
+        "usd": 0.0004105,
+        "seconds": 12.859000000025844
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_airline.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1022,
+        "usd": 0.0004105,
+        "seconds": 12.89000000001397,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_airline.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1196,
+        "usd": 0.000479,
+        "seconds": 14.625
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_airline.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1196,
+        "usd": 0.000479,
+        "seconds": 14.655999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 1,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "task": "dim_airport",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_airport.sql"
+        ],
+        "reference_rows": 49,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 3,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1092,
+        "usd": 0.0004855,
+        "seconds": 10.219000000011874
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_airport.sql"
+        ],
+        "reference_rows": 49,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 3,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1092,
+        "usd": 0.0004855,
+        "seconds": 10.23399999999674,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_airport.sql"
+        ],
+        "reference_rows": 49,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 3,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1271,
+        "usd": 0.0005515,
+        "seconds": 11.46799999999348
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_airport.sql"
+        ],
+        "reference_rows": 49,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 3,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1271,
+        "usd": 0.0005515,
+        "seconds": 11.49900000001071,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 3,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "task": "fact_flights",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_flights.sql"
+        ],
+        "reference_rows": 1030,
+        "expected": 22,
+        "covered": 22,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1439,
+        "usd": 0.00078975,
+        "seconds": 11.375
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_flights.sql"
+        ],
+        "reference_rows": 1030,
+        "expected": 22,
+        "covered": 22,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1439,
+        "usd": 0.00078975,
+        "seconds": 11.405999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_flights.sql"
+        ],
+        "reference_rows": 1030,
+        "expected": 22,
+        "covered": 18,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1602,
+        "usd": 0.00083675,
+        "seconds": 12.687999999994645
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_flights.sql"
+        ],
+        "reference_rows": 1030,
+        "expected": 22,
+        "covered": 18,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1602,
+        "usd": 0.00083675,
+        "seconds": 12.719000000011874,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 3,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "task": "stg_airlines",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_airlines.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1160,
+        "usd": 0.00042875,
+        "seconds": 10.15700000000652
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_airlines.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1160,
+        "usd": 0.00042875,
+        "seconds": 10.187999999994645,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_airlines.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1328,
+        "usd": 0.00048075,
+        "seconds": 14.875
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_airlines.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1328,
+        "usd": 0.00048075,
+        "seconds": 14.90700000000652,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "task": "stg_airports",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_airports.sql"
+        ],
+        "reference_rows": 49,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1394,
+        "usd": 0.00054475,
+        "seconds": 10.437999999994645
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_airports.sql"
+        ],
+        "reference_rows": 49,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1394,
+        "usd": 0.00054475,
+        "seconds": 10.470000000001164,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_airports.sql"
+        ],
+        "reference_rows": 49,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1574,
+        "usd": 0.00060475,
+        "seconds": 10.78200000000652
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_airports.sql"
+        ],
+        "reference_rows": 49,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1574,
+        "usd": 0.00060475,
+        "seconds": 10.812999999994645,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "hjoaquim/dbt-airlines-pipeline",
+      "task": "stg_flights",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_flights.sql"
+        ],
+        "reference_rows": 1030,
+        "expected": 15,
+        "covered": 15,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1776,
+        "usd": 0.000684,
+        "seconds": 16.01600000000326
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_flights.sql"
+        ],
+        "reference_rows": 1030,
+        "expected": 15,
+        "covered": 15,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1776,
+        "usd": 0.000684,
+        "seconds": 16.04700000002049,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_flights.sql"
+        ],
+        "reference_rows": 1030,
+        "expected": 15,
+        "covered": 15,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2031,
+        "usd": 0.000729,
+        "seconds": 12.437999999994645
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_flights.sql"
+        ],
+        "reference_rows": 1030,
+        "expected": 15,
+        "covered": 15,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2031,
+        "usd": 0.000729,
+        "seconds": 12.46899999998277,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 15,
+        "additional": 11,
+        "conflicts": 0,
+        "tests": 4
+      }
+    },
+    {
+      "repo": "meiradania/ai-readiness-observatory",
+      "task": "dim_country",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_country.sql"
+        ],
+        "reference_rows": 217,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1267,
+        "usd": 0.000508,
+        "seconds": 10.687999999994645
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_country.sql"
+        ],
+        "reference_rows": 217,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1267,
+        "usd": 0.000508,
+        "seconds": 10.73499999998603,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_country.sql"
+        ],
+        "reference_rows": 217,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1405,
+        "usd": 0.00053125,
+        "seconds": 10.0
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_country.sql"
+        ],
+        "reference_rows": 217,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1405,
+        "usd": 0.00053125,
+        "seconds": 10.030999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "meiradania/ai-readiness-observatory",
+      "task": "stg_ai_readiness",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ai_readiness.sql"
+        ],
+        "reference_rows": 383,
+        "expected": 5,
+        "covered": 2,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1876,
+        "usd": 0.0008665,
+        "seconds": 12.53200000000652
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ai_readiness.sql"
+        ],
+        "reference_rows": 383,
+        "expected": 5,
+        "covered": 2,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1876,
+        "usd": 0.0008665,
+        "seconds": 12.578999999997905,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ai_readiness.sql"
+        ],
+        "reference_rows": 383,
+        "expected": 5,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2072,
+        "usd": 0.00092925,
+        "seconds": 11.875
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ai_readiness.sql"
+        ],
+        "reference_rows": 383,
+        "expected": 5,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2072,
+        "usd": 0.00092925,
+        "seconds": 11.905999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "meiradania/ai-readiness-observatory",
+      "task": "stg_countries",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_countries.sql"
+        ],
+        "reference_rows": 217,
+        "expected": 4,
+        "covered": 2,
+        "missing": 2,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2022,
+        "usd": 0.000813,
+        "seconds": 15.0
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_countries.sql"
+        ],
+        "reference_rows": 217,
+        "expected": 4,
+        "covered": 2,
+        "missing": 2,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2022,
+        "usd": 0.000813,
+        "seconds": 15.030999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_countries.sql"
+        ],
+        "reference_rows": 217,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2203,
+        "usd": 0.000862,
+        "seconds": 10.26600000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_countries.sql"
+        ],
+        "reference_rows": 217,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2203,
+        "usd": 0.000862,
+        "seconds": 10.296999999991385,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 2,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "meiradania/ai-readiness-observatory",
+      "task": "stg_labour_market",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_labour_market.sql"
+        ],
+        "reference_rows": 14802,
+        "expected": 6,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1638,
+        "usd": 0.0007045,
+        "seconds": 10.75
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_labour_market.sql"
+        ],
+        "reference_rows": 14802,
+        "expected": 6,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1638,
+        "usd": 0.0007045,
+        "seconds": 10.796999999991385,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_labour_market.sql"
+        ],
+        "reference_rows": 14802,
+        "expected": 6,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1778,
+        "usd": 0.0006645,
+        "seconds": 9.796999999991385
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_labour_market.sql"
+        ],
+        "reference_rows": 14802,
+        "expected": 6,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1778,
+        "usd": 0.0006645,
+        "seconds": 9.84399999998277,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 6,
+        "additional": 5,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "task": "int_invoice_payments",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_invoice_payments.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 9,
+        "covered": 3,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1936,
+        "usd": 0.00085025,
+        "seconds": 14.469000000011874
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_invoice_payments.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 9,
+        "covered": 3,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1936,
+        "usd": 0.00085025,
+        "seconds": 14.500000000029104,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_invoice_payments.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2206,
+        "usd": 0.00101775,
+        "seconds": 14.702999999979511
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_invoice_payments.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2206,
+        "usd": 0.00101775,
+        "seconds": 14.733999999967637,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 9,
+        "additional": 6,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "task": "mart_invoice_ledger",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_invoice_ledger.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 6,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2080,
+        "usd": 0.00084,
+        "seconds": 9.719000000011874
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_invoice_ledger.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 6,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2080,
+        "usd": 0.00084,
+        "seconds": 9.75,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_invoice_ledger.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 6,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2348,
+        "usd": 0.000977,
+        "seconds": 10.875
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_invoice_ledger.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 6,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2348,
+        "usd": 0.000977,
+        "seconds": 10.90700000000652,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 5
+      }
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "task": "stg_clients",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_clients.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1307,
+        "usd": 0.00052425,
+        "seconds": 10.375
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_clients.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1307,
+        "usd": 0.00052425,
+        "seconds": 10.405999999988126,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_clients.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1475,
+        "usd": 0.00055875,
+        "seconds": 13.73399999999674
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_clients.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1475,
+        "usd": 0.00055875,
+        "seconds": 13.76600000000326,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 3,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "task": "stg_invoices",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_invoices.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1867,
+        "usd": 0.00074925,
+        "seconds": 10.780999999988126
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_invoices.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1867,
+        "usd": 0.00074925,
+        "seconds": 10.827999999979511,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_invoices.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2047,
+        "usd": 0.00072675,
+        "seconds": 15.03200000000652
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_invoices.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2047,
+        "usd": 0.00072675,
+        "seconds": 15.063000000023749,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 7,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 7
+      }
+    },
+    {
+      "repo": "sidekick0361/invoice-ledger",
+      "task": "stg_payments",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payments.sql"
+        ],
+        "reference_rows": 27,
+        "expected": 4,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1427,
+        "usd": 0.00055425,
+        "seconds": 10.14100000000326
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payments.sql"
+        ],
+        "reference_rows": 27,
+        "expected": 4,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1427,
+        "usd": 0.00055425,
+        "seconds": 10.172000000020489,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payments.sql"
+        ],
+        "reference_rows": 27,
+        "expected": 4,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1600,
+        "usd": 0.0006,
+        "seconds": 10.671999999991385
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payments.sql"
+        ],
+        "reference_rows": 27,
+        "expected": 4,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1600,
+        "usd": 0.0006,
+        "seconds": 10.687000000005355,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 2,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "ethanstuart/takeHomeAssessment-dataEngineer",
+      "task": "dim_devices",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_devices.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 9,
+        "covered": 1,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1555,
+        "usd": 0.00056875,
+        "seconds": 16.51600000000326
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_devices.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 9,
+        "covered": 1,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1555,
+        "usd": 0.00056875,
+        "seconds": 16.54800000000978,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_devices.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 9,
+        "covered": 1,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1704,
+        "usd": 0.0006135,
+        "seconds": 13.780999999988126
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_devices.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 9,
+        "covered": 1,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1704,
+        "usd": 0.0006135,
+        "seconds": 13.811999999976251,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "ethanstuart/takeHomeAssessment-dataEngineer",
+      "task": "dim_users",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_users.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 1,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1550,
+        "usd": 0.000595,
+        "seconds": 9.671999999991385
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_users.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 1,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1550,
+        "usd": 0.000595,
+        "seconds": 9.686999999976251,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_users.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 1,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1682,
+        "usd": 0.00061425,
+        "seconds": 10.39100000000326
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_users.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 1,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1682,
+        "usd": 0.00061425,
+        "seconds": 10.40700000000652,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "ethanstuart/takeHomeAssessment-dataEngineer",
+      "task": "fact_events",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_events.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 9,
+        "covered": 8,
+        "missing": 1,
+        "extra": 25,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1497,
+        "usd": 0.00068425,
+        "seconds": 13.14100000000326
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_events.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 9,
+        "covered": 8,
+        "missing": 1,
+        "extra": 25,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1497,
+        "usd": 0.00068425,
+        "seconds": 13.173000000009779,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_events.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 9,
+        "covered": 8,
+        "missing": 1,
+        "extra": 25,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1671,
+        "usd": 0.0007665,
+        "seconds": 10.35899999999674
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_events.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 9,
+        "covered": 8,
+        "missing": 1,
+        "extra": 25,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1671,
+        "usd": 0.0007665,
+        "seconds": 10.389999999984866,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    },
+    {
+      "repo": "ethanstuart/takeHomeAssessment-dataEngineer",
+      "task": "stg_events",
+      "A": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 33,
+        "covered": 0,
+        "missing": 33,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2187,
+        "usd": 0.0009005,
+        "seconds": 14.687000000005355
+      },
+      "C": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 33,
+        "covered": 0,
+        "missing": 33,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2187,
+        "usd": 0.0009005,
+        "seconds": 14.71799999999348,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "B": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 33,
+        "covered": 0,
+        "missing": 33,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2525,
+        "usd": 0.001125,
+        "seconds": 11.01600000000326
+      },
+      "D": {
+        "ran": false,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 33,
+        "covered": 0,
+        "missing": 33,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2525,
+        "usd": 0.001125,
+        "seconds": 11.03200000000652,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 0
+      },
+      "evidence": {
+        "consumed": 14,
+        "additional": 9,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "task": "agg_country_revenue",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_country_revenue.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2466,
+        "usd": 0.000939,
+        "seconds": 10.625
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_country_revenue.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2466,
+        "usd": 0.000939,
+        "seconds": 10.703000000008615,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 6
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_country_revenue.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2700,
+        "usd": 0.0010225,
+        "seconds": 9.780999999988126
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_country_revenue.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2700,
+        "usd": 0.0010225,
+        "seconds": 9.873999999981606,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 6
+      },
+      "evidence": {
+        "consumed": 1,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 6
+      }
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "task": "agg_top_revenue_customers_by_country",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_top_revenue_customers_by_country.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1926,
+        "usd": 0.00082775,
+        "seconds": 14.03200000000652
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_top_revenue_customers_by_country.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1926,
+        "usd": 0.00082775,
+        "seconds": 14.10999999998603,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 4
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_top_revenue_customers_by_country.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2105,
+        "usd": 0.0008725,
+        "seconds": 15.280999999988126
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/agg_top_revenue_customers_by_country.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 2105,
+        "usd": 0.0008725,
+        "seconds": 15.35999999998603,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 4
+      },
+      "evidence": {
+        "consumed": 0,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 4
+      }
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "task": "fct_sales",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales.sql"
+        ],
+        "reference_rows": 51,
+        "expected": 12,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3354,
+        "usd": 0.0012435,
+        "seconds": 9.312999999994645
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales.sql"
+        ],
+        "reference_rows": 51,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3354,
+        "usd": 0.0012435,
+        "seconds": 16.375,
+        "decision": "verified",
+        "planned": 1,
+        "skipped": 0,
+        "declared": 12
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales.sql"
+        ],
+        "reference_rows": 51,
+        "expected": 12,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3672,
+        "usd": 0.0013655,
+        "seconds": 9.90700000000652
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales.sql"
+        ],
+        "reference_rows": 51,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 3672,
+        "usd": 0.0013655,
+        "seconds": 16.95400000002701,
+        "decision": "verified",
+        "planned": 1,
+        "skipped": 0,
+        "declared": 12
+      },
+      "evidence": {
+        "consumed": 7,
+        "additional": 1,
+        "conflicts": 0,
+        "tests": 11
+      }
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "task": "stg_customers",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1948,
+        "usd": 0.0006845,
+        "seconds": 10.21799999999348
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1948,
+        "usd": 0.0006845,
+        "seconds": 17.171000000002095,
+        "decision": "verified",
+        "planned": 1,
+        "skipped": 0,
+        "declared": 6
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2162,
+        "usd": 0.00079675,
+        "seconds": 13.969000000011874
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 28,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2162,
+        "usd": 0.00079675,
+        "seconds": 20.969000000011874,
+        "decision": "verified",
+        "planned": 1,
+        "skipped": 0,
+        "declared": 6
+      },
+      "evidence": {
+        "consumed": 4,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 2
+      }
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "task": "stg_orders",
+      "A": {
+        "ran": false,
+        "compiled": false,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 73,
+        "expected": 6,
+        "covered": 0,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1845,
+        "usd": 0.00065875,
+        "seconds": 10.875
+      },
+      "C": {
+        "ran": false,
+        "compiled": false,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 73,
+        "expected": 6,
+        "covered": 0,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1845,
+        "usd": 0.00065875,
+        "seconds": 10.921999999991385,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 6
+      },
+      "B": {
+        "ran": false,
+        "compiled": false,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 73,
+        "expected": 6,
+        "covered": 0,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2057,
+        "usd": 0.000748,
+        "seconds": 14.0
+      },
+      "D": {
+        "ran": false,
+        "compiled": false,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 73,
+        "expected": 6,
+        "covered": 0,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 2057,
+        "usd": 0.000748,
+        "seconds": 14.046999999991385,
+        "decision": "unchanged",
+        "planned": 0,
+        "skipped": 0,
+        "declared": 6
+      },
+      "evidence": {
+        "consumed": 6,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 3
+      }
+    },
+    {
+      "repo": "R-Geri/brewcraft-analytics-warehouse",
+      "task": "stg_products",
+      "A": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 4,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1492,
+        "usd": 0.0005355,
+        "seconds": 11.375
+      },
+      "C": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1492,
+        "usd": 0.0005355,
+        "seconds": 18.562000000005355,
+        "decision": "verified",
+        "planned": 2,
+        "skipped": 0,
+        "declared": 4
+      },
+      "B": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 4,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false,
+        "requests": 1,
+        "tokens": 1631,
+        "usd": 0.000559,
+        "seconds": 10.062999999994645
+      },
+      "D": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true,
+        "requests": 1,
+        "tokens": 1631,
+        "usd": 0.000559,
+        "seconds": 17.031999999977415,
+        "decision": "verified",
+        "planned": 2,
+        "skipped": 0,
+        "declared": 4
+      },
+      "evidence": {
+        "consumed": 3,
+        "additional": 0,
+        "conflicts": 0,
+        "tests": 1
+      }
+    }
+  ]
+}
