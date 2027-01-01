@@ -1,0 +1,367 @@
+{
+  "repos": {
+    "RicardoAGL/onto-datamodel": "853e1f6a33893639e2c6996a9f69a9457a9b67f2",
+    "Wxssxm/dbt-local-warehouse": "976bbf8253637a1ec92ce973326a6fe6dd489779",
+    "nathanmars7/dbt-analytics-engineering": "c862e84b2491f9cb37eb665c6326b331e4f6c399",
+    "cnstlungu/postcard-company-datamart": "eb86cb4aca6d7a2a6b0228834b07376eb54d1af9",
+    "acryldata/sr-analytics-engineer-assignment": "5a8c7547f5c27f96e8464df8a902107399afc199",
+    "moyscheheizmann/vg_case_study_data_analyst": "97f1e0a9d8c8cefb5ff1b943ebd73bc78a04a57d"
+  },
+  "loader": "7ffe275a81d626edd50ceaa78bf27ad6be0339ec006dfca93ddc9f00531b6fa8",
+  "inputs": {
+    "RicardoAGL/onto-datamodel": {
+      "dbt_project.yml": "e8e33caa2304d0e0ab253bdac098918daeffaa406e9516b088ea83c0467f6cf7",
+      "models/marts/_mart_models.yml": "7cd039368131a26517a3a928c24bb565ae56bfb76f4bc8b567f79dc5449f6f87",
+      "models/marts/customers.sql": "a024cdb17665711a74d25621fe413680140e62f7b2d99090e0a7d0f07abd668e",
+      "models/marts/order_items.sql": "d63772fcf3af6b668efe2c0e2ce6b9efe069e213943931334f02e7577a744226",
+      "models/marts/orders.sql": "8b0419db7e6b464b2bb7724799e0b26ec9da2cb6b9e29a991b2db6e1ec65c29e",
+      "models/marts/products.sql": "115a7373aa4d961b03de69238e9562c4d011ab637f37d6f3ecff7a1294564991",
+      "models/staging/_staging_models.yml": "e195b4105f07867aabc02bde0518fa799c96f333daa982fb29a6ee1337b9b675",
+      "models/staging/stg_customers.sql": "912b4208157473e3a3f018475ee3e79d3fd599aa73e73b19ce208845ade5a6b3",
+      "models/staging/stg_kiosk_sales.sql": "4236dd5866422e9fe84dc5409ad44c6bacb7b1e2059a7aeced4830d58571f66d",
+      "models/staging/stg_order_items.sql": "f79395d8d98226475c2356109575f725d5f9decdf861a5212c3a23856198223f",
+      "models/staging/stg_orders.sql": "64ffa2b605560b5f59f3876a2c7badf6f04e19fb3921683b248002a62ed8b81c",
+      "models/staging/stg_products.sql": "a7cf366af59f2ad8ee361d79cd28f52c24b00121114dc2c1bcd32f9a1af1fd2a",
+      "models/staging/stg_stores.sql": "398bb911ca6ecf86eb344073604d7b98715f10165931109076e7deff2167dc4c",
+      "models/staging/stg_supplies.sql": "d480774b5d35baef8bf084547bf8cd76586110e7b27f60afe1811c8a1b786fbb",
+      "seeds/raw_customers.csv": "2caef60c259b1191c573eb68d48f86d9c90544dd6bc00bae11e1f14e2eb2ffde",
+      "seeds/raw_items.csv": "c4fa211744a36b10eff6d718c15da57176e5640030897fb2a34b1ac5cca3b8d9",
+      "seeds/raw_kiosk_sales.csv": "b46c43b056db4d09451a0f831a59d592d7fdfa1ffb06da27f1d80720736f1afd",
+      "seeds/raw_orders.csv": "cb139fc27535251caf3b98737a9ef4b9e4fae3e151fb9dcc97539c193240842f",
+      "seeds/raw_products.csv": "59fc5ec45e9fdba3462f3a8979580c30bc8168a2bfdd67a9dc927676444cde95",
+      "seeds/raw_stores.csv": "c984802c722f052e8d3f700695a45ac4fa6944dfd17726f7c1b2a20c763d674a",
+      "seeds/raw_supplies.csv": "75f4367c1810fb02269b3815166ec2210ec36ba4697a4f54b71c54edd558473e",
+      "README.md": "aba5df872bd9ebfb3fc68a79a2280fbd0df3064e695961c94ccda60213ec459e"
+    },
+    "Wxssxm/dbt-local-warehouse": {
+      "dbt_project.yml": "482870d3b505cf077496f7cdb8fc615f604f97bb3b1f57e911ca74e2e4a50127",
+      "models/intermediate/_intermediate.yml": "266031883b743eeb48bcebc78356820c7139859265c0f296f69d797ef6cd91ad",
+      "models/intermediate/int_customer_lifetime.sql": "c79dc547453472582a3b93f16771a05b4bfb844ca2f351eaff0731bf89fb6d0f",
+      "models/intermediate/int_orders_with_payments.sql": "90b55a80d737a359086a6b87b558946431853c2c4efa5f4e4888c1d0187b1301",
+      "models/marts/finance/_finance.yml": "43fe5ec8e9146e3feac47c5b445b0c46c08684b40135712d9b72e3a101a6bdfd",
+      "models/marts/finance/fct_orders.sql": "371b7fbdf25aa4cc640b5396cd4501cff96196d8cb1ed8f97808702cc96685ac",
+      "models/marts/finance/fct_payments.sql": "339ca4b6be10363839f3629b0058dea4cf4ef8393007002368644ec0e47ebb2e",
+      "models/marts/marketing/_marketing.yml": "00e4050d49a884ed1042008ee18cabd016be08880f335872ceef930dae6c747f",
+      "models/marts/marketing/customer_cohorts.sql": "3a4fd0e814f6ef07823b5d5f4928850bb22c9979ce7fb0da876f857fd49f6dd1",
+      "models/marts/marketing/dim_customers.sql": "4fa7f4720bb6d0dc4fe683a053c323143338be28473e9c90ce7698e8a0048da6",
+      "models/staging/_sources.yml": "be191e63bc569058ab76a767379e961170a10540a3ac5660ef7f7c20802feb1c",
+      "models/staging/_staging.yml": "6c87ee3d24ed70974f4818144848781d43e3d94bba4cfc7f8ce303b215b7f51e",
+      "models/staging/stg_customers.sql": "11db30bbeedbb02a6c6dba1c9b31c1832054b7637bfdbdf7aea57797b83e83e1",
+      "models/staging/stg_orders.sql": "1a73316aff3d0bdb9dbdd80d3562258ecfea9dd12a300b691476dff2da3f1d80",
+      "models/staging/stg_payments.sql": "e728db53cefe3a2ecc6b22d461c8cbe8c557d852779888e741dd9a2ed0c02620",
+      "seeds/raw_customers.csv": "1608d146bca01be90da49278293c6c209bed85378f3b752eb7e4ce6e47b8c6a8",
+      "seeds/raw_orders.csv": "2f81e00d85e034426f5a067332c51dc9144bdb0db3f75cdb0b7617739b688c4d",
+      "seeds/raw_payments.csv": "39609162696d1fc48dccb95d095f8944d9bda341f96a4e17dafaa80b6f36d933",
+      "tests/assert_fct_orders_total_matches_payments.sql": "a6249fe7f6b5de84986e37718899c297a69d94425b46c3eec513286deb56b7b2",
+      "tests/assert_payments_dont_exceed_order_threshold.sql": "06d7bd352c7dc804a352a5ce499eebafdf79f968de543fc5e4231611e7dcc65b",
+      "tests/assert_segment_consistency.sql": "495bbcff2367f29ca49183b35c2640bada427a93d7a2dc83dd927602a96b06ea",
+      "README.md": "911e4b183041628f07daf505fe9ce4beb8f4b0ba23da54c524cebc9db35d30db"
+    },
+    "nathanmars7/dbt-analytics-engineering": {
+      "dbt_project.yml": "b89d2648cb0a635a42b08626dcbf189a1df8cc993dbd0104100e6346e134bd77",
+      "models/marts/_mart__models.yml": "8633ecb9d7f86c1fc0330e977146a0a839b99d3220ccfe14b149ed78f0c43c1b",
+      "models/marts/customer_orders.sql": "3c6f7629c215eccebb8dce7b53857e27c1df3b0319654854312d016b5a21d4f0",
+      "models/staging/_stg__models.yml": "1d5aad816a5ebee67ac624e71d8c7a26f778953667356423516c4915121abc63",
+      "models/staging/stg_customers.sql": "d8bcd8c7befaa103e0fe384e253ecc53f0392d08a4c2c02b4021902554a5d902",
+      "models/staging/stg_orders.sql": "36ca5957e628f32f32ea79d4d5f14e08dec91d39ffb26083ac6caef572fd472f",
+      "seeds/raw_customers.csv": "3e1ed560c47b59ef8d025feebf93911a7c862db3af74e59d5cec1a8edf4c3f1e",
+      "seeds/raw_orders.csv": "899adfaebad5ffe92c2461a4eb70a1b996837ffd8c4f12c77a2aa1fb4b1770e1",
+      "README.md": "87682e1d1089ee9f6bedd50b528c3e6bc6f23b8dee9c845aeed2d56858d3905f"
+    },
+    "cnstlungu/postcard-company-datamart": {
+      "dbt_project.yml": "264280a4cd846dffe0a51daa80cedff06fa2cd9138ce1b7295d92320e12fd9ff",
+      "models/core/dim/dim_channel.sql": "5b523dd32de912d4c4f99cd634dc1215de9df7e2a497885a1752ec6801b6c566",
+      "models/core/dim/dim_customer.sql": "eabdc6936d63cf89c826034bc2c497df1a6202804e92adc46db5572e0ffb24a0",
+      "models/core/dim/dim_date.sql": "aff1851a16a6e5c4c4fb291c658a8c48e6d5b93cac73c3548737b3a8309d2051",
+      "models/core/dim/dim_geography.sql": "4f2922178c181320eb33f2d3153c98641597db68a872eabf90b685c5bf48936d",
+      "models/core/dim/dim_product.sql": "364c9cc7ccf5ef8c831ec560279d4e04d1b88eb6defcb04c96f0572536daf77b",
+      "models/core/dim/dim_sales_agent.sql": "bf55d9513ee0608440b06ce6aae99cf2c16c3946a0973b732c0e7f298a3a3c56",
+      "models/core/fact/fact_sales.sql": "d8f33d801197a2f439004e7a88199799e3f61e634649d9ed20d16dbf78b64431",
+      "models/raw/raw_channels.sql": "fd11633fbbedfbf9ad982554522fa3435daa1135837270e39a996ab081da8291",
+      "models/raw/raw_customers.sql": "66a8db8c11798f0910cdd23fb344874aee49595181c5e7ac1a03c9f0d7b3a690",
+      "models/raw/raw_products.sql": "98c0876f8dd27c969442ac06273b1e43066013614296eb67f1492bce781745a4",
+      "models/raw/raw_reseller_type1_sales.sql": "c7cd2db9c83136262169189b88be92411ace840565d386fe525ad68a53ace265",
+      "models/raw/raw_reseller_type2_sales.sql": "921f3e60a0d462a33b320bd1fbd935af801199f723d00cacf138bc432e729d04",
+      "models/raw/raw_resellers.sql": "06af3d04833d1972833cfb18363cecf51f755f892caf8ff4c8db60fdc82025b3",
+      "models/raw/raw_transactions.sql": "5bc5d06f785f05d263f38663b8be9c118d327acfdc7a85ef8bb622f45027a2b1",
+      "models/schema.yml": "dfe15b957282fe421ad3d1046ff2337735478e725274fdb5621607730e157092",
+      "models/sources.yml": "b7156636f427b1c19e43753e1c3a15ec0b6f0b4304ffa6b6d016bc579d68dcb4",
+      "models/staging/staging_channels.sql": "4f55a17156fc1d0e2ed3838c869cab0ee780b194f3c1e22f650158b5bff2fa98",
+      "models/staging/staging_customers.sql": "d3e8891a9518c30d65ada49565cbe4693f1c83c19ddaafab997a0a2bdc98b0e0",
+      "models/staging/staging_products.sql": "e2f0f52c868fdd1e895bfa057efda1e63b760c8f8e7858bebf23e41429784dd6",
+      "models/staging/staging_reseller_type1_sales.sql": "b60af2f8bbb3aa1d9739db86f7702d1b4f03e6e1bd81307e9f817a341b559dc0",
+      "models/staging/staging_reseller_type2_sales.sql": "5b9c9f54a7f3927d513f131d609438ce9effc5f40e150cc51598376fd94bf548",
+      "models/staging/staging_resellers.sql": "65d214072ede36c0dc5e835e9cb40cb925dc1fd0233c7490f55b9c6503c89ac4",
+      "models/staging/staging_transactions.sql": "915fd50511158053f2c1c9e386d78d118a84b2402461badfe80231fd12733282",
+      "models/staging/staging_transactions_main.sql": "a9bca06b264b61d442bfe977ec0a5b0014e3d9273c5c129f550c873087beb88f",
+      "seeds/geography.csv": "266b36828b0df5ce6bc01172d58f40c2c70f290cb2dc6c410d1677631f12b8dc",
+      "tests/assert_commission_pct_valid.sql": "ccf326298a46574c2ea295b58b2881988ccf0e9264777ee6bad3ef19b764ed94",
+      "tests/commissionpct_null_only_for_direct_sales.sql": "607130af6eb93f7dad83a420167ccc0e8b89aa7144892caee05bd129720a62ab",
+      "tests/total_amount_is_non_negative.sql": "8eec7b019389f7ab29c902aff2842ab27175a35a38b601eb284d7f57c2189052",
+      "README.md": "e11e37ebd1fa4d80974b13c86ddc6610341bbcc5da821b39b0c1e8a5b9ae3d06"
+    },
+    "acryldata/sr-analytics-engineer-assignment": {
+      "dbt_project.yml": "1a124c4253bd55adaf50251e20c2f149e3485aa4bcaf090a7119a116c3792a29",
+      "models/schema.yml": "6129ff7bc479d74340baf86f757b96834ff8a005056295c49f1719b5165e1541",
+      "models/staging/stg_datahub_entities.sql": "3cdab108dfa428b04ad7cefa1c6d16e63613c001ca9f514641182173660b277b",
+      "seeds/datahub_entities_raw.csv": "ed6c5ecd298e82a0b9720912bcd8f8510656e0e55ea2efe581f17b6d5fa78448",
+      "README.md": "a9cb2b6a5a9f849a37b237f519d32ad6e0fc5e791de2ffa7017d31afcf0b6946"
+    },
+    "moyscheheizmann/vg_case_study_data_analyst": {
+      "dbt_project.yml": "f14fc46bf541a5ceccf41954c01ae4afc74b824caa6427d2ac0c9b44442e27f4",
+      "models/intermediate/schema.yml": "dfc56c803df4be5e4e24a7d7d2c9178faa43f6402b00396e3a1972cba077b37e",
+      "models/intermediate/stg_staging_intermediate__accounts.sql": "a678aef52d7f933eca1b7dc7adf172475665a8c9268286d3d639b9fed6998084",
+      "models/intermediate/stg_staging_intermediate__currencies.sql": "8196591564379c01d2603a89e890bd1e75daa2a684dbd5a6b4a5d110807764dc",
+      "models/intermediate/stg_staging_intermediate__customers.sql": "937b7f0076273946d08bbdce978e9ff69ff235ba206feedf3bd678035bae429d",
+      "models/intermediate/stg_staging_intermediate__fx_rates.sql": "acc58e238329fde73bf9b3219d143328e1741d4bc0dba82b340dd72b9c579f37",
+      "models/intermediate/stg_staging_intermediate__loans.sql": "2fcd324b730cb2015ee01edd1cbacfefb3d38f2e7b01ca3454e5357bc75d1eb3",
+      "models/intermediate/stg_staging_intermediate__transactions.sql": "adc12fe3b9a402e2842750ff573decf72caa97b78e20a4509b6358c542e4f24b",
+      "models/sources.yml": "bb9669a60e121bd31601d75a269d4823238e70c0fe7699d89f53b1bf24aac685",
+      "models/staging/stg_raw_staging__accounts.sql": "802a2872909305d67fae18bb4f7c0da6d219da029d87cc970aefc9d683102c70",
+      "models/staging/stg_raw_staging__accounts.yml": "479096ddd3b13944fac32e21e4a8fc2314cceaee3c068deef3ef4164dc63619d",
+      "models/staging/stg_raw_staging__customers.sql": "bc263eac310c4c0c2a1f1214bfc6a57aff98c0dcd45c43d3537970503167dbd0",
+      "models/staging/stg_raw_staging__customers.yml": "0e9601b5b923c315e13680849eaf46ea4d7652a87fff95283b2098146761eb45",
+      "models/staging/stg_raw_staging__fx_rates.sql": "e5afcee5e15ad59bb0d2f80f1b4bacc17aaf289fea17fb045f8dab153f8242dd",
+      "models/staging/stg_raw_staging__fx_rates.yml": "2bb2870cc68b8f688f9da03caa438beaa24515f08703279ffbd02e57bd62f19e",
+      "models/staging/stg_raw_staging__loans.sql": "6dd1824c0273d32a7e9a67fc41799686c6fa946df2db34fcfa64c6c029d98de4",
+      "models/staging/stg_raw_staging__loans.yml": "78618823c53b6410999be79ebf7d2b5319bda5d59aa21490ca69b6f6bab3020a",
+      "models/staging/stg_raw_staging__transactions.sql": "b29386c333e1e516b8671468b7cadfb22e86e1a6b4d8e6bdc2dabc6cb787226d",
+      "models/staging/stg_raw_staging__transactions.yml": "0a243c40e59524f47748ed7839f7f798689a96fcdeb7f01524fdcf7bc8b88a2c",
+      "seeds/currencies.csv": "be0c7b89b4d7fd479e974b632b152f6d375271eda0a4db5492d9524d0e35016b",
+      "seeds/dbt_project_evaluator_exceptions.csv": "9b25836559b1dcb7390acfa3e6041362b065fbf6545b4b7c4c91700f1b851634",
+      "tests/generic/test_custom_is_bool.sql": "c54032da12411e4cc0831750963e2f14267641bd8aac5a614f9c39c6d5f74f9d",
+      "README.md": "9187a444d38e96847cdaeb6cbc97287a000f0b06a5a05ba9933f93d1e2e04205"
+    }
+  },
+  "cases": [
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "customers",
+      "deps": [
+        "stg_customers",
+        "stg_order_items",
+        "stg_orders"
+      ],
+      "path": "models/marts/customers.sql",
+      "objective_hash": "151b05d899527c698f795ef8a2e074feb0f300b486ba5e867a2d75d68c62b8e4"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "order_items",
+      "deps": [
+        "stg_order_items",
+        "stg_orders",
+        "stg_products"
+      ],
+      "path": "models/marts/order_items.sql",
+      "objective_hash": "8b089ccfa79604043f994ed28832b4c155a2a09a02561f30ec941ba3544e4ff9"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "orders",
+      "deps": [
+        "stg_order_items",
+        "stg_orders",
+        "stg_stores"
+      ],
+      "path": "models/marts/orders.sql",
+      "objective_hash": "6cd2cc78d1725608b250e4cbf30cf7ce67220bb39ae4953ea25d0757cfc9f08b"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "products",
+      "deps": [
+        "stg_order_items",
+        "stg_products",
+        "stg_supplies"
+      ],
+      "path": "models/marts/products.sql",
+      "objective_hash": "709cff0525f0a7ac80cffa074b7e4c8965652bf8de0729cddd3c03661d667109"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "95ad3e283bee5918078c50a1dffd3e841aebefc565ff5633968915c1fdd4934a"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "stg_kiosk_sales",
+      "deps": [
+        "raw_kiosk_sales"
+      ],
+      "path": "models/staging/stg_kiosk_sales.sql",
+      "objective_hash": "eb25dce833fb2dd566141b81517d50b365d2c0723640b3610afb2494fb051c0e"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "stg_order_items",
+      "deps": [
+        "raw_items"
+      ],
+      "path": "models/staging/stg_order_items.sql",
+      "objective_hash": "89a265534af360b28758339ff3c14020e7f3a171d309565c21459ea6263d252e"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "1888d91f9ad5a882547f5e430e04eecbbb94c8d57482b131204c38db22e5daa4"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "stg_products",
+      "deps": [
+        "raw_products"
+      ],
+      "path": "models/staging/stg_products.sql",
+      "objective_hash": "f7ec75f98170e4c757f15d6ebcc7cc9ff909f29d5c0af37fa26cee550530c3db"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "stg_stores",
+      "deps": [
+        "raw_stores"
+      ],
+      "path": "models/staging/stg_stores.sql",
+      "objective_hash": "cc3ad58f2478e0dfc9afeee5714e660f8fbe4b5f9a3e396b9d5c7fcf4cceb47d"
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "name": "stg_supplies",
+      "deps": [
+        "raw_supplies"
+      ],
+      "path": "models/staging/stg_supplies.sql",
+      "objective_hash": "5a9826f711cb0c45662ca0c4124b9d6921461ff6d83de97b9abc6e7ef4d3179e"
+    },
+    {
+      "repo": "Wxssxm/dbt-local-warehouse",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "6bf0fcf912777122790c92093da176202274d3fcdc014eec93546f6cef2f82a2"
+    },
+    {
+      "repo": "Wxssxm/dbt-local-warehouse",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "5efe650a30b6fad9fab0b1ce9d82888b9a1250908abd1c254e17467314a1a9b6"
+    },
+    {
+      "repo": "nathanmars7/dbt-analytics-engineering",
+      "name": "customer_orders",
+      "deps": [
+        "stg_customers",
+        "stg_orders"
+      ],
+      "path": "models/marts/customer_orders.sql",
+      "objective_hash": "a43465a2b360681409614ea6f7d012307c1581af8fe9ea12d52175ae34a3ea66"
+    },
+    {
+      "repo": "nathanmars7/dbt-analytics-engineering",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "2d052a29503dc322b747f98866c771e70b9f8bfe33ba7d2b8add61ed2b6be2fd"
+    },
+    {
+      "repo": "nathanmars7/dbt-analytics-engineering",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "fe9f32960e73f74895ac051c18312627589345173d9f457901e0169ab51539bf"
+    },
+    {
+      "repo": "cnstlungu/postcard-company-datamart",
+      "name": "dim_geography",
+      "deps": [
+        "geography"
+      ],
+      "path": "models/core/dim/dim_geography.sql",
+      "objective_hash": "729edbca68b3317f5b8d80e4437333f224fcf5c696b7d136e7d33686789db837"
+    },
+    {
+      "repo": "acryldata/sr-analytics-engineer-assignment",
+      "name": "stg_datahub_entities",
+      "deps": [
+        "datahub_entities_raw"
+      ],
+      "path": "models/staging/stg_datahub_entities.sql",
+      "objective_hash": "f77a146d20063e9cd2ee07349fb1c996ef0c30d4365506279d767cbe62eab4e1"
+    },
+    {
+      "repo": "moyscheheizmann/vg_case_study_data_analyst",
+      "name": "stg_staging_intermediate__currencies",
+      "deps": [
+        "currencies"
+      ],
+      "path": "models/intermediate/stg_staging_intermediate__currencies.sql",
+      "objective_hash": "0ce412809b6b13bc35ea6973eb07df11d9c37faa17b72d05d7e0ed5c5a56d715"
+    }
+  ],
+  "excluded": {
+    "RicardoAGL/onto-datamodel": {},
+    "Wxssxm/dbt-local-warehouse": {
+      "stg_payments": "unsupported",
+      "int_customer_lifetime": "unresolved",
+      "int_orders_with_payments": "unresolved",
+      "fct_orders": "unresolved",
+      "fct_payments": "unresolved",
+      "customer_cohorts": "unresolved",
+      "dim_customers": "unresolved"
+    },
+    "nathanmars7/dbt-analytics-engineering": {},
+    "cnstlungu/postcard-company-datamart": {
+      "dim_date": "unsupported",
+      "fact_sales": "unsupported",
+      "raw_channels": "unsupported",
+      "raw_customers": "unsupported",
+      "raw_products": "unsupported",
+      "raw_reseller_type1_sales": "unsupported",
+      "raw_reseller_type2_sales": "unsupported",
+      "raw_resellers": "unsupported",
+      "raw_transactions": "unsupported",
+      "staging_customers": "unsupported",
+      "staging_products": "unsupported",
+      "staging_reseller_type1_sales": "unsupported",
+      "staging_reseller_type2_sales": "unsupported",
+      "staging_transactions_main": "unsupported",
+      "dim_channel": "unresolved",
+      "dim_customer": "unresolved",
+      "dim_product": "unresolved",
+      "dim_sales_agent": "unresolved",
+      "staging_channels": "unresolved",
+      "staging_resellers": "unresolved",
+      "staging_transactions": "unresolved"
+    },
+    "acryldata/sr-analytics-engineer-assignment": {},
+    "moyscheheizmann/vg_case_study_data_analyst": {
+      "stg_raw_staging__accounts": "unsupported",
+      "stg_raw_staging__fx_rates": "unsupported",
+      "stg_raw_staging__loans": "unsupported",
+      "stg_raw_staging__transactions": "unsupported",
+      "stg_staging_intermediate__accounts": "unresolved",
+      "stg_staging_intermediate__customers": "unresolved",
+      "stg_staging_intermediate__fx_rates": "unresolved",
+      "stg_staging_intermediate__loans": "unresolved",
+      "stg_staging_intermediate__transactions": "unresolved",
+      "stg_raw_staging__customers": "unresolved"
+    }
+  }
+}

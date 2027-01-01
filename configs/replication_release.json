@@ -1,0 +1,44 @@
+{
+  "files": {
+    "context_release.json": "9ecee9c450af8b01b7cdfa1ffac322d6f37254147771065073ae6a17b7173571",
+    "replication.py": "2eda515a04c61311208c6e0dce5aa0c031610a37c54994524d7d8d00ec8a9ebd",
+    "replication_pool.json": "9b9c304c7513bfa2b44a25ca9974029797bbb75260ac01c105a7d230e40d6b65",
+    "replication_tasks.json": "b3f90e6bf9039c774bf1ab0f69d3de9c595b3717618c66a48ded19af9fe1263b",
+    "replication_protocol.md": "1f315129b6d0c8b29fe03f1b2a22b423c6aeebdba79284dc2289ad7cccb22447",
+    "policy.py": "6d7a59f0bc16209f3944cdace978762bd2d14627234614489e63f64d8ee7ce42"
+  },
+  "schedule": [
+    [
+      "RicardoAGL/onto-datamodel/orders",
+      "nathanmars7/dbt-analytics-engineering/stg_orders"
+    ],
+    [
+      "RicardoAGL/onto-datamodel/stg_customers",
+      "nathanmars7/dbt-analytics-engineering/customer_orders"
+    ],
+    [
+      "RicardoAGL/onto-datamodel/stg_order_items",
+      "Wxssxm/dbt-local-warehouse/stg_orders"
+    ],
+    [
+      "RicardoAGL/onto-datamodel/stg_products",
+      "Wxssxm/dbt-local-warehouse/stg_customers"
+    ],
+    [
+      "RicardoAGL/onto-datamodel/order_items",
+      "nathanmars7/dbt-analytics-engineering/stg_customers"
+    ],
+    [
+      "RicardoAGL/onto-datamodel/stg_kiosk_sales",
+      "cnstlungu/postcard-company-datamart/dim_geography"
+    ],
+    [
+      "RicardoAGL/onto-datamodel/stg_orders",
+      "moyscheheizmann/vg_case_study_data_analyst/stg_staging_intermediate__currencies"
+    ],
+    [
+      "RicardoAGL/onto-datamodel/products",
+      "acryldata/sr-analytics-engineer-assignment/stg_datahub_entities"
+    ]
+  ]
+}

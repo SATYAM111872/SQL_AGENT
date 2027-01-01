@@ -132,7 +132,28 @@ def profiled_run(args, root, doc, output, client):
     if args.revise and (not before["ran"] or before["extra"] or before["missing"]):
         repair = dict(**contract, prior_sql=sql, problem=before)
         fix = runner.request(client, [repair], output / "repair", "profile-" + output.name, True)[0]
-    result = runner.finish(root, output, contract, client.cfg, fix)
+    if args.review_types:
+        from ..semantics.policy import review
+
+        revision = (
+            runner.execute(output / "task", contract, fix, output / "revision", client.cfg)
+            if fix
+            else None
+        )
+        accepted = revision is not None and runner.improve(before, revision)
+        base = output / ("revision" if accepted else "initial")
+        audit = review(root, output / "task", name, base, output / "types", client.cfg)
+        save(output / "selected.json", load(output / "types/selected.json"))
+        result = dict(
+            before=before,
+            revised=revision,
+            accepted=accepted,
+            typed=audit["accepted"],
+            conflicts=audit["conflicts"],
+            inferred=audit["inferred"],
+        )
+    else:
+        result = runner.finish(root, output, contract, client.cfg, fix)
     chosen = output / ("revision" if result["accepted"] else "initial")
     if result["typed"]:
         chosen = output / "types/candidate"
@@ -168,7 +189,14 @@ def main(argv=None):
         "--input", action="append", help="One physical table in main, repeat for each dependency"
     )
     parser.add_argument("--output", type=Path, help="New private run folder outside the source project")
+    parser.add_argument(
+        "--review-types",
+        action="store_true",
+        help="Preserve integer widths and check staging types against project declarations",
+    )
     args = parser.parse_args(argv)
+    if args.review_types and not (args.generate and args.profile):
+        parser.error("--review-types requires --profile and --generate")
     root = project_root(args.project.resolve())
     name = args.model
     info = requirements(root, name, args.objective)

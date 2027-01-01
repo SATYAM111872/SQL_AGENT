@@ -4,7 +4,11 @@ A Python agent for generating and repairing dbt models in DuckDB. It inspects re
 
 [Paired results and failure analysis](reports/planning/results.md) | [Offline explorer](reports/planning/explorer.html) | [Frozen protocol](docs/planning_protocol.md)
 
-## Latest prospective evaluation
+## Type policy follow-up
+
+A [129-task development replay and separate 16-task check](reports/context/width.md) tested whether to preserve integer widths and infer staging field types from published peer declarations. It gained nine strict matches and lost one on development. On the 16 new tasks, all compiled and ran, but only **3/16** matched the full schema and rows. Typed coverage was **91/109 (83.49%)**. Use `--review-types` with `--profile --generate` to try this policy. It remains optional.
+
+## Previous prospective evaluation
 
 The [input profiling trial](reports/context/results.md) ran 47 additional models from six repositories. All 47 compiled and ran. The agent matched **15/47** before automatic casts and **11/47** after casts. Four losses came from integer-width conflicts between public declarations and the adapted source queries. Final typed coverage was **297/380 (78.16%)** and mean completion time was **12.99 seconds**. Both correctness targets remain open. See the [profiling guide](docs/context.md) for local preview and optional revision.
 
@@ -218,7 +222,7 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/tasks/run -Headers $he
 
 ## Limits and reproducibility
 
-The offline suite passed 216 tests with 88.71% line coverage and one Starlette/AnyIO deprecation warning. CI verifies the frozen policies, paired report summaries and interactive explorer.
+The offline suite passed 228 tests with 87.52% line coverage and one Starlette/AnyIO deprecation warning. CI verifies the frozen policies, paired report summaries and interactive explorer.
 
 Measured on Windows 11 x64, 12 logical CPUs, Python 3.12.1, no local GPU inference. Versions are recorded in requirements.lock. Timings include model rate waits and varied during concurrent database downloads and scoring. The model endpoint does not guarantee deterministic output. The split seed applies only to data selection.
 

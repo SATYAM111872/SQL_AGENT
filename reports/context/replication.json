@@ -1,0 +1,730 @@
+{
+  "release": "49d1d1d783aeeb5a19a5847c0489559948d648a0d4c8bfed35671ffe7e913e91",
+  "initial": {
+    "scheduled": 16,
+    "attempted": 16,
+    "graded": 16,
+    "upstream_credit": null,
+    "compiled": 16,
+    "ran": 16,
+    "strict": 3,
+    "exact_schema": 6,
+    "covered": 91,
+    "expected": 109,
+    "missing": 2,
+    "extra": 0,
+    "wrong_types": 16,
+    "changed": 16,
+    "accuracy": 0.1875,
+    "coverage": 0.8348623853211009
+  },
+  "final": {
+    "scheduled": 16,
+    "attempted": 16,
+    "graded": 16,
+    "upstream_credit": null,
+    "compiled": 16,
+    "ran": 16,
+    "strict": 3,
+    "exact_schema": 6,
+    "covered": 91,
+    "expected": 109,
+    "missing": 2,
+    "extra": 0,
+    "wrong_types": 16,
+    "changed": 16,
+    "accuracy": 0.1875,
+    "coverage": 0.8348623853211009
+  },
+  "changes": {
+    "fixed": [],
+    "lost": [],
+    "retained": [
+      "RicardoAGL/onto-datamodel/stg_customers",
+      "RicardoAGL/onto-datamodel/order_items",
+      "cnstlungu/postcard-company-datamart/dim_geography"
+    ],
+    "neither": [
+      "RicardoAGL/onto-datamodel/orders",
+      "nathanmars7/dbt-analytics-engineering/stg_orders",
+      "nathanmars7/dbt-analytics-engineering/customer_orders",
+      "RicardoAGL/onto-datamodel/stg_order_items",
+      "Wxssxm/dbt-local-warehouse/stg_orders",
+      "RicardoAGL/onto-datamodel/stg_products",
+      "Wxssxm/dbt-local-warehouse/stg_customers",
+      "nathanmars7/dbt-analytics-engineering/stg_customers",
+      "RicardoAGL/onto-datamodel/stg_kiosk_sales",
+      "RicardoAGL/onto-datamodel/stg_orders",
+      "moyscheheizmann/vg_case_study_data_analyst/stg_staging_intermediate__currencies",
+      "RicardoAGL/onto-datamodel/products",
+      "acryldata/sr-analytics-engineer-assignment/stg_datahub_entities"
+    ]
+  },
+  "usage": {
+    "seconds": 91.34399999998277,
+    "usd": 0.0069405000000000005,
+    "tokens": 14252,
+    "requests": 8,
+    "mean_seconds": 11.417999999997846
+  },
+  "cases": [
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "task": "orders",
+      "batch": 0,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/orders.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/orders.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "nathanmars7/dbt-analytics-engineering",
+      "task": "stg_orders",
+      "batch": 0,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 5,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 5,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "task": "stg_customers",
+      "batch": 1,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "nathanmars7/dbt-analytics-engineering",
+      "task": "customer_orders",
+      "batch": 1,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/customer_orders.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 7,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/customer_orders.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 7,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "task": "stg_order_items",
+      "batch": 2,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 60,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 60,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Wxssxm/dbt-local-warehouse",
+      "task": "stg_orders",
+      "batch": 2,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 200,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 200,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "task": "stg_products",
+      "batch": 3,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Wxssxm/dbt-local-warehouse",
+      "task": "stg_customers",
+      "batch": 3,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 50,
+        "expected": 6,
+        "covered": 4,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 50,
+        "expected": 6,
+        "covered": 4,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "task": "order_items",
+      "batch": 4,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/order_items.sql"
+        ],
+        "reference_rows": 60,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/order_items.sql"
+        ],
+        "reference_rows": 60,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "nathanmars7/dbt-analytics-engineering",
+      "task": "stg_customers",
+      "batch": 4,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 3,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 3,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "task": "stg_kiosk_sales",
+      "batch": 5,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_kiosk_sales.sql"
+        ],
+        "reference_rows": 21,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_kiosk_sales.sql"
+        ],
+        "reference_rows": 21,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "cnstlungu/postcard-company-datamart",
+      "task": "dim_geography",
+      "batch": 5,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_geography.sql"
+        ],
+        "reference_rows": 100,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_geography.sql"
+        ],
+        "reference_rows": 100,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "task": "stg_orders",
+      "batch": 6,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "moyscheheizmann/vg_case_study_data_analyst",
+      "task": "stg_staging_intermediate__currencies",
+      "batch": 6,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_staging_intermediate__currencies.sql"
+        ],
+        "reference_rows": 146,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_staging_intermediate__currencies.sql"
+        ],
+        "reference_rows": 146,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "RicardoAGL/onto-datamodel",
+      "task": "products",
+      "batch": 7,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 13,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/products.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 13,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "acryldata/sr-analytics-engineer-assignment",
+      "task": "stg_datahub_entities",
+      "batch": 7,
+      "held": 0,
+      "casts": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_datahub_entities.sql"
+        ],
+        "reference_rows": 1018,
+        "expected": 14,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 5,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_datahub_entities.sql"
+        ],
+        "reference_rows": 1018,
+        "expected": 14,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 5,
+        "exact_schema": false,
+        "strict": false
+      }
+    }
+  ],
+  "batches": [
+    {
+      "repairs": 0,
+      "seconds": 9.875,
+      "generation_seconds": 2.2820000000065193,
+      "requests": 1,
+      "tokens": 1962,
+      "usd": 0.0009655
+    },
+    {
+      "repairs": 0,
+      "seconds": 9.296999999991385,
+      "generation_seconds": 2.4219999999913853,
+      "requests": 1,
+      "tokens": 1744,
+      "usd": 0.0009435
+    },
+    {
+      "repairs": 0,
+      "seconds": 9.60899999999674,
+      "generation_seconds": 2.2810000000172295,
+      "requests": 1,
+      "tokens": 1572,
+      "usd": 0.000678
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.297000000020489,
+      "generation_seconds": 2.687999999994645,
+      "requests": 1,
+      "tokens": 1371,
+      "usd": 0.00057525
+    },
+    {
+      "repairs": 0,
+      "seconds": 9.671999999991385,
+      "generation_seconds": 2.0939999999827705,
+      "requests": 1,
+      "tokens": 1838,
+      "usd": 0.00086825
+    },
+    {
+      "repairs": 0,
+      "seconds": 21.671999999991385,
+      "generation_seconds": 13.73399999999674,
+      "requests": 1,
+      "tokens": 1390,
+      "usd": 0.000585
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.094000000011874,
+      "generation_seconds": 2.375,
+      "requests": 1,
+      "tokens": 1427,
+      "usd": 0.00058175
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.827999999979511,
+      "generation_seconds": 2.7809999999881256,
+      "requests": 1,
+      "tokens": 2948,
+      "usd": 0.00174325
+    }
+  ]
+}
