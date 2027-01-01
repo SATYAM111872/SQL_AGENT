@@ -1,0 +1,670 @@
+{
+  "repos": {
+    "jabrunin001/charge-contract": "7f7eeea96135b039d65ca63a93eace71de1ee55f",
+    "rirts/saas-warehouse-dbt-duckdb": "f10272baa5760c73d8c2f7cf723e343154e45052",
+    "kratos0722/contact-center-analytics": "6733cfd1b216a3173d7f1d00dc88e1773cdee94f",
+    "Kasuntharu/finance_dw": "5d66e8d44145e0b3275fadfae76504dbceb293f1",
+    "alwyndsouza/dbt-contracts-demo": "7f1af20b11176c5db11b11e80280c0ee07ed99d2",
+    "Lifewitdata/healthcare-benefits-analytics-engineering": "e28816977f45f896c505833c26364482182cac9d"
+  },
+  "loader": "7ffe275a81d626edd50ceaa78bf27ad6be0339ec006dfca93ddc9f00531b6fa8",
+  "inputs": {
+    "jabrunin001/charge-contract": {
+      "dbt_project.yml": "9751806f9482abf38caee4888e82b2389ea21ee26058781a0d1c0335476d2e4e",
+      "models/marts/dim_patient_account.sql": "92f0cb556d6375b1e560431152a67d2e21621858306c1926d56291917c5cc786",
+      "models/marts/fct_patient_billing.sql": "6f4ca13de5b1bc5dbbab8f5499c428c3bc74ba639e2cc17ae064126ec134593b",
+      "models/marts/fct_payments.sql": "c6e78344cf07e9c24301c4c48c57e0a5d6747039d1e19fb0405dbde6164c3ef3",
+      "models/schema.yml": "0b501b62d81d6e1e75976ebba86d70a62d3475adf675787fdb7108670c58347f",
+      "models/staging/stg_charges.sql": "ea1e81321ec7a3a9fe7d534d603c14a5f7ce7e82c35f4bf7aff6b10c4bc791a6",
+      "models/staging/stg_patient_accounts.sql": "0c4ce12a13349032e0a8e1778ea6c7c006a245841483d3a9c4014ce80bb5f6a4",
+      "models/staging/stg_payments.sql": "d92e5e7e8262aed20538a5dd10065df0c97e0285b0ce94c63a8b2d4312092cf3",
+      "seeds/adjustments.csv": "4d64e9a61defca4e265a277686392beccb9a961bb410f3e4145b143006624baa",
+      "seeds/charges.csv": "7d6b873a77170508395153bd34666b4fd5d92fff9d015ac10b48f532209bdf1a",
+      "seeds/charges_breach.csv": "16db7e4eafbd72bcd15a6b465919dfe458346b4cb7d9fe448ffa6b6ee9839c07",
+      "seeds/patient_accounts.csv": "2f8eb0536e02ee33ce49f20c8240c7341f97eea2b1d7d41ef85a323e296278bd",
+      "seeds/payments.csv": "06393afbc05e25e39e9a30cb8cf270d9d0b5405be5c1eb42b6c45bee491c62f2",
+      "README.md": "c090c2bd1d8b5450bbf2e4e4b26ae149666609f85af00cd0a358c3778996e3bc"
+    },
+    "rirts/saas-warehouse-dbt-duckdb": {
+      "dbt_project.yml": "ba7bd36f96873e557dabb28384612c1efabfd8c75efd49e77354c2d9430f9e67",
+      "models/intermediate/billing/int_billing.yml": "cf0fe8acf059f136da4631cc5397cc10348d15e37ce97a0f2f4b2e9d3ae52deb",
+      "models/intermediate/billing/int_billing__subscriptions_enriched.sql": "19daba8974b8039a4df108eb73f6ba83c8fc3656ed5019d834c3d47387b5c08c",
+      "models/intermediate/crm/int_crm__deals_enriched.yml": "2ce01dfd35c2831d20b52a503c0b41521218a96d507d5d126e59e632776fae00",
+      "models/intermediate/int_crm__deals_enriched.sql": "78b49c56c295830324277ead2f63d556cb5544442f0c579db5e16d4a77c9a73a",
+      "models/marts/billing/mart_billing__current_revenue.sql": "866bba190bee7aedb54b86a98d1b708794e9c9f30f1c4fea40d263abfadc9007",
+      "models/marts/crm/mart_crm__bookings_monthly.sql": "c6e56e3c1ef237b7225c88beb7ddf7a31b52698517e77773a22e23bc2bd43fa8",
+      "models/marts/crm/mart_crm__bookings_monthly.yml": "eef96bead084497f59d0e2296bf4ecccfaf3aed1c383db23ff4a70b90aef48eb",
+      "models/marts/crm/mart_crm__pipeline_current.sql": "fe6c855818613d027b5f786ab360025b0d9c579f874d78d533cc2c19a97aace5",
+      "models/marts/crm/mart_crm__pipeline_current.yml": "431755ea356bc2f42f6136e1bcdedba9ac4120e592c434f5e8c9aab71ea9ac62",
+      "models/staging/events/stg_events.yml": "8258388bc2e3778bd504e0c497cc088094dd5697da5828919247c59d3242cc91",
+      "models/staging/events/stg_events__product_events.sql": "50dae5ad8a2ee5c5bacbc6886ec7be375b2d9d303185ed014413f9c4ff6f7142",
+      "models/staging/hubspot/stg_hubspot.yml": "f4abb4b3381257bc9b8d9e35e53817c5e102702d762f7a2950663bb8bdde55b8",
+      "models/staging/hubspot/stg_hubspot__companies.sql": "9fa9c8daa81a1dea2a4b7ebfe478ceb199d2292aa91a2a7e068aba3dcbb8de45",
+      "models/staging/hubspot/stg_hubspot__contacts.sql": "fd3c28710868b13ca9757e6902eb4f36487b8a7ea3b4d9fd7bbaef0801db8926",
+      "models/staging/hubspot/stg_hubspot__deals.sql": "eedf877932268659bdf816d1f7809ab28c981beb17cde4805e15348c7f9d6896",
+      "models/staging/sources.yml": "17bbf4f5e321a16392d2a5079d56060905975776cddc3928a2547b04e09b8aa7",
+      "models/staging/stripe/stg_stripe.yml": "0fc9a50a2650fe7094a04f4a8f8f2be60903dbb7c3baf6980d7888fc80aa99f9",
+      "models/staging/stripe/stg_stripe__customers.sql": "df905061a5d77d3c337f2e93ac16cf34096e639b8bc092a31d4a932feedd124c",
+      "models/staging/stripe/stg_stripe__invoices.sql": "f975aec119a9f41f51d0276c8d2cba88ec2fad4cf368c7dfe29fdf6c3fc9446f",
+      "models/staging/stripe/stg_stripe__subscriptions.sql": "5de6a4be20fc8dd0c01c6c1404ef655d7725ae2a63f188efe16bf637b5fa6d34",
+      "seeds/events/product_events_raw.csv": "d1464afff3ed9e8df14d5e70b52473a1f18d65d14f756a3287ac440e63c1863d",
+      "seeds/hubspot/companies_raw_hubspot.csv": "531cc13fe7065b7fb9fc0efcccd795222ba18c0ab9180feeff6a679e3703cc50",
+      "seeds/hubspot/contacts_raw_hubspot.csv": "851f6c1222c2ff9a5436b7c2e7b067c5a7c73a8f621219bbb3fd7148076ed638",
+      "seeds/hubspot/deals_raw_hubspot.csv": "d470619f41435416e0149d82563f37cc2b5d1739e4cbb15b5370b9e9ec00de8d",
+      "seeds/stripe/customers_raw_stripe.csv": "045993d51597b502d896b1d410b6827878c27435e9ec774e61ef0247a47be7be",
+      "seeds/stripe/invoices_raw_stripe.csv": "b85ea328af9f9ecf15da6bea045a5dbb28bd5544486efaa911a7086fda9f7e3e",
+      "seeds/stripe/subscriptions_raw_stripe.csv": "c826916f76235ff71707873d45129cd6436928be3a460e21c2df703fa08a961b",
+      "tests/assert_contract_values_require_contract_terms.sql": "0e19968c2fbd47369403dee76fc425204efc35a25f3b4dfa1067a4a74f7b6c73",
+      "tests/assert_only_active_subscriptions_contribute_mrr.sql": "f19ad990cb59f278e911ef899ac79529ca2696c803421bbcdb8191322a891561",
+      "README.md": "969c914d36b0b86fc4d27b4b0e737f2fa68c44efdce61b380278322115759c01"
+    },
+    "kratos0722/contact-center-analytics": {
+      "dbt_project.yml": "a13218650e1ea2d006b8cc42a678e99526e2fe3cda14d57ef48991313ed0f940",
+      "models/intermediate/int_agent_scd.sql": "ee6a0d035679e4cf8df2637413f9ecab81dea2e8463159cb28f7f415c1b84304",
+      "models/intermediate/int_contacts_enriched.sql": "7a39a1d531fd6f23720657f61ea417e5114e7c1f54a1afef989424eece9ef8d9",
+      "models/marts/_marts.yml": "513242ec139d87a8aae3b92e964a9dea5a0fe04b88bba4d40e136437d862357f",
+      "models/marts/_rpt.yml": "75e2149a218534cede685d8334321163978c08d8210650206e87c1ef83ebadbb",
+      "models/marts/dim_agent.sql": "07d78e7c137da932a7cedefceac56dcf4f92cfd26ff89bedbd0587890ca9c934",
+      "models/marts/dim_date.sql": "2ca9a76f676d028621a64ae56e3eef882f595d61ccf9e78aaee3b33dddc8e25e",
+      "models/marts/dim_disposition.sql": "f4386afce4e1558b56e4d3ffe4ce94759b9e3d8183f21181a89e18d46cfad51f",
+      "models/marts/dim_queue.sql": "05ad0b3cf4b2f82ff000ef13aeb7f6fc8236fc41de2c6ab5616c0451c7da51fa",
+      "models/marts/fct_agent_day.sql": "c14834cd7165ebee62ac77a6836cfb3ccaf2237f12f2e8ca909465139e9d9020",
+      "models/marts/fct_contacts.sql": "a7b8e3cb1e40590aa894bdb8911e16ce408f2ea7d127d4e684d76a66dbcdbefb",
+      "models/marts/fct_csat.sql": "e9fc3b45f0828a320af18488709940f84852cc0b28b8797f17febd1d6e4385de",
+      "models/marts/rpt_client_scorecard_v1.sql": "7e0e314efb8cec27746b716c2a5845d2f22f5a5949ccb21b8e312f1575d92cfe",
+      "models/marts/rpt_client_scorecard_v2.sql": "679ccbed513fb05c7cf7a5a19a71371c13dd6dce09beb24a6a8ddc9a255d93fe",
+      "models/metrics/_metrics.yml": "2fa3ef768888c53d82fa9b6e3b5b616a955dcec44bb3af8865fb2c6a4f69c452",
+      "models/metrics/metric_abandonment.sql": "068b92185c86d717aa6b596559c67ced7489950d9f76fbb1e3130a937edfc87d",
+      "models/metrics/metric_aht.sql": "04ecdb98b4733de0019322b6358461513184704acf026e46308c11e53bc3eb36",
+      "models/metrics/metric_csat.sql": "a046321028596a2e8382154a0e96da57064cf8f25e5ce39cb2a8751ada511a39",
+      "models/metrics/metric_fcr.sql": "c86d27c3373b911f78b92e049351188f4f5dcb2d4fc57bb065fa40c9d48ea47b",
+      "models/metrics/metric_occupancy.sql": "89a8d2e8a96c7e66e57830017f6aaa02bad2ee5d97db597f9d0fb5ff5a99b1b1",
+      "models/metrics/metric_sla.sql": "336fba9d1e4a4e46476754c9681c0ef2b2aa46be27e2cd71d6e7b2da2fc4c6f8",
+      "models/staging/_sources.yml": "c886a2c3ca84132451551a58f21d1ea79b93822d4191c8ed4045332282021b82",
+      "models/staging/_stg_models.yml": "dcc7fab5fca4fecae475b1100567ae3224c8127be0a58eb80b4ee4f9e200114f",
+      "models/staging/stg_agent_shifts.sql": "ed08a01254d3895cfe4820cf49cb136f96afc8829ebc85972e73c6e2c9246f96",
+      "models/staging/stg_agents.sql": "dcbd37b1d51f527442b0f3b301ecefc4c4f3fdc41953a1813efc01dcbee578cb",
+      "models/staging/stg_canonical_disposition.sql": "7da3df4e01930181932a08e648936b4417326225661aaec0d7da7443c2f45a7b",
+      "models/staging/stg_channel_map.sql": "cc9a6003b419ca03f7b60e583256d9bfea97102266f15a5b6a5eb19774623b8c",
+      "models/staging/stg_clients.sql": "07b94f2e68931723e24e873e232a1569cd22134980ca08bc11d2ebb41f5ea28b",
+      "models/staging/stg_contacts.sql": "4c4b2d5601bffadc8dede83d5c88041264cd09429fce4993ad281796740d848a",
+      "models/staging/stg_disposition_map.sql": "a8ef4c17cfb2a36ad318e002ab8f7adf6ba7dee95c8623e9d55edd8a136503ee",
+      "models/staging/stg_queues.sql": "3ee5e761bb21147a5ded573649323e6341e227891cd8f7e3eca579e938f3f58a",
+      "models/staging/stg_surveys.sql": "1f36cf3cf6b7606ef3843ddf09a17bb3ac1063f1a8a4e7fb3de1a9fa87eff2fb",
+      "seeds/map_channel.csv": "3fff13726dfa0d0b104ffcd83bb64c7800234fa8ad0c2fe87adc0c4a958d7b90",
+      "seeds/map_disposition.csv": "8d4535c39b5bb317e51323e70a259d1de1f807ee16c5b52c876a51728a5b3f66",
+      "seeds/raw_agent_shifts.csv": "68687bbeb7d690f6b6f973936a822c845557f2175a82ade28d9c4a1f8cdcee12",
+      "seeds/raw_agents.csv": "ddabf0517767e237b35af173c5e0f94d8aceb2181d948e00ce31b5d344f601c6",
+      "seeds/raw_contacts.csv": "c1ef0b5ed5a4fc5391ac74eb8a60bee42a53ddd5c24d77f8503f7741ae3f4835",
+      "seeds/raw_queues.csv": "911d3f26af4fccee7d680feda0d53a1fd3558a3745ba7710743c7a79070fe4bf",
+      "seeds/raw_surveys.csv": "3338300efbcf0815c1f89c76d99f7ead5cee4a2a5d871b3b6fb66a60beb42c97",
+      "seeds/ref_canonical_disposition.csv": "b6148fe43199b6a7f5179f2a5b3b36658e82eb90e1783a879a4e433653ebd781",
+      "seeds/ref_clients.csv": "15a68057f63633b4b3ba5f766ead0bd13cdc614b07b0c75b4b7d72f9a3f043aa",
+      "tests/assert_abandonment_rate_within_bounds.sql": "131ceb8d032d07ebd93182479041744b002d37c05fa8b201bb3f7330271f99ff",
+      "tests/assert_handle_seconds_non_negative.sql": "8a856c33ccfebd1bf02f7ff99d9bd3f128d6bd863dc1f4db7ddb3f041694331b",
+      "tests/assert_occupancy_within_bounds.sql": "223e1a2d7c7ae90bc69b7e0a169fdb2c2b6c64e55dfe717be128eb534ef77136",
+      "tests/assert_sla_implies_answered.sql": "b435f3a1a584211e771cea9bee26f8921b9f18d5c786b989be663753428effa0",
+      "README.md": "42d57d7a1059a713df917e09390789c7e390810cad290caa6e23d5af189a251c"
+    },
+    "Kasuntharu/finance_dw": {
+      "dbt_project.yml": "77d883991f701179e56bc3bd8080f988ba062b07baa16eff2dfc107654338df7",
+      "models/intermediate/int_transactions_enriched.sql": "d83cab24a1bb6084e9c5b6eca383fc2b28951cee41a3128f79f7bbc182dafe5a",
+      "models/intermediate/schema.yml": "07fc0677bb4eeb732b6c5392317e7dfbcb001ce9f2f0472b073b5011027de12d",
+      "models/marts/dim_accounts.sql": "7ac93b2c37a83381469d9e84052969efe2e65542d309f607814edee6d0b63a67",
+      "models/marts/dim_customers.sql": "32ab1b496868ebe489c08640eb64fdfa62b8150121187420dd653926fcbb33d2",
+      "models/marts/dim_dates.sql": "b131c2a2b876217179609cbf2519553f052794c2bbf5cdea0044941a3e440208",
+      "models/marts/dim_organizations.sql": "c398d1f979a66c2e6b9a2910c6b24ba2bfbd0d3e9a566dd2b0216915734f9f8e",
+      "models/marts/fct_ledger_entries.sql": "dc81f2809fbd34b7ddb1965c2ad4342dcc757de006dc8e332ac89bb137f56ff7",
+      "models/marts/schema.yml": "adccf201b11c37cfdf254eff580f9affe71f3938817bdffef4daf6113c2416aa",
+      "models/staging/schema.yml": "2a2b27ade71bee8cc9df461d6d735649a6f34c9a7078af4efaa85f3a50f5ac6a",
+      "models/staging/sources.yml": "2d36313b2e62489a964bc7297d29174495dc3d36f1db9f0fd7280ef31e4d9020",
+      "models/staging/stg_accounts.sql": "b1c675f194898493265c9ebc945b28280d78c5c5c1fd87ebdbb9d5d30eee723c",
+      "models/staging/stg_customers.sql": "40f78bb8c938c35792bb2d816a1af6d2062e60235d43cf050c9240b1258e729b",
+      "models/staging/stg_organizations.sql": "e66993e6628f1305bd300531f700cacf90eba5dc25172f7154dbbb354d7a1def",
+      "models/staging/stg_transactions.sql": "99f4feeeada6728548d7218cdaf0f85f306843c3a1266cf7862a5c57b4979cf0",
+      "seeds/raw_accounts.csv": "6ebabe185020d091a12832bf4cb60463acf6ba1a3de8f41bddf9532940c8e055",
+      "seeds/raw_customers.csv": "864c4013a21f96c4e06d7e4ed312c7e893a0cec62f4de97375f8a50f66ffa594",
+      "seeds/raw_organizations.csv": "558366a5cbdaa932836fee3556640fa8cbca96e261df1af76e4ce06f875f6282",
+      "seeds/raw_transactions.csv": "544ad19d2499ddbcc86e37692dbb4040b78438ca49f219570d64cf98f992b4ca",
+      "tests/assert_no_orphan_transactions.sql": "7082d9d0622dc30d4939fa5ed6959bded5397b66bafaeb8400e935e1f2741cf1",
+      "tests/assert_transaction_amount_not_zero.sql": "bcbab5a8e54d43e35d286d3117b31807a479554ec6a95042a584aa702b16b765",
+      "README.md": "17197b1834fe1536c7ac41642bceb740c0816d825de1577da43cb2f7aeee16e5"
+    },
+    "alwyndsouza/dbt-contracts-demo": {
+      "dbt_project.yml": "51e0fe53b86c2b47adda77a46bb4b51e407ac7a2bc65fffa857d17a58e282738",
+      "models/intermediate/int_orders_enriched.sql": "8beb1a3a14ebc007ae1f474b1da6a49c66125753012930c20b2d47acacc45028",
+      "models/intermediate/int_orders_enriched.yml": "fad3af645de21b3037e3fb1b0b7e0408053a0d37d9f4d9cd48defe694ce9d467",
+      "models/marts/core/dim_customers.sql": "8542ad56403cbac042358f083ca1d6f4d22165f2517452d0d8851624b8d0c8cc",
+      "models/marts/core/dim_customers.yml": "08dca1fb713c5b7065b30b1e39eddb0b10ff5377540ce770e4b208683763443a",
+      "models/marts/core/fct_orders.sql": "f9991cd54c6d6b1ef3d6ff96cdab9198c83793d2f4097b629890f3fe86c15b7b",
+      "models/marts/core/fct_orders.yml": "51d8d6b01b84362f9e0d1b69c935395c349cbb6ba44ef39dd04cf8427fe5e48e",
+      "models/staging/stg_customers.sql": "454633d1bb4fd8f06310f7e550c265baba0bf24c78144686b0105224e6c351dd",
+      "models/staging/stg_customers.yml": "c52fea196a00ac533111a9bae5442260a55115bc2cf931d689c46c1999145fc7",
+      "models/staging/stg_orders.sql": "c4d86952e094e312272f5738049d4513789f6d15228b7d289c129f034700c7d2",
+      "models/staging/stg_orders.yml": "0c46e73a8d62d0b6b500a8c790e33972359e0533385d822f87b315782ee68704",
+      "models/staging/stg_products.sql": "9e627cda841c5882a56aa722627c3f5d4d5d2277c89cf7decfebdfb80bf2b463",
+      "models/staging/stg_products.yml": "6e8e82d894527d6f52cfac61dd6ecad9ad2a17711829491239d8fb0d1fd46159",
+      "seeds/raw_customers.csv": "af303f744ee4422c24a750bbe5179be2496bc54313f05cceb0ca6fabe6a3b82b",
+      "seeds/raw_orders.csv": "c2b78fad1577f92c3f5112a923e1f862d81c22030262d51d3837f455ee604898",
+      "seeds/raw_products.csv": "5aed480e6f33215707d84e6d0d635bb54c077869e98e49ce98c7282193ac9922",
+      "README.md": "2a2ac4218a383fdd43e7bad34dacffd7c37e4ed29a5dd2eb3fab75a247fdd7b4"
+    },
+    "Lifewitdata/healthcare-benefits-analytics-engineering": {
+      "dbt_project.yml": "bea39d93b3429ba3c2928415f75a6899f2593e208b802eb4761dcecdfb47e65b",
+      "models/intermediate/int_assessment_pivoted.sql": "0059349d25dab2b2ada4031c3e8bca3e110c14f0d1a05bc67f004f103c345c48",
+      "models/intermediate/int_journey_enriched.sql": "202fbd7e1196c486221932f478e634fa27469ac6d7f78589a586f05e566bd68a",
+      "models/intermediate/int_member_session_agg.sql": "48b085fc9cb55ccb67d63a87928b63d41306677e82c555c65d6bc9690e57e07e",
+      "models/intermediate/int_session_sequence.sql": "3ab4b563f7c945ef5fda00cf51642d493de63b4f5775bb82ee49014cde5c7784",
+      "models/intermediate/intermediate_properties.yml": "dad4ebfa36856991619d44e69a3246b44fd8bbbcaecd296e6c71e3b2b247b8cf",
+      "models/marts/core/core_properties.yml": "24efb332ba4dcccee84a061a823705093345408ccb1670ee8256045b8200d184",
+      "models/marts/core/dim_assessments.sql": "41bc77bb63d578f57af5f1c40c326d332e0bc9da3a413d605a769816c6812524",
+      "models/marts/core/dim_clients.sql": "7cee3747a504cef5cbf885ca453b423b8d7d75110b9aa4ac8e00bf29b865bbaf",
+      "models/marts/core/dim_dates.sql": "debdcbe7777fbb3aa46b4613ebf30d61719e968598520054b639a6b30ddfd339",
+      "models/marts/core/dim_members.sql": "9e02473f4bbbc7a088001091ab0c47aeda020202e9606e2bdff8b4b2ead18d4a",
+      "models/marts/core/fact_member_journey.sql": "e9a415982df21dd9d292a4361433a8151c23ea6172a75fcaf844a38e99147e14",
+      "models/marts/core/fact_sessions.sql": "b8b79629fd601175ec48029bf66fe1562e8fd70ae080cbb855701db705651c1a",
+      "models/marts/reporting/reporting_properties.yml": "a8d947f838db43cf7c5113ea679ab9558f45a944b11f1e103d2e6a5a68932632",
+      "models/marts/reporting/rpt_client_scorecard.sql": "79a453dfe807cf416cfa88f6fbcc24fc36e3b2826a8ba7c478d5962de353f95a",
+      "models/marts/reporting/rpt_funnel_summary.sql": "da21491560f5417256c30a4b46300cee66b59986820d55392773a3b31fbaa421",
+      "models/marts/reporting/rpt_industry_summary.sql": "b46c1743a7a83637d649a55dba4e382cf334b5997c13accb8873ecf9ef4dc2ad",
+      "models/marts/reporting/rpt_kpi_summary.sql": "1d9d044eeb7f35a7fed99789d6745acddf5b3f464ed1959f8a31ff6d4f148ff7",
+      "models/marts/reporting/rpt_member_engagement.sql": "e67461f5d8f0c4d747cbcb1d1ea3e9e6cdf2afb9c761af0dfd973283f42a8543",
+      "models/marts/reporting/rpt_provider_utilization.sql": "1cdb41db5a085fa6e6e929d6f1b00c9b7d2f61ca6937807c866cf0e2af0bfadb",
+      "models/staging/staging_properties.yml": "894926e509e2cbd184abdcdc7e147d1c1b54425bad08c3d7989498e3511130ad",
+      "models/staging/stg_assessments.sql": "3c15e136206c6203cb088aa8abe28a3927391aac5395bb633cb433e92f95f21a",
+      "models/staging/stg_clients.sql": "f85a6a7a68a182081c604634aa3b81b18f5f13c8f4797c3006eaab7fb6945918",
+      "models/staging/stg_member_journey.sql": "96129be87e8f9210540748693c61b899aa3e7415f61846d49570931ae560284a",
+      "models/staging/stg_members.sql": "882832954b4f1f79e21609bee70ac1e6c1c4e6cec3b2e98af0231f40acc15eb8",
+      "models/staging/stg_sessions.sql": "1d0db9110b2fa57455a1542451c521ba82aa72d6684b1e2ee2d62ed8c0442a44",
+      "seeds/assessments.csv": "42662108f521e1b216fb7bc5078fa107e7f82afe435dbe809279338b145b568f",
+      "seeds/clients.csv": "57f0439a51c56bb168d64b35b3b002f057b27dfb8a57a31b3a46e2b5b1f00ee1",
+      "seeds/member_journey.csv": "7e86f133a55b2d24a1680ddfc889273bf65e8167ad984114c112e4d2ba1cca4e",
+      "seeds/members.csv": "87f9f3abb5fcb67988c95cb0fc414444eaa039fe674dbaec1b7dbb397d0da643",
+      "seeds/sessions.csv": "635112e11b06166ba76333a22a5e486e24ae9fa7c933ecf3466b2d4056f96000",
+      "README.md": "504c4db4a2273f957c984001f9953d95fcfee7184e23451b7156e5d0404a1f1b"
+    }
+  },
+  "cases": [
+    {
+      "repo": "jabrunin001/charge-contract",
+      "name": "dim_patient_account",
+      "deps": [
+        "stg_patient_accounts"
+      ],
+      "path": "models/marts/dim_patient_account.sql",
+      "objective_hash": "a619cff3c5ed51e657a0b08ede4f052d387530369a037669dd07568be7155644"
+    },
+    {
+      "repo": "jabrunin001/charge-contract",
+      "name": "fct_payments",
+      "deps": [
+        "stg_payments"
+      ],
+      "path": "models/marts/fct_payments.sql",
+      "objective_hash": "a5de441fd04384cec8b4a3a895c525cc11a30e84de35e690fbc5a6f4374138d2"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "int_billing__subscriptions_enriched",
+      "deps": [
+        "stg_stripe__customers",
+        "stg_stripe__invoices",
+        "stg_stripe__subscriptions"
+      ],
+      "path": "models/intermediate/billing/int_billing__subscriptions_enriched.sql",
+      "objective_hash": "3842922749b7a64f18bb44860a853880fc406d8ddd589d0f052d95fcb83f6e42"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "int_crm__deals_enriched",
+      "deps": [
+        "stg_hubspot__deals"
+      ],
+      "path": "models/intermediate/int_crm__deals_enriched.sql",
+      "objective_hash": "fcd5fa2c9fc64147ff0e6e3d7a38907df039586b67f42fd5d87607816d045914"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "mart_crm__bookings_monthly",
+      "deps": [
+        "int_crm__deals_enriched"
+      ],
+      "path": "models/marts/crm/mart_crm__bookings_monthly.sql",
+      "objective_hash": "8b2e8e8958f5030a6f044034a66ae948ddef5ffb74fc3041d8ac35e9ac9d8b59"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "mart_crm__pipeline_current",
+      "deps": [
+        "int_crm__deals_enriched"
+      ],
+      "path": "models/marts/crm/mart_crm__pipeline_current.sql",
+      "objective_hash": "c42f288ec3fb1049a8ccdda82d509edb38fb4a328844758f814de53fb5808672"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "stg_events__product_events",
+      "deps": [
+        "product_events_raw"
+      ],
+      "path": "models/staging/events/stg_events__product_events.sql",
+      "objective_hash": "dca5e1e815e89cd3d8ec9d86ed77f0a6c238143c4a4504b1b6bc661158c6b661"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "stg_hubspot__companies",
+      "deps": [
+        "companies_raw_hubspot"
+      ],
+      "path": "models/staging/hubspot/stg_hubspot__companies.sql",
+      "objective_hash": "7eec6200cc90cfbe3a340b8b71be1d8620894c5d179e9cffa4be452a14f4936e"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "stg_hubspot__contacts",
+      "deps": [
+        "contacts_raw_hubspot"
+      ],
+      "path": "models/staging/hubspot/stg_hubspot__contacts.sql",
+      "objective_hash": "5647177d02455474cbcf658d30fd13a6ba2a0942307f7bce9746f87607ce5168"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "stg_hubspot__deals",
+      "deps": [
+        "deals_raw_hubspot"
+      ],
+      "path": "models/staging/hubspot/stg_hubspot__deals.sql",
+      "objective_hash": "78225a1e0125b35df9b7a27c1f82874aaac190d39b69d7d9222ca12426c7bdb4"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "stg_stripe__customers",
+      "deps": [
+        "customers_raw_stripe"
+      ],
+      "path": "models/staging/stripe/stg_stripe__customers.sql",
+      "objective_hash": "3c9020aa93f2db22f675573e9978e522af79bb71ecf78d54714e5058c8bce4a8"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "stg_stripe__invoices",
+      "deps": [
+        "invoices_raw_stripe"
+      ],
+      "path": "models/staging/stripe/stg_stripe__invoices.sql",
+      "objective_hash": "5a932aac349acdebad89d1862671afa0fc1d26522d7a4ed9ec38746864c61fdd"
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "name": "stg_stripe__subscriptions",
+      "deps": [
+        "subscriptions_raw_stripe"
+      ],
+      "path": "models/staging/stripe/stg_stripe__subscriptions.sql",
+      "objective_hash": "c3164cdb64c05e3ac1caaf28c7908fbe8bcd73ca33192aad2da54748d2654cf4"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "dim_agent",
+      "deps": [
+        "int_agent_scd"
+      ],
+      "path": "models/marts/dim_agent.sql",
+      "objective_hash": "6a7e14002adb343802a70859152bd8f9ba340e192343e1fcf82790a6b3bab4ff"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "dim_disposition",
+      "deps": [
+        "stg_canonical_disposition"
+      ],
+      "path": "models/marts/dim_disposition.sql",
+      "objective_hash": "7558903571af3cf377493424565ae3396c28a0ca50b12cfdb9aaed5be9a6be18"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "dim_queue",
+      "deps": [
+        "stg_channel_map",
+        "stg_queues"
+      ],
+      "path": "models/marts/dim_queue.sql",
+      "objective_hash": "8d76fbd7f27b9fa2396a9344f44f40b14a33fa70b94e6bc3ef20c8f160dc8122"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "fct_agent_day",
+      "deps": [
+        "dim_agent",
+        "int_contacts_enriched",
+        "stg_agent_shifts"
+      ],
+      "path": "models/marts/fct_agent_day.sql",
+      "objective_hash": "6db31c90c570a60e7f54139b3426823461bd2e13a080a3025ef1f4b42779e8b8"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "fct_contacts",
+      "deps": [
+        "dim_agent",
+        "dim_disposition",
+        "dim_queue",
+        "int_contacts_enriched"
+      ],
+      "path": "models/marts/fct_contacts.sql",
+      "objective_hash": "1fd7c140b7ed8a79293341588abee5a35db7cfe46461a00815f816333f12cee7"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "fct_csat",
+      "deps": [
+        "fct_contacts",
+        "stg_surveys"
+      ],
+      "path": "models/marts/fct_csat.sql",
+      "objective_hash": "b7f2e22ddaaef4c996f9db9f9cc3c24ba8834b2845c4cf2f88d129ed113f5cff"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "metric_abandonment",
+      "deps": [
+        "fct_contacts"
+      ],
+      "path": "models/metrics/metric_abandonment.sql",
+      "objective_hash": "3803fa02300114f12f3003a20ae94f426b4df145fab0d6b4bc9d3c4b8b11d6a8"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "metric_aht",
+      "deps": [
+        "fct_contacts"
+      ],
+      "path": "models/metrics/metric_aht.sql",
+      "objective_hash": "8ed96eb657ae715d0c3089b02c79478e918c343108020783cf38dd1c2468d90b"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "metric_csat",
+      "deps": [
+        "fct_csat"
+      ],
+      "path": "models/metrics/metric_csat.sql",
+      "objective_hash": "96e104b93b7added421efa6f9c25f583ec82eda628e8ccca5af87007ee795dd4"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "metric_fcr",
+      "deps": [
+        "fct_contacts"
+      ],
+      "path": "models/metrics/metric_fcr.sql",
+      "objective_hash": "73dc6974e478793f7cb4f2ef7057c619f803cfb7d40e38f8d0c1a930b9341979"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "metric_occupancy",
+      "deps": [
+        "fct_agent_day"
+      ],
+      "path": "models/metrics/metric_occupancy.sql",
+      "objective_hash": "a9f2a6fff88292b21ce989b2b40d425a27b1c58af86de43546246474f5dbdcc4"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "metric_sla",
+      "deps": [
+        "fct_contacts"
+      ],
+      "path": "models/metrics/metric_sla.sql",
+      "objective_hash": "0f139b815b77b824d03473b99206a270ac20e26ce490c0db34cc5a39f7b4a2be"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_agent_shifts",
+      "deps": [
+        "raw_agent_shifts"
+      ],
+      "path": "models/staging/stg_agent_shifts.sql",
+      "objective_hash": "af493e3e5520162bdd77becb1a3c0387ead422e2bb8768911233302a8c295dfb"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_agents",
+      "deps": [
+        "raw_agents"
+      ],
+      "path": "models/staging/stg_agents.sql",
+      "objective_hash": "a7258f9c521f3054e835ecfe8a97b2828aae66e1eb35af792936470a60834d8d"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_canonical_disposition",
+      "deps": [
+        "ref_canonical_disposition"
+      ],
+      "path": "models/staging/stg_canonical_disposition.sql",
+      "objective_hash": "8d171e43fb707a36e4156ef8f0dbf5de457ba13326d570b638ec49370175b884"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_channel_map",
+      "deps": [
+        "map_channel"
+      ],
+      "path": "models/staging/stg_channel_map.sql",
+      "objective_hash": "7a597db8e839487e64689300d0f2730b22ba3b3ef89fb418b006364f1642db18"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_clients",
+      "deps": [
+        "ref_clients"
+      ],
+      "path": "models/staging/stg_clients.sql",
+      "objective_hash": "a78ba867fd7f60f3b8f08f4582366dcc450f6bff0d9618b5edc4bf209c0f60ff"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_contacts",
+      "deps": [
+        "raw_contacts"
+      ],
+      "path": "models/staging/stg_contacts.sql",
+      "objective_hash": "d7e8fd38dfd5449dbc553a6e54703d9bfbd78fc1ada22a04330315a09a21dc5c"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_disposition_map",
+      "deps": [
+        "map_disposition"
+      ],
+      "path": "models/staging/stg_disposition_map.sql",
+      "objective_hash": "84cf4a73e3642c7eea923940f65e60e1b17c3b3cb11ecd99000ff701c1b63a42"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_queues",
+      "deps": [
+        "raw_queues"
+      ],
+      "path": "models/staging/stg_queues.sql",
+      "objective_hash": "a2945cef86cdb8241396a1cf2da090ec5c062a559bbafe4c885d35f36ae34f7d"
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "name": "stg_surveys",
+      "deps": [
+        "raw_surveys"
+      ],
+      "path": "models/staging/stg_surveys.sql",
+      "objective_hash": "5231ac0b12d10a310e696dee08911f9af9aaa56b2d4abfbe0b111f2dc47a4667"
+    },
+    {
+      "repo": "Kasuntharu/finance_dw",
+      "name": "dim_organizations",
+      "deps": [
+        "stg_organizations"
+      ],
+      "path": "models/marts/dim_organizations.sql",
+      "objective_hash": "6755d651e41aaccde19ccef2ac929c70545acc188d2c2031e1fdc9a11c7ed9dd"
+    },
+    {
+      "repo": "Kasuntharu/finance_dw",
+      "name": "stg_organizations",
+      "deps": [
+        "raw_organizations"
+      ],
+      "path": "models/staging/stg_organizations.sql",
+      "objective_hash": "cb9c3bd0a2e236f33adc7ef6cfa8e127b99bba4375f1b0dd9ec2dba1f9372995"
+    },
+    {
+      "repo": "Kasuntharu/finance_dw",
+      "name": "stg_transactions",
+      "deps": [
+        "raw_transactions"
+      ],
+      "path": "models/staging/stg_transactions.sql",
+      "objective_hash": "b87e5172698793a67eb3bcc09335783988d2075ce4be04ba5dbb90e64d5b0d4f"
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "name": "dim_customers",
+      "deps": [
+        "int_orders_enriched",
+        "stg_customers"
+      ],
+      "path": "models/marts/core/dim_customers.sql",
+      "objective_hash": "5926e8ccd4077fa661e8961573947b87d67f94de36a62eeade849607053cd6cc"
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "name": "fct_orders",
+      "deps": [
+        "int_orders_enriched"
+      ],
+      "path": "models/marts/core/fct_orders.sql",
+      "objective_hash": "2cd6338316e771954e6a3a9ba869c10913572bbd4028f1da4f8b5c1498ebab20"
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "name": "int_orders_enriched",
+      "deps": [
+        "stg_orders",
+        "stg_products"
+      ],
+      "path": "models/intermediate/int_orders_enriched.sql",
+      "objective_hash": "f1e8bb87f3920cc3b83ee142d55d25b6da7fc680639e19b68772f73b50ccfd31"
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "c69a09cbefdd82ed7fff2c15c5f0755d489df569eefb81d594bcdf152eb7ea70"
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "86debfc61e27debccaee058cf8b30b46c3ae45aaf9f30a91ce10ff9b8752f5f2"
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "name": "stg_products",
+      "deps": [
+        "raw_products"
+      ],
+      "path": "models/staging/stg_products.sql",
+      "objective_hash": "2507ca926a40d7a9bfd5e103186ca110a9912d2f72ae35dabd98b3a1565f0e24"
+    },
+    {
+      "repo": "Lifewitdata/healthcare-benefits-analytics-engineering",
+      "name": "int_assessment_pivoted",
+      "deps": [
+        "stg_assessments"
+      ],
+      "path": "models/intermediate/int_assessment_pivoted.sql",
+      "objective_hash": "3c2e49be6c66b77b2d969590b2f9edd94032284fc945654954731aa8d3dd8109"
+    },
+    {
+      "repo": "Lifewitdata/healthcare-benefits-analytics-engineering",
+      "name": "int_journey_enriched",
+      "deps": [
+        "stg_member_journey"
+      ],
+      "path": "models/intermediate/int_journey_enriched.sql",
+      "objective_hash": "830728de6c12dff73db16161c1914c17dad66f71f1c4426431866a78487f1421"
+    },
+    {
+      "repo": "Lifewitdata/healthcare-benefits-analytics-engineering",
+      "name": "stg_assessments",
+      "deps": [
+        "assessments"
+      ],
+      "path": "models/staging/stg_assessments.sql",
+      "objective_hash": "6391f28259a572a60985140bbd4b719b89bc3de7b93b2589449da306f8992de5"
+    },
+    {
+      "repo": "Lifewitdata/healthcare-benefits-analytics-engineering",
+      "name": "stg_member_journey",
+      "deps": [
+        "member_journey"
+      ],
+      "path": "models/staging/stg_member_journey.sql",
+      "objective_hash": "c59cd01b6c16623b5259a3585b66fe026478ef760f0171dc7ed1840663992f2d"
+    }
+  ],
+  "excluded": {
+    "jabrunin001/charge-contract": {
+      "stg_charges": "unsupported",
+      "stg_patient_accounts": "undocumented",
+      "stg_payments": "undocumented",
+      "fct_patient_billing": "unresolved"
+    },
+    "rirts/saas-warehouse-dbt-duckdb": {
+      "mart_billing__current_revenue": "undocumented"
+    },
+    "kratos0722/contact-center-analytics": {
+      "dim_date": "unsupported",
+      "int_agent_scd": "undocumented",
+      "int_contacts_enriched": "undocumented",
+      "rpt_client_scorecard_v1": "undocumented",
+      "rpt_client_scorecard_v2": "undocumented"
+    },
+    "Kasuntharu/finance_dw": {
+      "dim_dates": "unsupported",
+      "int_transactions_enriched": "unresolved",
+      "dim_accounts": "unresolved",
+      "dim_customers": "unresolved",
+      "fct_ledger_entries": "unresolved",
+      "stg_accounts": "unresolved",
+      "stg_customers": "unresolved"
+    },
+    "alwyndsouza/dbt-contracts-demo": {},
+    "Lifewitdata/healthcare-benefits-analytics-engineering": {
+      "dim_assessments": "unsupported",
+      "stg_clients": "unsupported",
+      "stg_members": "unsupported",
+      "stg_sessions": "unsupported",
+      "int_member_session_agg": "unresolved",
+      "int_session_sequence": "unresolved",
+      "dim_clients": "unresolved",
+      "dim_dates": "unresolved",
+      "dim_members": "unresolved",
+      "fact_member_journey": "unresolved",
+      "fact_sessions": "unresolved",
+      "rpt_client_scorecard": "unresolved",
+      "rpt_funnel_summary": "unresolved",
+      "rpt_industry_summary": "unresolved",
+      "rpt_kpi_summary": "unresolved",
+      "rpt_member_engagement": "unresolved",
+      "rpt_provider_utilization": "unresolved"
+    }
+  }
+}

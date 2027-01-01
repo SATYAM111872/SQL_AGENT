@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import tempfile
 from pathlib import Path
 
 import duckdb
@@ -113,11 +114,52 @@ def execute(project, name, task, output, client):
     return report
 
 
+def profiled_run(args, root, doc, output, client):
+    from ..contextual import runner
+
+    name = doc["name"]
+    output.mkdir(parents=True, exist_ok=False)
+    with tempfile.TemporaryDirectory(dir=output) as tmp:
+        source = Path(tmp) / "source"
+        stage(source, args.database, args.input, doc, args.objective)
+        contract = runner.stage(source, root, name, output / "task")
+    if client is None:
+        return contract
+    save(output / "contract.json", contract)
+    sql = runner.request(client, [contract], output / "request", "profile-" + output.name)[0]
+    before = runner.execute(output / "task", contract, sql, output / "initial", client.cfg)
+    fix = None
+    if args.revise and (not before["ran"] or before["extra"] or before["missing"]):
+        repair = dict(**contract, prior_sql=sql, problem=before)
+        fix = runner.request(client, [repair], output / "repair", "profile-" + output.name, True)[0]
+    result = runner.finish(root, output, contract, client.cfg, fix)
+    chosen = output / ("revision" if result["accepted"] else "initial")
+    if result["typed"]:
+        chosen = output / "types/candidate"
+    info = collect(root, name)
+    info["enforced"] = contract["projection"] == "exact"
+    info["consumers"] = {k: [] for k in contract["required_by_consumers"]}
+    issues = inspect_prediction(chosen / "prediction.duckdb", info)
+    state = load(chosen / "checkpoint.json")
+    valid = state["status"] == "passed" and not issues
+    checks = dict(status="checks_passed" if valid else "needs_review", issues=issues, **result)
+    save(output / "checks.json", checks)
+    return checks
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--project", type=Path, required=True)
     parser.add_argument("--model", required=True)
     parser.add_argument("--objective", default="")
+    parser.add_argument(
+        "--profile", action="store_true", help="Include aggregate evidence from the selected inputs"
+    )
+    parser.add_argument(
+        "--revise",
+        action="store_true",
+        help="Allow one additional proposal for execution or field errors in profile mode",
+    )
     parser.add_argument(
         "--generate", action="store_true", help="Allow one hosted proposal and local dbt execution"
     )
@@ -131,6 +173,15 @@ def main(argv=None):
     name = args.model
     info = requirements(root, name, args.objective)
     doc = documentation(root, name)
+    if args.revise and not (args.profile and args.generate):
+        parser.error("--revise requires --profile and --generate")
+    if args.profile and not (args.database and args.input):
+        parser.error("Profiling requires --database and --input")
+    if args.profile and not args.generate:
+        with tempfile.TemporaryDirectory() as tmp:
+            preview = profiled_run(args, root, doc, Path(tmp) / "preview", None)
+        print(json.dumps(preview, indent=2))
+        return
     if not args.generate:
         print(
             json.dumps(
@@ -150,8 +201,12 @@ def main(argv=None):
     objective = args.objective
     if info["enforced"]:
         objective += " Return only documented columns. The published dbt contract is enforced."
-    stage(task, args.database, args.input, doc, objective)
-    result = execute(root, name, task, out, Gemini(cfg, key, Ledger(Path("runs/budget.sqlite"), cfg)))
+    client = Gemini(cfg, key, Ledger(Path("runs/budget.sqlite"), cfg))
+    if args.profile:
+        result = profiled_run(args, root, doc, out, client)
+    else:
+        stage(task, args.database, args.input, doc, objective)
+        result = execute(root, name, task, out, client)
     print(json.dumps(result, indent=2))
     if result["status"] != "checks_passed":
         raise SystemExit(1)

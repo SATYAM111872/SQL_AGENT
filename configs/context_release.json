@@ -1,0 +1,111 @@
+{
+  "files": {
+    "context_trial.py": "18d01b6c57d68d5bc15a2804cdbfd6a227743094bfa2204753b3146629c44bd4",
+    "context_tasks.py": "10716abdad61429b6101004dbf455cb2adbc1f9feef014d8fb3f94ddb2006d1c",
+    "context_tasks.json": "56b908d40b82438f214bcc4809dd611e6cf5d82a46a81ff35e98e330c30a0e17",
+    "context_pool.json": "4bb13a21f44c9bdde331177a7ca99df832aded639f2e5a5058248780f27d5129",
+    "planning_release.json": "bca06e36a7d383365d8443240ba02470afacd0c20808bc83cd6208ffc71bdb49",
+    "context_protocol.md": "3db8fabbe40d7bffa45b5712d95f85c3947de656bd13e0e48cae38d55bf74ac5",
+    "__init__.py": "22b863fef9bbed214ad5bac0f69b3741dcf517688083a48027a1bf87bfd8e61d",
+    "evidence.py": "e2cf19e6edf4381990b84fab70f81ce9e4e38cd99d7695aa9f31d599de8cf6f0",
+    "runner.py": "1d6174f4361e759fc51c1599808b5b5987f3dc7cc58f1712f4d6516a9f0fc6df"
+  },
+  "repair_cap": 6,
+  "schedule": [
+    [
+      "kratos0722/contact-center-analytics/dim_agent",
+      "rirts/saas-warehouse-dbt-duckdb/int_billing__subscriptions_enriched"
+    ],
+    [
+      "kratos0722/contact-center-analytics/dim_disposition",
+      "rirts/saas-warehouse-dbt-duckdb/int_crm__deals_enriched"
+    ],
+    [
+      "kratos0722/contact-center-analytics/dim_queue",
+      "rirts/saas-warehouse-dbt-duckdb/mart_crm__bookings_monthly"
+    ],
+    [
+      "kratos0722/contact-center-analytics/fct_agent_day",
+      "rirts/saas-warehouse-dbt-duckdb/mart_crm__pipeline_current"
+    ],
+    [
+      "kratos0722/contact-center-analytics/fct_contacts",
+      "rirts/saas-warehouse-dbt-duckdb/stg_events__product_events"
+    ],
+    [
+      "kratos0722/contact-center-analytics/fct_csat",
+      "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__companies"
+    ],
+    [
+      "kratos0722/contact-center-analytics/metric_abandonment",
+      "alwyndsouza/dbt-contracts-demo/dim_customers"
+    ],
+    [
+      "kratos0722/contact-center-analytics/metric_aht",
+      "alwyndsouza/dbt-contracts-demo/fct_orders"
+    ],
+    [
+      "kratos0722/contact-center-analytics/metric_csat",
+      "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__contacts"
+    ],
+    [
+      "kratos0722/contact-center-analytics/metric_fcr",
+      "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__deals"
+    ],
+    [
+      "kratos0722/contact-center-analytics/metric_occupancy",
+      "alwyndsouza/dbt-contracts-demo/int_orders_enriched"
+    ],
+    [
+      "kratos0722/contact-center-analytics/metric_sla",
+      "Lifewitdata/healthcare-benefits-analytics-engineering/int_assessment_pivoted"
+    ],
+    [
+      "kratos0722/contact-center-analytics/stg_agent_shifts",
+      "Lifewitdata/healthcare-benefits-analytics-engineering/int_journey_enriched"
+    ],
+    [
+      "kratos0722/contact-center-analytics/stg_agents",
+      "alwyndsouza/dbt-contracts-demo/stg_customers"
+    ],
+    [
+      "kratos0722/contact-center-analytics/stg_canonical_disposition",
+      "rirts/saas-warehouse-dbt-duckdb/stg_stripe__customers"
+    ],
+    [
+      "kratos0722/contact-center-analytics/stg_channel_map",
+      "Kasuntharu/finance_dw/dim_organizations"
+    ],
+    [
+      "kratos0722/contact-center-analytics/stg_clients",
+      "Kasuntharu/finance_dw/stg_organizations"
+    ],
+    [
+      "kratos0722/contact-center-analytics/stg_contacts",
+      "rirts/saas-warehouse-dbt-duckdb/stg_stripe__invoices"
+    ],
+    [
+      "kratos0722/contact-center-analytics/stg_disposition_map",
+      "alwyndsouza/dbt-contracts-demo/stg_orders"
+    ],
+    [
+      "kratos0722/contact-center-analytics/stg_queues",
+      "Lifewitdata/healthcare-benefits-analytics-engineering/stg_assessments"
+    ],
+    [
+      "jabrunin001/charge-contract/dim_patient_account",
+      "kratos0722/contact-center-analytics/stg_surveys"
+    ],
+    [
+      "jabrunin001/charge-contract/fct_payments",
+      "Lifewitdata/healthcare-benefits-analytics-engineering/stg_member_journey"
+    ],
+    [
+      "alwyndsouza/dbt-contracts-demo/stg_products",
+      "rirts/saas-warehouse-dbt-duckdb/stg_stripe__subscriptions"
+    ],
+    [
+      "Kasuntharu/finance_dw/stg_transactions"
+    ]
+  ]
+}

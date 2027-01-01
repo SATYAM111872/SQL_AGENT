@@ -1,0 +1,3212 @@
+{
+  "release": "9ecee9c450af8b01b7cdfa1ffac322d6f37254147771065073ae6a17b7173571",
+  "summary": {
+    "initial": {
+      "scheduled": 47,
+      "attempted": 47,
+      "graded": 47,
+      "upstream_credit": null,
+      "compiled": 47,
+      "ran": 47,
+      "strict": 15,
+      "exact_schema": 18,
+      "covered": 298,
+      "expected": 380,
+      "missing": 49,
+      "extra": 11,
+      "wrong_types": 33,
+      "changed": 47,
+      "accuracy": 0.3191489361702128,
+      "coverage": 0.7842105263157895
+    },
+    "selected": {
+      "scheduled": 47,
+      "attempted": 47,
+      "graded": 47,
+      "upstream_credit": null,
+      "compiled": 47,
+      "ran": 47,
+      "strict": 15,
+      "exact_schema": 18,
+      "covered": 302,
+      "expected": 380,
+      "missing": 45,
+      "extra": 11,
+      "wrong_types": 33,
+      "changed": 47,
+      "accuracy": 0.3191489361702128,
+      "coverage": 0.7947368421052632
+    },
+    "final": {
+      "scheduled": 47,
+      "attempted": 47,
+      "graded": 47,
+      "upstream_credit": null,
+      "compiled": 47,
+      "ran": 47,
+      "strict": 11,
+      "exact_schema": 15,
+      "covered": 297,
+      "expected": 380,
+      "missing": 45,
+      "extra": 11,
+      "wrong_types": 38,
+      "changed": 47,
+      "accuracy": 0.23404255319148937,
+      "coverage": 0.781578947368421
+    }
+  },
+  "usage": {
+    "requests": 25,
+    "tokens": 49305,
+    "usd": 0.02244625,
+    "seconds": 309.9069999999774,
+    "repairs": 1,
+    "mean_seconds": 12.988063829786274,
+    "median_seconds": 10.53200000000652,
+    "throughput_seconds": 6.593765957446328,
+    "accepted": 1,
+    "casts": 9
+  },
+  "changes": {
+    "initial_to_selected": {
+      "fixed": [],
+      "lost": [],
+      "retained": [
+        "kratos0722/contact-center-analytics/dim_agent",
+        "kratos0722/contact-center-analytics/dim_disposition",
+        "rirts/saas-warehouse-dbt-duckdb/mart_crm__pipeline_current",
+        "alwyndsouza/dbt-contracts-demo/dim_customers",
+        "alwyndsouza/dbt-contracts-demo/fct_orders",
+        "kratos0722/contact-center-analytics/stg_agents",
+        "kratos0722/contact-center-analytics/stg_channel_map",
+        "Kasuntharu/finance_dw/dim_organizations",
+        "kratos0722/contact-center-analytics/stg_clients",
+        "Kasuntharu/finance_dw/stg_organizations",
+        "kratos0722/contact-center-analytics/stg_disposition_map",
+        "jabrunin001/charge-contract/dim_patient_account",
+        "jabrunin001/charge-contract/fct_payments",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/stg_member_journey",
+        "alwyndsouza/dbt-contracts-demo/stg_products"
+      ],
+      "neither": [
+        "rirts/saas-warehouse-dbt-duckdb/int_billing__subscriptions_enriched",
+        "rirts/saas-warehouse-dbt-duckdb/int_crm__deals_enriched",
+        "kratos0722/contact-center-analytics/dim_queue",
+        "rirts/saas-warehouse-dbt-duckdb/mart_crm__bookings_monthly",
+        "kratos0722/contact-center-analytics/fct_agent_day",
+        "kratos0722/contact-center-analytics/fct_contacts",
+        "rirts/saas-warehouse-dbt-duckdb/stg_events__product_events",
+        "kratos0722/contact-center-analytics/fct_csat",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__companies",
+        "kratos0722/contact-center-analytics/metric_abandonment",
+        "kratos0722/contact-center-analytics/metric_aht",
+        "kratos0722/contact-center-analytics/metric_csat",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__contacts",
+        "kratos0722/contact-center-analytics/metric_fcr",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__deals",
+        "kratos0722/contact-center-analytics/metric_occupancy",
+        "alwyndsouza/dbt-contracts-demo/int_orders_enriched",
+        "kratos0722/contact-center-analytics/metric_sla",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/int_assessment_pivoted",
+        "kratos0722/contact-center-analytics/stg_agent_shifts",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/int_journey_enriched",
+        "alwyndsouza/dbt-contracts-demo/stg_customers",
+        "kratos0722/contact-center-analytics/stg_canonical_disposition",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__customers",
+        "kratos0722/contact-center-analytics/stg_contacts",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__invoices",
+        "alwyndsouza/dbt-contracts-demo/stg_orders",
+        "kratos0722/contact-center-analytics/stg_queues",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/stg_assessments",
+        "kratos0722/contact-center-analytics/stg_surveys",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__subscriptions",
+        "Kasuntharu/finance_dw/stg_transactions"
+      ]
+    },
+    "selected_to_final": {
+      "fixed": [],
+      "lost": [
+        "alwyndsouza/dbt-contracts-demo/dim_customers",
+        "alwyndsouza/dbt-contracts-demo/fct_orders",
+        "Kasuntharu/finance_dw/dim_organizations",
+        "alwyndsouza/dbt-contracts-demo/stg_products"
+      ],
+      "retained": [
+        "kratos0722/contact-center-analytics/dim_agent",
+        "kratos0722/contact-center-analytics/dim_disposition",
+        "rirts/saas-warehouse-dbt-duckdb/mart_crm__pipeline_current",
+        "kratos0722/contact-center-analytics/stg_agents",
+        "kratos0722/contact-center-analytics/stg_channel_map",
+        "kratos0722/contact-center-analytics/stg_clients",
+        "Kasuntharu/finance_dw/stg_organizations",
+        "kratos0722/contact-center-analytics/stg_disposition_map",
+        "jabrunin001/charge-contract/dim_patient_account",
+        "jabrunin001/charge-contract/fct_payments",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/stg_member_journey"
+      ],
+      "neither": [
+        "rirts/saas-warehouse-dbt-duckdb/int_billing__subscriptions_enriched",
+        "rirts/saas-warehouse-dbt-duckdb/int_crm__deals_enriched",
+        "kratos0722/contact-center-analytics/dim_queue",
+        "rirts/saas-warehouse-dbt-duckdb/mart_crm__bookings_monthly",
+        "kratos0722/contact-center-analytics/fct_agent_day",
+        "kratos0722/contact-center-analytics/fct_contacts",
+        "rirts/saas-warehouse-dbt-duckdb/stg_events__product_events",
+        "kratos0722/contact-center-analytics/fct_csat",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__companies",
+        "kratos0722/contact-center-analytics/metric_abandonment",
+        "kratos0722/contact-center-analytics/metric_aht",
+        "kratos0722/contact-center-analytics/metric_csat",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__contacts",
+        "kratos0722/contact-center-analytics/metric_fcr",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__deals",
+        "kratos0722/contact-center-analytics/metric_occupancy",
+        "alwyndsouza/dbt-contracts-demo/int_orders_enriched",
+        "kratos0722/contact-center-analytics/metric_sla",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/int_assessment_pivoted",
+        "kratos0722/contact-center-analytics/stg_agent_shifts",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/int_journey_enriched",
+        "alwyndsouza/dbt-contracts-demo/stg_customers",
+        "kratos0722/contact-center-analytics/stg_canonical_disposition",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__customers",
+        "kratos0722/contact-center-analytics/stg_contacts",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__invoices",
+        "alwyndsouza/dbt-contracts-demo/stg_orders",
+        "kratos0722/contact-center-analytics/stg_queues",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/stg_assessments",
+        "kratos0722/contact-center-analytics/stg_surveys",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__subscriptions",
+        "Kasuntharu/finance_dw/stg_transactions"
+      ]
+    },
+    "initial_to_final": {
+      "fixed": [],
+      "lost": [
+        "alwyndsouza/dbt-contracts-demo/dim_customers",
+        "alwyndsouza/dbt-contracts-demo/fct_orders",
+        "Kasuntharu/finance_dw/dim_organizations",
+        "alwyndsouza/dbt-contracts-demo/stg_products"
+      ],
+      "retained": [
+        "kratos0722/contact-center-analytics/dim_agent",
+        "kratos0722/contact-center-analytics/dim_disposition",
+        "rirts/saas-warehouse-dbt-duckdb/mart_crm__pipeline_current",
+        "kratos0722/contact-center-analytics/stg_agents",
+        "kratos0722/contact-center-analytics/stg_channel_map",
+        "kratos0722/contact-center-analytics/stg_clients",
+        "Kasuntharu/finance_dw/stg_organizations",
+        "kratos0722/contact-center-analytics/stg_disposition_map",
+        "jabrunin001/charge-contract/dim_patient_account",
+        "jabrunin001/charge-contract/fct_payments",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/stg_member_journey"
+      ],
+      "neither": [
+        "rirts/saas-warehouse-dbt-duckdb/int_billing__subscriptions_enriched",
+        "rirts/saas-warehouse-dbt-duckdb/int_crm__deals_enriched",
+        "kratos0722/contact-center-analytics/dim_queue",
+        "rirts/saas-warehouse-dbt-duckdb/mart_crm__bookings_monthly",
+        "kratos0722/contact-center-analytics/fct_agent_day",
+        "kratos0722/contact-center-analytics/fct_contacts",
+        "rirts/saas-warehouse-dbt-duckdb/stg_events__product_events",
+        "kratos0722/contact-center-analytics/fct_csat",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__companies",
+        "kratos0722/contact-center-analytics/metric_abandonment",
+        "kratos0722/contact-center-analytics/metric_aht",
+        "kratos0722/contact-center-analytics/metric_csat",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__contacts",
+        "kratos0722/contact-center-analytics/metric_fcr",
+        "rirts/saas-warehouse-dbt-duckdb/stg_hubspot__deals",
+        "kratos0722/contact-center-analytics/metric_occupancy",
+        "alwyndsouza/dbt-contracts-demo/int_orders_enriched",
+        "kratos0722/contact-center-analytics/metric_sla",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/int_assessment_pivoted",
+        "kratos0722/contact-center-analytics/stg_agent_shifts",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/int_journey_enriched",
+        "alwyndsouza/dbt-contracts-demo/stg_customers",
+        "kratos0722/contact-center-analytics/stg_canonical_disposition",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__customers",
+        "kratos0722/contact-center-analytics/stg_contacts",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__invoices",
+        "alwyndsouza/dbt-contracts-demo/stg_orders",
+        "kratos0722/contact-center-analytics/stg_queues",
+        "Lifewitdata/healthcare-benefits-analytics-engineering/stg_assessments",
+        "kratos0722/contact-center-analytics/stg_surveys",
+        "rirts/saas-warehouse-dbt-duckdb/stg_stripe__subscriptions",
+        "Kasuntharu/finance_dw/stg_transactions"
+      ]
+    }
+  },
+  "failures": {
+    "names": 18,
+    "rows": 4,
+    "types": 14
+  },
+  "repositories": {
+    "Kasuntharu/finance_dw": {
+      "scheduled": 3,
+      "attempted": 3,
+      "graded": 3,
+      "upstream_credit": null,
+      "compiled": 3,
+      "ran": 3,
+      "strict": 1,
+      "exact_schema": 1,
+      "covered": 15,
+      "expected": 17,
+      "missing": 0,
+      "extra": 0,
+      "wrong_types": 2,
+      "changed": 3,
+      "accuracy": 0.3333333333333333,
+      "coverage": 0.8823529411764706
+    },
+    "Lifewitdata/healthcare-benefits-analytics-engineering": {
+      "scheduled": 4,
+      "attempted": 4,
+      "graded": 4,
+      "upstream_credit": null,
+      "compiled": 4,
+      "ran": 4,
+      "strict": 1,
+      "exact_schema": 1,
+      "covered": 43,
+      "expected": 47,
+      "missing": 3,
+      "extra": 1,
+      "wrong_types": 1,
+      "changed": 4,
+      "accuracy": 0.25,
+      "coverage": 0.9148936170212766
+    },
+    "alwyndsouza/dbt-contracts-demo": {
+      "scheduled": 6,
+      "attempted": 6,
+      "graded": 6,
+      "upstream_credit": null,
+      "compiled": 6,
+      "ran": 6,
+      "strict": 0,
+      "exact_schema": 0,
+      "covered": 32,
+      "expected": 44,
+      "missing": 0,
+      "extra": 0,
+      "wrong_types": 12,
+      "changed": 6,
+      "accuracy": 0.0,
+      "coverage": 0.7272727272727273
+    },
+    "jabrunin001/charge-contract": {
+      "scheduled": 2,
+      "attempted": 2,
+      "graded": 2,
+      "upstream_credit": null,
+      "compiled": 2,
+      "ran": 2,
+      "strict": 2,
+      "exact_schema": 2,
+      "covered": 8,
+      "expected": 8,
+      "missing": 0,
+      "extra": 0,
+      "wrong_types": 0,
+      "changed": 2,
+      "accuracy": 1.0,
+      "coverage": 1.0
+    },
+    "kratos0722/contact-center-analytics": {
+      "scheduled": 21,
+      "attempted": 21,
+      "graded": 21,
+      "upstream_credit": null,
+      "compiled": 21,
+      "ran": 21,
+      "strict": 6,
+      "exact_schema": 10,
+      "covered": 122,
+      "expected": 144,
+      "missing": 11,
+      "extra": 1,
+      "wrong_types": 11,
+      "changed": 21,
+      "accuracy": 0.2857142857142857,
+      "coverage": 0.8472222222222222
+    },
+    "rirts/saas-warehouse-dbt-duckdb": {
+      "scheduled": 11,
+      "attempted": 11,
+      "graded": 11,
+      "upstream_credit": null,
+      "compiled": 11,
+      "ran": 11,
+      "strict": 1,
+      "exact_schema": 1,
+      "covered": 77,
+      "expected": 120,
+      "missing": 31,
+      "extra": 9,
+      "wrong_types": 12,
+      "changed": 11,
+      "accuracy": 0.09090909090909091,
+      "coverage": 0.6416666666666667
+    }
+  },
+  "documentation": {
+    "detailed": {
+      "scheduled": 24,
+      "attempted": 24,
+      "graded": 24,
+      "upstream_credit": null,
+      "compiled": 24,
+      "ran": 24,
+      "strict": 3,
+      "exact_schema": 3,
+      "covered": 167,
+      "expected": 228,
+      "missing": 34,
+      "extra": 10,
+      "wrong_types": 27,
+      "changed": 24,
+      "accuracy": 0.125,
+      "coverage": 0.7324561403508771
+    },
+    "sparse": {
+      "scheduled": 23,
+      "attempted": 23,
+      "graded": 23,
+      "upstream_credit": null,
+      "compiled": 23,
+      "ran": 23,
+      "strict": 8,
+      "exact_schema": 12,
+      "covered": 130,
+      "expected": 152,
+      "missing": 11,
+      "extra": 1,
+      "wrong_types": 11,
+      "changed": 23,
+      "accuracy": 0.34782608695652173,
+      "coverage": 0.8552631578947368
+    }
+  },
+  "batches": [
+    {
+      "repairs": 0,
+      "seconds": 10.703999999997905,
+      "initial_seconds": 10.48499999998603,
+      "generation_seconds": 2.7660000000032596,
+      "requests": 1,
+      "tokens": 2670,
+      "usd": 0.00135375
+    },
+    {
+      "repairs": 1,
+      "seconds": 19.01500000001397,
+      "initial_seconds": 10.171000000002095,
+      "generation_seconds": 2.3280000000086147,
+      "requests": 2,
+      "tokens": 3767,
+      "usd": 0.0020305
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.21899999998277,
+      "initial_seconds": 10.0,
+      "generation_seconds": 2.265999999974156,
+      "requests": 1,
+      "tokens": 2045,
+      "usd": 0.00099625
+    },
+    {
+      "repairs": 0,
+      "seconds": 19.187000000005355,
+      "initial_seconds": 11.094000000011874,
+      "generation_seconds": 3.125,
+      "requests": 1,
+      "tokens": 2780,
+      "usd": 0.00152875
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.14100000000326,
+      "initial_seconds": 9.953000000008615,
+      "generation_seconds": 3.8439999999827705,
+      "requests": 1,
+      "tokens": 2626,
+      "usd": 0.00124775
+    },
+    {
+      "repairs": 0,
+      "seconds": 9.562000000005355,
+      "initial_seconds": 9.389999999984866,
+      "generation_seconds": 3.562000000005355,
+      "requests": 1,
+      "tokens": 3245,
+      "usd": 0.0012725
+    },
+    {
+      "repairs": 0,
+      "seconds": 19.405999999988126,
+      "initial_seconds": 11.875,
+      "generation_seconds": 4.515999999974156,
+      "requests": 1,
+      "tokens": 2048,
+      "usd": 0.00100325
+    },
+    {
+      "repairs": 0,
+      "seconds": 16.796999999991385,
+      "initial_seconds": 9.53200000000652,
+      "generation_seconds": 2.2660000000032596,
+      "requests": 1,
+      "tokens": 1866,
+      "usd": 0.000774
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.078000000008615,
+      "initial_seconds": 9.89100000000326,
+      "generation_seconds": 2.3440000000118744,
+      "requests": 1,
+      "tokens": 3656,
+      "usd": 0.00120025
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.53200000000652,
+      "initial_seconds": 10.35999999998603,
+      "generation_seconds": 2.75,
+      "requests": 1,
+      "tokens": 2675,
+      "usd": 0.00117
+    },
+    {
+      "repairs": 0,
+      "seconds": 9.60899999999674,
+      "initial_seconds": 9.421999999991385,
+      "generation_seconds": 1.952999999979511,
+      "requests": 1,
+      "tokens": 1744,
+      "usd": 0.0007735
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.46799999999348,
+      "initial_seconds": 10.280999999988126,
+      "generation_seconds": 2.3589999999967404,
+      "requests": 1,
+      "tokens": 1729,
+      "usd": 0.000856
+    },
+    {
+      "repairs": 0,
+      "seconds": 13.26600000000326,
+      "initial_seconds": 13.078999999997905,
+      "generation_seconds": 5.2039999999979045,
+      "requests": 1,
+      "tokens": 1849,
+      "usd": 0.001001
+    },
+    {
+      "repairs": 0,
+      "seconds": 16.437999999994645,
+      "initial_seconds": 16.25,
+      "generation_seconds": 8.60899999999674,
+      "requests": 1,
+      "tokens": 1519,
+      "usd": 0.0006385
+    },
+    {
+      "repairs": 0,
+      "seconds": 9.73499999998603,
+      "initial_seconds": 9.530999999988126,
+      "generation_seconds": 2.0309999999881256,
+      "requests": 1,
+      "tokens": 1392,
+      "usd": 0.0006005
+    },
+    {
+      "repairs": 0,
+      "seconds": 17.64000000001397,
+      "initial_seconds": 10.062000000005355,
+      "generation_seconds": 2.4210000000020955,
+      "requests": 1,
+      "tokens": 1357,
+      "usd": 0.00053175
+    },
+    {
+      "repairs": 0,
+      "seconds": 9.890999999974156,
+      "initial_seconds": 9.702999999979511,
+      "generation_seconds": 2.0309999999881256,
+      "requests": 1,
+      "tokens": 1336,
+      "usd": 0.000529
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.437000000005355,
+      "initial_seconds": 10.25,
+      "generation_seconds": 2.5940000000118744,
+      "requests": 1,
+      "tokens": 1980,
+      "usd": 0.0010125
+    },
+    {
+      "repairs": 0,
+      "seconds": 12.297000000020489,
+      "initial_seconds": 12.094000000011874,
+      "generation_seconds": 4.219000000011874,
+      "requests": 1,
+      "tokens": 1569,
+      "usd": 0.000681
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.296999999991385,
+      "initial_seconds": 10.062999999994645,
+      "generation_seconds": 2.23499999998603,
+      "requests": 1,
+      "tokens": 1481,
+      "usd": 0.0006265
+    },
+    {
+      "repairs": 0,
+      "seconds": 10.328000000008615,
+      "initial_seconds": 10.155999999988126,
+      "generation_seconds": 2.3280000000086147,
+      "requests": 1,
+      "tokens": 1311,
+      "usd": 0.00056025
+    },
+    {
+      "repairs": 0,
+      "seconds": 16.765999999974156,
+      "initial_seconds": 16.625,
+      "generation_seconds": 9.015999999974156,
+      "requests": 1,
+      "tokens": 1530,
+      "usd": 0.0006675
+    },
+    {
+      "repairs": 0,
+      "seconds": 17.719000000011874,
+      "initial_seconds": 10.219000000011874,
+      "generation_seconds": 2.4530000000086147,
+      "requests": 1,
+      "tokens": 1811,
+      "usd": 0.00091275
+    },
+    {
+      "repairs": 0,
+      "seconds": 9.375,
+      "initial_seconds": 9.26500000001397,
+      "generation_seconds": 1.8589999999967404,
+      "requests": 1,
+      "tokens": 1319,
+      "usd": 0.0004785
+    }
+  ],
+  "cases": [
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "dim_agent",
+      "batch": 0,
+      "published": 10,
+      "description_chars": 73,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_agent.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_agent.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_agent.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "int_billing__subscriptions_enriched",
+      "batch": 0,
+      "published": 19,
+      "description_chars": 830,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_billing__subscriptions_enriched.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 20,
+        "covered": 19,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_billing__subscriptions_enriched.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 20,
+        "covered": 19,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_billing__subscriptions_enriched.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 20,
+        "covered": 19,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "dim_disposition",
+      "batch": 1,
+      "published": 5,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_disposition.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_disposition.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_disposition.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "int_crm__deals_enriched",
+      "batch": 1,
+      "published": 6,
+      "description_chars": 323,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_crm__deals_enriched.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 24,
+        "covered": 5,
+        "missing": 18,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_crm__deals_enriched.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 24,
+        "covered": 9,
+        "missing": 14,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "accepted": true,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_crm__deals_enriched.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 24,
+        "covered": 9,
+        "missing": 14,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_crm__deals_enriched.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 24,
+        "covered": 9,
+        "missing": 14,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "dim_queue",
+      "batch": 2,
+      "published": 7,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_queue.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_queue.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_queue.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "mart_crm__bookings_monthly",
+      "batch": 2,
+      "published": 4,
+      "description_chars": 233,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_crm__bookings_monthly.sql"
+        ],
+        "reference_rows": 1,
+        "expected": 5,
+        "covered": 3,
+        "missing": 2,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_crm__bookings_monthly.sql"
+        ],
+        "reference_rows": 1,
+        "expected": 5,
+        "covered": 3,
+        "missing": 2,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_crm__bookings_monthly.sql"
+        ],
+        "reference_rows": 1,
+        "expected": 5,
+        "covered": 3,
+        "missing": 2,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "fct_agent_day",
+      "batch": 3,
+      "published": 10,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_agent_day.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 10,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_agent_day.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 10,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 2,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_agent_day.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "mart_crm__pipeline_current",
+      "batch": 3,
+      "published": 8,
+      "description_chars": 411,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_crm__pipeline_current.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_crm__pipeline_current.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/mart_crm__pipeline_current.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "fct_contacts",
+      "batch": 4,
+      "published": 19,
+      "description_chars": 77,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_contacts.sql"
+        ],
+        "reference_rows": 23,
+        "expected": 19,
+        "covered": 19,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_contacts.sql"
+        ],
+        "reference_rows": 23,
+        "expected": 19,
+        "covered": 19,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_contacts.sql"
+        ],
+        "reference_rows": 23,
+        "expected": 19,
+        "covered": 19,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "stg_events__product_events",
+      "batch": 4,
+      "published": 6,
+      "description_chars": 196,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events__product_events.sql"
+        ],
+        "reference_rows": 8210,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events__product_events.sql"
+        ],
+        "reference_rows": 8210,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events__product_events.sql"
+        ],
+        "reference_rows": 8210,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "fct_csat",
+      "batch": 5,
+      "published": 10,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_csat.sql"
+        ],
+        "reference_rows": 14,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_csat.sql"
+        ],
+        "reference_rows": 14,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_csat.sql"
+        ],
+        "reference_rows": 14,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "stg_hubspot__companies",
+      "batch": 5,
+      "published": 5,
+      "description_chars": 200,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__companies.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__companies.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__companies.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "metric_abandonment",
+      "batch": 6,
+      "published": 2,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_abandonment.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 6,
+        "covered": 4,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_abandonment.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 6,
+        "covered": 4,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_abandonment.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 6,
+        "covered": 4,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "task": "dim_customers",
+      "batch": 6,
+      "published": 9,
+      "description_chars": 269,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customers.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customers.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 1,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customers.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 9,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "metric_aht",
+      "batch": 7,
+      "published": 2,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_aht.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 5,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_aht.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 5,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_aht.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 5,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "task": "fct_orders",
+      "batch": 7,
+      "published": 10,
+      "description_chars": 283,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 4,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 10,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "metric_csat",
+      "batch": 8,
+      "published": 2,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_csat.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 6,
+        "covered": 3,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_csat.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 6,
+        "covered": 3,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_csat.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 6,
+        "covered": 3,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "stg_hubspot__contacts",
+      "batch": 8,
+      "published": 6,
+      "description_chars": 226,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__contacts.sql"
+        ],
+        "reference_rows": 24,
+        "expected": 10,
+        "covered": 4,
+        "missing": 5,
+        "extra": 1,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__contacts.sql"
+        ],
+        "reference_rows": 24,
+        "expected": 10,
+        "covered": 4,
+        "missing": 5,
+        "extra": 1,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__contacts.sql"
+        ],
+        "reference_rows": 24,
+        "expected": 10,
+        "covered": 4,
+        "missing": 5,
+        "extra": 1,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "metric_fcr",
+      "batch": 9,
+      "published": 1,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_fcr.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 2,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_fcr.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 2,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_fcr.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 2,
+        "missing": 1,
+        "extra": 1,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "stg_hubspot__deals",
+      "batch": 9,
+      "published": 8,
+      "description_chars": 444,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deals.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 10,
+        "covered": 6,
+        "missing": 2,
+        "extra": 6,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deals.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 10,
+        "covered": 6,
+        "missing": 2,
+        "extra": 6,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_hubspot__deals.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 10,
+        "covered": 6,
+        "missing": 2,
+        "extra": 6,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "metric_occupancy",
+      "batch": 10,
+      "published": 2,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_occupancy.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 3,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_occupancy.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 3,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_occupancy.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 3,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "task": "int_orders_enriched",
+      "batch": 10,
+      "published": 10,
+      "description_chars": 273,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_orders_enriched.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_orders_enriched.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_orders_enriched.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "metric_sla",
+      "batch": 11,
+      "published": 2,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_sla.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 6,
+        "covered": 4,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_sla.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 6,
+        "covered": 4,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/metric_sla.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 6,
+        "covered": 4,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Lifewitdata/healthcare-benefits-analytics-engineering",
+      "task": "int_assessment_pivoted",
+      "batch": 11,
+      "published": 3,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_assessment_pivoted.sql"
+        ],
+        "reference_rows": 1466,
+        "expected": 10,
+        "covered": 7,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_assessment_pivoted.sql"
+        ],
+        "reference_rows": 1466,
+        "expected": 10,
+        "covered": 7,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_assessment_pivoted.sql"
+        ],
+        "reference_rows": 1466,
+        "expected": 10,
+        "covered": 7,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_agent_shifts",
+      "batch": 12,
+      "published": 1,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_agent_shifts.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 5,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_agent_shifts.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 5,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_agent_shifts.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 5,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Lifewitdata/healthcare-benefits-analytics-engineering",
+      "task": "int_journey_enriched",
+      "batch": 12,
+      "published": 3,
+      "description_chars": 67,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_journey_enriched.sql"
+        ],
+        "reference_rows": 2500,
+        "expected": 19,
+        "covered": 19,
+        "missing": 0,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_journey_enriched.sql"
+        ],
+        "reference_rows": 2500,
+        "expected": 19,
+        "covered": 19,
+        "missing": 0,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_journey_enriched.sql"
+        ],
+        "reference_rows": 2500,
+        "expected": 19,
+        "covered": 19,
+        "missing": 0,
+        "extra": 1,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_agents",
+      "batch": 13,
+      "published": 3,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_agents.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_agents.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_agents.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 7,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "task": "stg_customers",
+      "batch": 13,
+      "published": 5,
+      "description_chars": 132,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_canonical_disposition",
+      "batch": 14,
+      "published": 1,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_canonical_disposition.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 4,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_canonical_disposition.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 4,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_canonical_disposition.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 4,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "stg_stripe__customers",
+      "batch": 14,
+      "published": 5,
+      "description_chars": 191,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__customers.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__customers.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__customers.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_channel_map",
+      "batch": 15,
+      "published": 1,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_channel_map.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_channel_map.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_channel_map.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "Kasuntharu/finance_dw",
+      "task": "dim_organizations",
+      "batch": 15,
+      "published": 4,
+      "description_chars": 149,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_organizations.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_organizations.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 1,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_organizations.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 4,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_clients",
+      "batch": 16,
+      "published": 1,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_clients.sql"
+        ],
+        "reference_rows": 2,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_clients.sql"
+        ],
+        "reference_rows": 2,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_clients.sql"
+        ],
+        "reference_rows": 2,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "Kasuntharu/finance_dw",
+      "task": "stg_organizations",
+      "batch": 16,
+      "published": 4,
+      "description_chars": 188,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_organizations.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_organizations.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_organizations.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_contacts",
+      "batch": 17,
+      "published": 4,
+      "description_chars": 56,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_contacts.sql"
+        ],
+        "reference_rows": 23,
+        "expected": 14,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_contacts.sql"
+        ],
+        "reference_rows": 23,
+        "expected": 14,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_contacts.sql"
+        ],
+        "reference_rows": 23,
+        "expected": 14,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "stg_stripe__invoices",
+      "batch": 17,
+      "published": 9,
+      "description_chars": 407,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__invoices.sql"
+        ],
+        "reference_rows": 33,
+        "expected": 10,
+        "covered": 7,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__invoices.sql"
+        ],
+        "reference_rows": 33,
+        "expected": 10,
+        "covered": 7,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__invoices.sql"
+        ],
+        "reference_rows": 33,
+        "expected": 10,
+        "covered": 7,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_disposition_map",
+      "batch": 18,
+      "published": 1,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_disposition_map.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_disposition_map.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_disposition_map.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "task": "stg_orders",
+      "batch": 18,
+      "published": 6,
+      "description_chars": 162,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_queues",
+      "batch": 19,
+      "published": 2,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_queues.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_queues.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_queues.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Lifewitdata/healthcare-benefits-analytics-engineering",
+      "task": "stg_assessments",
+      "batch": 19,
+      "published": 5,
+      "description_chars": 73,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_assessments.sql"
+        ],
+        "reference_rows": 2387,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_assessments.sql"
+        ],
+        "reference_rows": 2387,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_assessments.sql"
+        ],
+        "reference_rows": 2387,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "jabrunin001/charge-contract",
+      "task": "dim_patient_account",
+      "batch": 20,
+      "published": 1,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_patient_account.sql"
+        ],
+        "reference_rows": 3,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_patient_account.sql"
+        ],
+        "reference_rows": 3,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_patient_account.sql"
+        ],
+        "reference_rows": 3,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "kratos0722/contact-center-analytics",
+      "task": "stg_surveys",
+      "batch": 20,
+      "published": 2,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_surveys.sql"
+        ],
+        "reference_rows": 14,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_surveys.sql"
+        ],
+        "reference_rows": 14,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_surveys.sql"
+        ],
+        "reference_rows": 14,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "jabrunin001/charge-contract",
+      "task": "fct_payments",
+      "batch": 21,
+      "published": 2,
+      "description_chars": 0,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_payments.sql"
+        ],
+        "reference_rows": 2,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_payments.sql"
+        ],
+        "reference_rows": 2,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_payments.sql"
+        ],
+        "reference_rows": 2,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "Lifewitdata/healthcare-benefits-analytics-engineering",
+      "task": "stg_member_journey",
+      "batch": 21,
+      "published": 3,
+      "description_chars": 12,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_member_journey.sql"
+        ],
+        "reference_rows": 2500,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_member_journey.sql"
+        ],
+        "reference_rows": 2500,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_member_journey.sql"
+        ],
+        "reference_rows": 2500,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "alwyndsouza/dbt-contracts-demo",
+      "task": "stg_products",
+      "batch": 22,
+      "published": 4,
+      "description_chars": 94,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "casts": 1,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "rirts/saas-warehouse-dbt-duckdb",
+      "task": "stg_stripe__subscriptions",
+      "batch": 22,
+      "published": 11,
+      "description_chars": 496,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__subscriptions.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 16,
+        "covered": 8,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__subscriptions.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 16,
+        "covered": 8,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_stripe__subscriptions.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 16,
+        "covered": 8,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Kasuntharu/finance_dw",
+      "task": "stg_transactions",
+      "batch": 23,
+      "published": 8,
+      "description_chars": 353,
+      "initial": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_transactions.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 9,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "revised": null,
+      "accepted": false,
+      "selected": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_transactions.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 9,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "casts": 0,
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_transactions.sql"
+        ],
+        "reference_rows": 1000,
+        "expected": 9,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    }
+  ]
+}
