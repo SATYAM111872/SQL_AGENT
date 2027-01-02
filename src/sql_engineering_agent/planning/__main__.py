@@ -114,6 +114,32 @@ def execute(project, name, task, output, client):
     return report
 
 
+def interface_run(output, contract, client, revise):
+    from ..interface.runner import choose, draft, run_dbt
+
+    run = "interface-" + output.name
+    sql = draft(client, [contract], output / "request", run)[0]
+    chosen = choose(client, output, contract, sql, run, allow_repair=revise)
+    selection = load(output / "selection.json")
+    evidence = selection["revision"] if selection["accepted"] else selection["first"]
+    execution = run_dbt(output, contract, chosen, client.cfg)
+    state = load(output / "initial/checkpoint.json")
+    issues = list(evidence["issues"])
+    if not execution["ran"] or state["status"] != "passed":
+        issues.append(execution["error"] or state["reason"])
+    valid = evidence["ok"] and not issues and not execution["missing"] and not execution["extra"]
+    checks = dict(
+        status="checks_passed" if valid else "needs_review",
+        issues=issues,
+        execution=execution,
+        **selection,
+    )
+    prediction = output / "initial/prediction.json"
+    save(output / "selected.json", load(prediction) if prediction.is_file() else {})
+    save(output / "checks.json", checks)
+    return checks
+
+
 def profiled_run(args, root, doc, output, client):
     from ..contextual import runner
 
@@ -123,9 +149,15 @@ def profiled_run(args, root, doc, output, client):
         source = Path(tmp) / "source"
         stage(source, args.database, args.input, doc, args.objective)
         contract = runner.stage(source, root, name, output / "task")
+    if args.interface:
+        from ..interface.evidence import build
+
+        contract = build(root, contract)
     if client is None:
         return contract
     save(output / "contract.json", contract)
+    if args.interface:
+        return interface_run(output, contract, client, args.revise)
     sql = runner.request(client, [contract], output / "request", "profile-" + output.name)[0]
     before = runner.execute(output / "task", contract, sql, output / "initial", client.cfg)
     fix = None
@@ -187,6 +219,11 @@ def main(argv=None):
         "--profile", action="store_true", help="Include aggregate evidence from the selected inputs"
     )
     parser.add_argument(
+        "--interface",
+        action="store_true",
+        help="Profile inputs, plan field mappings and check proposed SQL before dbt",
+    )
+    parser.add_argument(
         "--revise",
         action="store_true",
         help="Allow one additional proposal for execution or field errors in profile mode",
@@ -216,6 +253,12 @@ def main(argv=None):
         help="Existing model with relevant DECIMAL casts, repeat as needed",
     )
     args = parser.parse_args(argv)
+    if args.interface:
+        if args.review_types or args.money_types:
+            parser.error(
+                "--interface handles declared types separately from --review-types and --money-types"
+            )
+        args.profile = True
     if args.currency_example and not args.money_types:
         parser.error("--currency-example requires --money-types")
     if args.money_types and not args.model.startswith("stg_"):

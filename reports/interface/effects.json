@@ -1,0 +1,2253 @@
+{
+  "study": "d256f69f86f2944c57c0b3d790dd9923f862cf173e0892b38cb398d4c1b7bcf9",
+  "summary": {
+    "baseline": {
+      "scheduled": 40,
+      "attempted": 40,
+      "graded": 40,
+      "upstream_credit": null,
+      "compiled": 40,
+      "ran": 40,
+      "strict": 15,
+      "exact_schema": 18,
+      "covered": 260,
+      "expected": 328,
+      "missing": 36,
+      "extra": 0,
+      "wrong_types": 32,
+      "changed": 40,
+      "accuracy": 0.375,
+      "coverage": 0.7926829268292683
+    },
+    "baseline_local": {
+      "scheduled": 40,
+      "attempted": 40,
+      "graded": 40,
+      "upstream_credit": null,
+      "compiled": 40,
+      "ran": 40,
+      "strict": 15,
+      "exact_schema": 18,
+      "covered": 260,
+      "expected": 328,
+      "missing": 36,
+      "extra": 0,
+      "wrong_types": 32,
+      "changed": 40,
+      "accuracy": 0.375,
+      "coverage": 0.7926829268292683
+    },
+    "draft": {
+      "scheduled": 40,
+      "attempted": 40,
+      "graded": 40,
+      "upstream_credit": null,
+      "compiled": 40,
+      "ran": 40,
+      "strict": 17,
+      "exact_schema": 19,
+      "covered": 263,
+      "expected": 328,
+      "missing": 36,
+      "extra": 0,
+      "wrong_types": 29,
+      "changed": 40,
+      "accuracy": 0.425,
+      "coverage": 0.801829268292683
+    },
+    "local": {
+      "scheduled": 40,
+      "attempted": 40,
+      "graded": 40,
+      "upstream_credit": null,
+      "compiled": 40,
+      "ran": 40,
+      "strict": 17,
+      "exact_schema": 19,
+      "covered": 263,
+      "expected": 328,
+      "missing": 36,
+      "extra": 0,
+      "wrong_types": 29,
+      "changed": 40,
+      "accuracy": 0.425,
+      "coverage": 0.801829268292683
+    },
+    "interface": {
+      "scheduled": 40,
+      "attempted": 40,
+      "graded": 40,
+      "upstream_credit": null,
+      "compiled": 40,
+      "ran": 40,
+      "strict": 17,
+      "exact_schema": 19,
+      "covered": 263,
+      "expected": 328,
+      "missing": 36,
+      "extra": 0,
+      "wrong_types": 29,
+      "changed": 40,
+      "accuracy": 0.425,
+      "coverage": 0.801829268292683
+    }
+  },
+  "transitions": {
+    "baseline-baseline_local": {
+      "fixed": [],
+      "lost": [],
+      "retained": [
+        "quantameridian/analytics-engineering-service-mart/dim_service_category",
+        "quantameridian/analytics-engineering-service-mart/dim_team",
+        "redefiningatta/analytics_engineering_lab/dim_customer",
+        "quantameridian/analytics-engineering-service-mart/fact_service_event",
+        "Harshal131/ravenstack_retention_analytics/int_usage_enriched",
+        "quantameridian/analytics-engineering-service-mart/stg_case_categories",
+        "ghadfield32/dbt_master/dim_locations",
+        "ghadfield32/dbt_master/dim_payment_types",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__churn_events",
+        "redefiningatta/analytics_engineering_lab/stg_customers",
+        "JimmyTRMT/Plant_Telemetry_Analytics/dim_sites",
+        "ghadfield32/dbt_master/stg_payment_types",
+        "ghadfield32/dbt_master/stg_rate_codes",
+        "quantameridian/analytics-engineering-service-mart/stg_teams",
+        "ghadfield32/dbt_master/stg_taxi_zones"
+      ],
+      "neither": [
+        "Harshal131/ravenstack_retention_analytics/int_account_monthly_usage",
+        "Harshal131/ravenstack_retention_analytics/int_account_support_summary",
+        "Harshal131/ravenstack_retention_analytics/int_subscription_enriched",
+        "redefiningatta/analytics_engineering_lab/dim_product",
+        "redefiningatta/analytics_engineering_lab/fct_sales",
+        "quantameridian/analytics-engineering-service-mart/int_service_event_sequence",
+        "redefiningatta/analytics_engineering_lab/int_sales_order_items",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__accounts",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_accounts",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_customers",
+        "quantameridian/analytics-engineering-service-mart/stg_cases",
+        "redefiningatta/analytics_engineering_lab/stg_order_items",
+        "JimmyTRMT/Plant_Telemetry_Analytics/dim_tags",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__feature_usage",
+        "quantameridian/analytics-engineering-service-mart/stg_service_events",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_merchants",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_transactions",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__subscriptions",
+        "quantameridian/analytics-engineering-service-mart/stg_targets",
+        "redefiningatta/analytics_engineering_lab/stg_orders",
+        "JimmyTRMT/Plant_Telemetry_Analytics/stg_sites",
+        "redefiningatta/analytics_engineering_lab/stg_products",
+        "JimmyTRMT/Plant_Telemetry_Analytics/stg_tags",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__support_tickets",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_watchlists"
+      ]
+    },
+    "baseline-draft": {
+      "fixed": [
+        "Harshal131/ravenstack_retention_analytics/int_account_monthly_usage",
+        "Harshal131/ravenstack_retention_analytics/int_account_support_summary",
+        "quantameridian/analytics-engineering-service-mart/stg_service_events"
+      ],
+      "lost": [
+        "redefiningatta/analytics_engineering_lab/dim_customer"
+      ],
+      "retained": [
+        "quantameridian/analytics-engineering-service-mart/dim_service_category",
+        "quantameridian/analytics-engineering-service-mart/dim_team",
+        "quantameridian/analytics-engineering-service-mart/fact_service_event",
+        "Harshal131/ravenstack_retention_analytics/int_usage_enriched",
+        "quantameridian/analytics-engineering-service-mart/stg_case_categories",
+        "ghadfield32/dbt_master/dim_locations",
+        "ghadfield32/dbt_master/dim_payment_types",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__churn_events",
+        "redefiningatta/analytics_engineering_lab/stg_customers",
+        "JimmyTRMT/Plant_Telemetry_Analytics/dim_sites",
+        "ghadfield32/dbt_master/stg_payment_types",
+        "ghadfield32/dbt_master/stg_rate_codes",
+        "quantameridian/analytics-engineering-service-mart/stg_teams",
+        "ghadfield32/dbt_master/stg_taxi_zones"
+      ],
+      "neither": [
+        "Harshal131/ravenstack_retention_analytics/int_subscription_enriched",
+        "redefiningatta/analytics_engineering_lab/dim_product",
+        "redefiningatta/analytics_engineering_lab/fct_sales",
+        "quantameridian/analytics-engineering-service-mart/int_service_event_sequence",
+        "redefiningatta/analytics_engineering_lab/int_sales_order_items",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__accounts",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_accounts",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_customers",
+        "quantameridian/analytics-engineering-service-mart/stg_cases",
+        "redefiningatta/analytics_engineering_lab/stg_order_items",
+        "JimmyTRMT/Plant_Telemetry_Analytics/dim_tags",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__feature_usage",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_merchants",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_transactions",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__subscriptions",
+        "quantameridian/analytics-engineering-service-mart/stg_targets",
+        "redefiningatta/analytics_engineering_lab/stg_orders",
+        "JimmyTRMT/Plant_Telemetry_Analytics/stg_sites",
+        "redefiningatta/analytics_engineering_lab/stg_products",
+        "JimmyTRMT/Plant_Telemetry_Analytics/stg_tags",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__support_tickets",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_watchlists"
+      ]
+    },
+    "draft-local": {
+      "fixed": [],
+      "lost": [],
+      "retained": [
+        "Harshal131/ravenstack_retention_analytics/int_account_monthly_usage",
+        "quantameridian/analytics-engineering-service-mart/dim_service_category",
+        "Harshal131/ravenstack_retention_analytics/int_account_support_summary",
+        "quantameridian/analytics-engineering-service-mart/dim_team",
+        "quantameridian/analytics-engineering-service-mart/fact_service_event",
+        "Harshal131/ravenstack_retention_analytics/int_usage_enriched",
+        "quantameridian/analytics-engineering-service-mart/stg_case_categories",
+        "ghadfield32/dbt_master/dim_locations",
+        "ghadfield32/dbt_master/dim_payment_types",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__churn_events",
+        "redefiningatta/analytics_engineering_lab/stg_customers",
+        "JimmyTRMT/Plant_Telemetry_Analytics/dim_sites",
+        "quantameridian/analytics-engineering-service-mart/stg_service_events",
+        "ghadfield32/dbt_master/stg_payment_types",
+        "ghadfield32/dbt_master/stg_rate_codes",
+        "quantameridian/analytics-engineering-service-mart/stg_teams",
+        "ghadfield32/dbt_master/stg_taxi_zones"
+      ],
+      "neither": [
+        "redefiningatta/analytics_engineering_lab/dim_customer",
+        "Harshal131/ravenstack_retention_analytics/int_subscription_enriched",
+        "redefiningatta/analytics_engineering_lab/dim_product",
+        "redefiningatta/analytics_engineering_lab/fct_sales",
+        "quantameridian/analytics-engineering-service-mart/int_service_event_sequence",
+        "redefiningatta/analytics_engineering_lab/int_sales_order_items",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__accounts",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_accounts",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_customers",
+        "quantameridian/analytics-engineering-service-mart/stg_cases",
+        "redefiningatta/analytics_engineering_lab/stg_order_items",
+        "JimmyTRMT/Plant_Telemetry_Analytics/dim_tags",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__feature_usage",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_merchants",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_transactions",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__subscriptions",
+        "quantameridian/analytics-engineering-service-mart/stg_targets",
+        "redefiningatta/analytics_engineering_lab/stg_orders",
+        "JimmyTRMT/Plant_Telemetry_Analytics/stg_sites",
+        "redefiningatta/analytics_engineering_lab/stg_products",
+        "JimmyTRMT/Plant_Telemetry_Analytics/stg_tags",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__support_tickets",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_watchlists"
+      ]
+    },
+    "local-interface": {
+      "fixed": [],
+      "lost": [],
+      "retained": [
+        "Harshal131/ravenstack_retention_analytics/int_account_monthly_usage",
+        "quantameridian/analytics-engineering-service-mart/dim_service_category",
+        "Harshal131/ravenstack_retention_analytics/int_account_support_summary",
+        "quantameridian/analytics-engineering-service-mart/dim_team",
+        "quantameridian/analytics-engineering-service-mart/fact_service_event",
+        "Harshal131/ravenstack_retention_analytics/int_usage_enriched",
+        "quantameridian/analytics-engineering-service-mart/stg_case_categories",
+        "ghadfield32/dbt_master/dim_locations",
+        "ghadfield32/dbt_master/dim_payment_types",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__churn_events",
+        "redefiningatta/analytics_engineering_lab/stg_customers",
+        "JimmyTRMT/Plant_Telemetry_Analytics/dim_sites",
+        "quantameridian/analytics-engineering-service-mart/stg_service_events",
+        "ghadfield32/dbt_master/stg_payment_types",
+        "ghadfield32/dbt_master/stg_rate_codes",
+        "quantameridian/analytics-engineering-service-mart/stg_teams",
+        "ghadfield32/dbt_master/stg_taxi_zones"
+      ],
+      "neither": [
+        "redefiningatta/analytics_engineering_lab/dim_customer",
+        "Harshal131/ravenstack_retention_analytics/int_subscription_enriched",
+        "redefiningatta/analytics_engineering_lab/dim_product",
+        "redefiningatta/analytics_engineering_lab/fct_sales",
+        "quantameridian/analytics-engineering-service-mart/int_service_event_sequence",
+        "redefiningatta/analytics_engineering_lab/int_sales_order_items",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__accounts",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_accounts",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_customers",
+        "quantameridian/analytics-engineering-service-mart/stg_cases",
+        "redefiningatta/analytics_engineering_lab/stg_order_items",
+        "JimmyTRMT/Plant_Telemetry_Analytics/dim_tags",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__feature_usage",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_merchants",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_transactions",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__subscriptions",
+        "quantameridian/analytics-engineering-service-mart/stg_targets",
+        "redefiningatta/analytics_engineering_lab/stg_orders",
+        "JimmyTRMT/Plant_Telemetry_Analytics/stg_sites",
+        "redefiningatta/analytics_engineering_lab/stg_products",
+        "JimmyTRMT/Plant_Telemetry_Analytics/stg_tags",
+        "Harshal131/ravenstack_retention_analytics/stg_ravenstack__support_tickets",
+        "phamhoangtuan/fin-crime-dbt-learning/stg_watchlists"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "int_account_monthly_usage",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_account_monthly_usage.sql"
+        ],
+        "reference_rows": 10182,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_account_monthly_usage.sql"
+        ],
+        "reference_rows": 10182,
+        "expected": 9,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_account_monthly_usage.sql"
+        ],
+        "reference_rows": 10182,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "dim_service_category",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_service_category.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_service_category.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_service_category.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "int_account_support_summary",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_account_support_summary.sql"
+        ],
+        "reference_rows": 492,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_account_support_summary.sql"
+        ],
+        "reference_rows": 492,
+        "expected": 8,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_account_support_summary.sql"
+        ],
+        "reference_rows": 492,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "dim_team",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_team.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_team.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_team.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "redefiningatta/analytics_engineering_lab",
+      "task": "dim_customer",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customer.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 2,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customer.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_customer.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 2,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "int_subscription_enriched",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_subscription_enriched.sql"
+        ],
+        "reference_rows": 5000,
+        "expected": 19,
+        "covered": 11,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_subscription_enriched.sql"
+        ],
+        "reference_rows": 5000,
+        "expected": 19,
+        "covered": 9,
+        "missing": 10,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_subscription_enriched.sql"
+        ],
+        "reference_rows": 5000,
+        "expected": 19,
+        "covered": 11,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "redefiningatta/analytics_engineering_lab",
+      "task": "dim_product",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_product.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 3,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_product.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 3,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_product.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 3,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "fact_service_event",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_service_event.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_service_event.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fact_service_event.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 13,
+        "covered": 13,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "redefiningatta/analytics_engineering_lab",
+      "task": "fct_sales",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 15,
+        "covered": 13,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 15,
+        "covered": 13,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 15,
+        "covered": 13,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "int_service_event_sequence",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_service_event_sequence.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 13,
+        "covered": 5,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_service_event_sequence.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 13,
+        "covered": 5,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_service_event_sequence.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 13,
+        "covered": 5,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "int_usage_enriched",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_usage_enriched.sql"
+        ],
+        "reference_rows": 25000,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_usage_enriched.sql"
+        ],
+        "reference_rows": 25000,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_usage_enriched.sql"
+        ],
+        "reference_rows": 25000,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "redefiningatta/analytics_engineering_lab",
+      "task": "int_sales_order_items",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_sales_order_items.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 20,
+        "covered": 11,
+        "missing": 5,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_sales_order_items.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 20,
+        "covered": 11,
+        "missing": 5,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_sales_order_items.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 20,
+        "covered": 11,
+        "missing": 5,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "stg_ravenstack__accounts",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__accounts.sql"
+        ],
+        "reference_rows": 500,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__accounts.sql"
+        ],
+        "reference_rows": 500,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__accounts.sql"
+        ],
+        "reference_rows": 500,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "stg_case_categories",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_case_categories.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_case_categories.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_case_categories.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "phamhoangtuan/fin-crime-dbt-learning",
+      "task": "stg_accounts",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 300,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 300,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_accounts.sql"
+        ],
+        "reference_rows": 300,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "ghadfield32/dbt_master",
+      "task": "dim_locations",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_locations.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_locations.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_locations.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "phamhoangtuan/fin-crime-dbt-learning",
+      "task": "stg_customers",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 200,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 200,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 200,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "ghadfield32/dbt_master",
+      "task": "dim_payment_types",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_payment_types.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_payment_types.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_payment_types.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "stg_ravenstack__churn_events",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__churn_events.sql"
+        ],
+        "reference_rows": 600,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__churn_events.sql"
+        ],
+        "reference_rows": 600,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__churn_events.sql"
+        ],
+        "reference_rows": 600,
+        "expected": 9,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "stg_cases",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_cases.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 10,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_cases.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 6,
+        "missing": 6,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_cases.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 12,
+        "covered": 10,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "redefiningatta/analytics_engineering_lab",
+      "task": "stg_customers",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "JimmyTRMT/Plant_Telemetry_Analytics",
+      "task": "dim_sites",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_sites.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_sites.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_sites.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "redefiningatta/analytics_engineering_lab",
+      "task": "stg_order_items",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 6,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 6,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 17,
+        "expected": 6,
+        "covered": 3,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "JimmyTRMT/Plant_Telemetry_Analytics",
+      "task": "dim_tags",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_tags.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_tags.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_tags.sql"
+        ],
+        "reference_rows": 32,
+        "expected": 10,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "stg_ravenstack__feature_usage",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__feature_usage.sql"
+        ],
+        "reference_rows": 25000,
+        "expected": 8,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__feature_usage.sql"
+        ],
+        "reference_rows": 25000,
+        "expected": 8,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__feature_usage.sql"
+        ],
+        "reference_rows": 25000,
+        "expected": 8,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "stg_service_events",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_service_events.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_service_events.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_service_events.sql"
+        ],
+        "reference_rows": 61,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "phamhoangtuan/fin-crime-dbt-learning",
+      "task": "stg_merchants",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_merchants.sql"
+        ],
+        "reference_rows": 50,
+        "expected": 5,
+        "covered": 2,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_merchants.sql"
+        ],
+        "reference_rows": 50,
+        "expected": 5,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_merchants.sql"
+        ],
+        "reference_rows": 50,
+        "expected": 5,
+        "covered": 2,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "ghadfield32/dbt_master",
+      "task": "stg_payment_types",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payment_types.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payment_types.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_payment_types.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "phamhoangtuan/fin-crime-dbt-learning",
+      "task": "stg_transactions",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_transactions.sql"
+        ],
+        "reference_rows": 500,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_transactions.sql"
+        ],
+        "reference_rows": 500,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_transactions.sql"
+        ],
+        "reference_rows": 500,
+        "expected": 10,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "ghadfield32/dbt_master",
+      "task": "stg_rate_codes",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_rate_codes.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_rate_codes.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_rate_codes.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "stg_ravenstack__subscriptions",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__subscriptions.sql"
+        ],
+        "reference_rows": 5000,
+        "expected": 14,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__subscriptions.sql"
+        ],
+        "reference_rows": 5000,
+        "expected": 14,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__subscriptions.sql"
+        ],
+        "reference_rows": 5000,
+        "expected": 14,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "stg_targets",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_targets.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_targets.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_targets.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 7,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "redefiningatta/analytics_engineering_lab",
+      "task": "stg_orders",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 15,
+        "expected": 5,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": false
+      }
+    },
+    {
+      "repo": "JimmyTRMT/Plant_Telemetry_Analytics",
+      "task": "stg_sites",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_sites.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_sites.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_sites.sql"
+        ],
+        "reference_rows": 4,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "redefiningatta/analytics_engineering_lab",
+      "task": "stg_products",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 6,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "JimmyTRMT/Plant_Telemetry_Analytics",
+      "task": "stg_tags",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_tags.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 8,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_tags.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 8,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_tags.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 8,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "Harshal131/ravenstack_retention_analytics",
+      "task": "stg_ravenstack__support_tickets",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__support_tickets.sql"
+        ],
+        "reference_rows": 2000,
+        "expected": 9,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__support_tickets.sql"
+        ],
+        "reference_rows": 2000,
+        "expected": 9,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_ravenstack__support_tickets.sql"
+        ],
+        "reference_rows": 2000,
+        "expected": 9,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "quantameridian/analytics-engineering-service-mart",
+      "task": "stg_teams",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_teams.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_teams.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_teams.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 8,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    },
+    {
+      "repo": "phamhoangtuan/fin-crime-dbt-learning",
+      "task": "stg_watchlists",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_watchlists.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_watchlists.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_watchlists.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 6,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      }
+    },
+    {
+      "repo": "ghadfield32/dbt_master",
+      "task": "stg_taxi_zones",
+      "draft": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_taxi_zones.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "baseline_local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_taxi_zones.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "local": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_taxi_zones.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "files": {
+    "interface_pool.json": "473effdc46076637fed02190cd11ebd323aa856821468c95c89930e47ac5f7b9",
+    "interface_tasks.json": "03382c1c4df09dfa8459bf3942c875a308435d3eb4dd805a36fe06b15a276eff",
+    "interface_trial.py": "e391d5ff21582ef9a9a0730c02e2ec53c0eccd6d2dd9224a7b313b5dcaebe427",
+    "interface_tasks.py": "09b53b90176f367d0e7211ef6bbd689185f43ef665bfc89ae915066c64ba8ac2",
+    "context_release.json": "9ecee9c450af8b01b7cdfa1ffac322d6f37254147771065073ae6a17b7173571",
+    "interface_protocol.md": "9bbba58c8932ad60302e5615d47b0876df401656f0fe5e99cf961dadd603a4db",
+    "__init__.py": "f0d86c68aa4da56a5159080dbe4f8b7f62c30177024fa0bf54f1c2e4432e954a",
+    "evidence.py": "e4a33b900719b2172ca2db2fb08b6011a94456616fc727c2bd1c1c4b8e601712",
+    "preflight.py": "e4afa2c85c2edeb8e4c2afb3e6227c1a7b39497970dc73d3bb5ad357f8a76b92",
+    "runner.py": "b268cf4af726b48606612349c9494b01a798267c4c34aea897f5348d5fd90cc1"
+  },
+  "repairs": 6,
+  "pairs": [
+    [
+      "Harshal131/ravenstack_retention_analytics/int_account_monthly_usage",
+      "quantameridian/analytics-engineering-service-mart/dim_service_category"
+    ],
+    [
+      "Harshal131/ravenstack_retention_analytics/int_account_support_summary",
+      "quantameridian/analytics-engineering-service-mart/dim_team"
+    ],
+    [
+      "redefiningatta/analytics_engineering_lab/dim_customer",
+      "Harshal131/ravenstack_retention_analytics/int_subscription_enriched"
+    ],
+    [
+      "redefiningatta/analytics_engineering_lab/dim_product",
+      "quantameridian/analytics-engineering-service-mart/fact_service_event"
+    ],
+    [
+      "redefiningatta/analytics_engineering_lab/fct_sales",
+      "quantameridian/analytics-engineering-service-mart/int_service_event_sequence"
+    ],
+    [
+      "Harshal131/ravenstack_retention_analytics/int_usage_enriched",
+      "redefiningatta/analytics_engineering_lab/int_sales_order_items"
+    ],
+    [
+      "Harshal131/ravenstack_retention_analytics/stg_ravenstack__accounts",
+      "quantameridian/analytics-engineering-service-mart/stg_case_categories"
+    ],
+    [
+      "phamhoangtuan/fin-crime-dbt-learning/stg_accounts",
+      "ghadfield32/dbt_master/dim_locations"
+    ],
+    [
+      "phamhoangtuan/fin-crime-dbt-learning/stg_customers",
+      "ghadfield32/dbt_master/dim_payment_types"
+    ],
+    [
+      "Harshal131/ravenstack_retention_analytics/stg_ravenstack__churn_events",
+      "quantameridian/analytics-engineering-service-mart/stg_cases"
+    ],
+    [
+      "redefiningatta/analytics_engineering_lab/stg_customers",
+      "JimmyTRMT/Plant_Telemetry_Analytics/dim_sites"
+    ],
+    [
+      "redefiningatta/analytics_engineering_lab/stg_order_items",
+      "JimmyTRMT/Plant_Telemetry_Analytics/dim_tags"
+    ],
+    [
+      "Harshal131/ravenstack_retention_analytics/stg_ravenstack__feature_usage",
+      "quantameridian/analytics-engineering-service-mart/stg_service_events"
+    ],
+    [
+      "phamhoangtuan/fin-crime-dbt-learning/stg_merchants",
+      "ghadfield32/dbt_master/stg_payment_types"
+    ],
+    [
+      "phamhoangtuan/fin-crime-dbt-learning/stg_transactions",
+      "ghadfield32/dbt_master/stg_rate_codes"
+    ],
+    [
+      "Harshal131/ravenstack_retention_analytics/stg_ravenstack__subscriptions",
+      "quantameridian/analytics-engineering-service-mart/stg_targets"
+    ],
+    [
+      "redefiningatta/analytics_engineering_lab/stg_orders",
+      "JimmyTRMT/Plant_Telemetry_Analytics/stg_sites"
+    ],
+    [
+      "redefiningatta/analytics_engineering_lab/stg_products",
+      "JimmyTRMT/Plant_Telemetry_Analytics/stg_tags"
+    ],
+    [
+      "Harshal131/ravenstack_retention_analytics/stg_ravenstack__support_tickets",
+      "quantameridian/analytics-engineering-service-mart/stg_teams"
+    ],
+    [
+      "phamhoangtuan/fin-crime-dbt-learning/stg_watchlists",
+      "ghadfield32/dbt_master/stg_taxi_zones"
+    ]
+  ]
+}

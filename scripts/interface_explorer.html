@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dbt model reconstruction · Paired evaluation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f1;color:#182f32;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:40px 4%}h1{font:500 clamp(32px,5vw,54px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:12px 0}
+header{border-top:4px solid;padding-top:18px}small,th,label{font-size:12px;font-weight:650;letter-spacing:.07em;text-transform:uppercase}
+p{max-width:79ch;color:#536265}section,.summary,.controls{display:flex;gap:14px;flex-wrap:wrap}
+.controls{margin:26px 0 18px}label{flex:1;min-width:190px}select{display:block;width:100%;text-overflow:ellipsis;margin-top:5px;background:white;border:1px solid #9badab;border-radius:5px;padding:11px;font-size:15px;color:inherit}
+article{flex:1;min-width:215px;padding:18px 22px;border-radius:8px;background:#e2eae8}
+article:last-child{background:#113f40;color:#fff}h2{font-size:19px;margin:0 0 12px}
+strong{display:block;font-size:29px;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.summary div{flex:1;white-space:nowrap}.summary small{display:block;opacity:.83;letter-spacing:.02em}
+meter{width:100%;height:13px}meter::-webkit-meter-bar{background:#c9d3d1;border:none}
+meter::-webkit-meter-optimum-value{background:#2c7670}article:last-child meter::-webkit-meter-optimum-value{background:#86e7bb}
+#count{margin:18px 0;font-weight:600}.paper{overflow:auto;border-radius:8px;border:1px solid #d5dcd7;background:#fff}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{padding:12px 16px;border-bottom:1px solid #dde3e0}
+th{background:#e7ebe6;white-space:nowrap}td:first-child{font-weight:600}td span{display:block;color:#586a6c;font-weight:400;font-size:12px}
+.fixed{color:#026a50}.lost{color:#ae392c}.retained{color:#275d9a}td:last-child{font-weight:650}
+</style>
+<main><header><small>SQL engineering agent &nbsp; / &nbsp; Paired evaluation</small>
+<h1>Which dbt models improved?</h1>
+<p>A strict match requires a changed model, a successful run, an exact typed schema and all rows with duplicates preserved. Field coverage counts correct names and types across the selected tasks.</p></header>
+<div class="controls">
+<label>Compare from<select id="a"></select></label><label>Compare to<select id="b"></select></label>
+<label>Project<select id="repo"><option value="">All six projects</option></select></label>
+<label>Outcome<select id="filter"><option value="">All outcomes</option><option>Fixed</option><option>Lost</option><option>Retained</option><option>Neither</option></select></label>
+</div>
+<section aria-live="polite"></section><div id="count"></div>
+<div class="paper"><table><thead><tr><th>Model and project</th><th>From</th><th>To</th><th>Change</th></tr></thead><tbody></tbody></table></div>
+<p>Local checks can correct aliases and reversible declared types. The final policy also allows a targeted revision. The intermediate stages replay the original proposals. A field count excludes surplus fields, which still fail strict grading. Filtered results are descriptive.</p></main>
+<script>
+const data=__CASES__, names=['Profiling baseline','Baseline + local checks','Interface draft','Draft + local checks','Final interface'];
+const q=s=>document.querySelector(s), a=q('#a'),b=q('#b'),repo=q('#repo'),filter=q('#filter');
+names.forEach((v,i)=>[a,b].forEach(el=>el.add(new Option(v,i))));b.value='4';
+[...new Set(data.map(x=>x[0]))].sort().forEach(r=>repo.add(new Option(r.split('/')[1],r)));
+function add(p,t,s,c){let el=document.createElement(t);p.append(el);el.textContent=s||'';if(c)el.className=c;return el}
+function render(){
+ const tag=x=>x[a.value][1]?(x[b.value][1]?'Retained':'Lost'):(x[b.value][1]?'Fixed':'Neither');
+ const rows=data.filter(([r,n,x])=>(!repo.value||repo.value===r)&&(!filter.value||tag(x)===filter.value));
+ const section=q('section'),body=q('tbody');section.replaceChildren();body.replaceChildren();
+ for(let index of [a.value,b.value]){
+  const sum=i=>rows.reduce((s,r)=>s+Number(r[2][index][i]),0);
+  const card=add(section,'article');add(card,'h2',names[index]);const stats=add(card,'div','','summary');
+  for(let [label,n,d] of [['Strict',sum(1),rows.length],['Typed fields',sum(2),sum(3)]]){
+   const stat=add(stats,'div');add(stat,'small',label+' · '+n+' / '+d);add(stat,'strong',d?(100*n/d).toFixed(1)+'%':'—');
+   add(stat,'meter').value=d?n/d:0;
+  }
+ }
+ const counts=['Fixed','Lost','Retained','Neither'].map(t=>rows.filter(r=>tag(r[2])===t).length+' '+t.toLowerCase());
+ q('#count').textContent=rows.length+' of '+data.length+' models   ·   '+counts.join('   /   ');
+ for(const [r,n,x] of rows){
+  const tr=add(body,'tr');add(add(tr,'td',n),'span',r);
+  for(const [ran,ok,f,d,m,e,w] of [x[a.value],x[b.value]]){
+   const td=add(tr,'td',ok?'Strict match':!ran?'Execution failed':(m+e+w?'Schema mismatch':'Row mismatch'));
+   add(td,'span',f+'/'+d+' fields'+(e?' · '+e+' extra':'')+(w?' · '+w+' type errors':''));
+  }
+  add(tr,'td',tag(x),tag(x).toLowerCase());
+ }
+}
+document.querySelectorAll('select').forEach(el=>el.onchange=render);render()
+</script></html>

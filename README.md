@@ -2,7 +2,7 @@
 
 A Python agent for generating and repairing dbt models in DuckDB. It inspects repository metadata, proposes SQL edits, checks dependencies and Jinja, runs dbt on an isolated copy and records the evidence for each candidate.
 
-[Input profiling](docs/context.md) | [Independent results](reports/context/results.md) | [Type policy](reports/context/width.md) | [Decimal precision](reports/context/currency.md) | [Planning explorer](reports/planning/explorer.html)
+[Field planning](docs/interface.md) | [Paired evaluation](reports/interface/results.md) | [Input profiling](docs/context.md) | [Independent results](reports/context/results.md) | [Type policy](reports/context/width.md) | [Decimal precision](reports/context/currency.md) | [Planning explorer](reports/planning/explorer.html)
 
 ## Evaluation
 
@@ -13,8 +13,11 @@ The agent is reliable at producing runnable SQL. Exact business logic and comple
 | [Planning and declared casts](reports/planning/results.md) | 34 / 33 | 14/35 (40.00%) | 211/282 (74.82%) | 12.58 s |
 | [Profiling, revision and declared casts](reports/context/results.md) | 47 / 47 | 11/47 (23.40%) | 297/380 (78.16%) | 12.99 s |
 | [Conservative type replication](reports/context/width.md) | 16 / 16 | 3/16 (18.75%) | 91/109 (83.49%) | 11.42 s |
+| [Field planning and preflight](reports/interface/results.md) | 40 / 40 | 17/40 (42.50%) | 263/328 (80.18%) | 12.25 s |
 
-Every scheduled task was attempted and independently graded. There is no official upstream score for these adapted public projects. The cohorts differ, so the table cannot isolate the effect of changing prompts. All three are now development data. The 60% strict and 90% typed coverage targets remain unmet.
+On the same 40 newly sourced tasks, the profiling baseline matched 15. The field planning policy fixed three and lost one. The local checks and optional revision added no strict matches. Open the [paired explorer](reports/interface/explorer.html) locally to compare each stage.
+
+Every scheduled task was attempted and independently graded. There is no official upstream score for these adapted public projects. The cohorts differ, so the table cannot isolate the effect of changing prompts. All four are now development data. The 60% strict and 90% typed coverage targets remain unmet.
 
 **What the replays changed.** Declared casts lost four previously correct results in the profiling study. A conservative policy recovered those and five more on that development set, reaching 20/47. It regressed one task in the earlier planning set. A later [staging-only monetary policy](reports/context/currency.md) recovered four more matches in one project, moving the 16-task development replay to 7/16 with 95/109 typed fields. It has no fresh evaluation yet. The CLI default remains V1.
 
@@ -30,6 +33,8 @@ sql-agent-plan --project ./shop --model orders --objective "One row per order wi
 ```
 
 The command accepts one documented model and selected physical DuckDB tables. It keeps the source project unchanged. A reversible cast requires a published type, checks on every generated value and a successful local rebuild that preserves the rows. Inspect `checks.json` and `selected.json` in the new output directory. Keep this directory private. Read the [usage and evaluation guide](docs/planning.md) before using hosted inference.
+
+To preview field mappings, join candidates and key constraints, add `--interface` to a command with `--database` and `--input`. With `--generate`, the agent also runs local preflight checks before dbt. Add `--revise` to permit one additional proposal when issues remain. Review the [interface guide](docs/interface.md) for privacy, type checks and limits.
 
 Add `--profile` for a local input profile. With `--profile --generate`, the optional `--revise`, `--review-types` and `--money-types` flags enable targeted revision, conservative type review and staging decimal inference respectively. See the [profiling guide](docs/context.md) and [currency example](reports/context/currency.md) for their limits.
 
