@@ -1,0 +1,10 @@
+{
+  "gracetseng-data/marketing-analytics-dbt": "5c21a7b583329e056f8d1965d7538316c0d6ce79",
+  "chinanu9a/snowflake-dbt-analytics-platform": "3d72184345aa92bbb3ae15039f28c7b8f6c1e13d",
+  "ShadowfaII/sef-dbt-assignment": "d0d863d59608ea76b481b72012026c4876dac995",
+  "JuanLoreiro/globalvision-dbt-challenge": "482b9196347c593fed26a6d0c584874c175faf68",
+  "aryaharsh5559/Wholesale-inventory-analytics": "6b0cbea37fcdf837694e9774369a14704809cb06",
+  "roshanbhusal1020/dbt-airflow-analytics-pipeline": "956ee5ceabd987a65232d0e9d022f22f93f8e473",
+  "debisic/data_modelling_with_dbt": "e689b432def831087941b9923a912f9638075ddb",
+  "dummycodertech/cfpb-powerbi": "e3b804528617097e4ffe40c45f65d194bbd719b6"
+}

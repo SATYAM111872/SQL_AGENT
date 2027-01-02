@@ -1,0 +1,66 @@
+{
+  "files": {
+    "shape_trial.py": "d0533a5db0fb8e7e75aa4b9be5c246849da19688c49b155b1634cd526531a836",
+    "shape.py": "52becfa4e6fb2263c4870cae9031679fa6b99fdf3764e3d8c382e9307e753aaf",
+    "shape_pool.json": "45b58a90576e1a4af42c14b48af374d9254e4525d3da3d209cc634614bc1705c",
+    "shape_tasks.json": "1c2328dc3a76e109a1aad1a07ece6dbe9122c122de50fd5aad25ee9bf1c61fb9",
+    "interface_release.json": "95f5c815590c83cb63e6556608c5bd5eacf3f84fba9e6672c9c2b1a711c2b5b2",
+    "shape_protocol.md": "34ba08c54c51ddf972a88d3ebb5f47c82b78579a128bef6eea713b1222381980"
+  },
+  "repair": false,
+  "pairs": [
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/fct_orders",
+      "gracetseng-data/marketing-analytics-dbt/dim_campaigns"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/fct_sales_line_items",
+      "roshanbhusal1020/dbt-airflow-analytics-pipeline/stg_customers"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/int_customer_orders",
+      "roshanbhusal1020/dbt-airflow-analytics-pipeline/stg_orders"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/int_order_items_enriched",
+      "gracetseng-data/marketing-analytics-dbt/fct_daily_campaign_performance"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/int_orders_aggregated",
+      "gracetseng-data/marketing-analytics-dbt/stg_campaign_performance"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_customers",
+      "roshanbhusal1020/dbt-airflow-analytics-pipeline/stg_products"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_employees",
+      "ShadowfaII/sef-dbt-assignment/fct_orders"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_events",
+      "JuanLoreiro/globalvision-dbt-challenge/stg_subscriptions"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_inventory",
+      "aryaharsh5559/Wholesale-inventory-analytics/dim_service_levels"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_menu_items",
+      "debisic/data_modelling_with_dbt/dim_zones"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_order_items",
+      "dummycodertech/cfpb-powerbi/dim_state"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_orders"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_suppliers"
+    ],
+    [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_venues"
+    ]
+  ]
+}

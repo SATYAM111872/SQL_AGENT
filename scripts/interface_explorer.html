@@ -21,6 +21,7 @@ th{background:#e7ebe6;white-space:nowrap}td:first-child{font-weight:600}td span{
 <main><header><small>SQL engineering agent &nbsp; / &nbsp; Paired evaluation</small>
 <h1>Which dbt models improved?</h1>
 <p>A strict match requires a changed model, a successful run, an exact typed schema and all rows with duplicates preserved. Field coverage counts correct names and types across the selected tasks.</p></header>
+<label>Study<select id="study"><option value="1">25 new models · prospective replication</option><option value="0">40 models · paired study and later development replays</option></select></label>
 <div class="controls">
 <label>Compare from<select id="a"></select></label><label>Compare to<select id="b"></select></label>
 <label>Project<select id="repo"><option value="">All six projects</option></select></label>
@@ -28,12 +29,19 @@ th{background:#e7ebe6;white-space:nowrap}td:first-child{font-weight:600}td span{
 </div>
 <section aria-live="polite"></section><div id="count"></div>
 <div class="paper"><table><thead><tr><th>Model and project</th><th>From</th><th>To</th><th>Change</th></tr></thead><tbody></tbody></table></div>
-<p>Local checks can correct aliases and reversible declared types. The final policy also allows a targeted revision. The intermediate stages replay the original proposals. A field count excludes surplus fields, which still fail strict grading. Filtered results are descriptive.</p></main>
+<p>Local checks can correct aliases and reversible declared types. The first study allowed a targeted revision. Its development replays use the same saved SQL. The 25-model replication disabled revision and used both conventions before execution. A field count excludes surplus fields, which still fail strict grading. Filtered results are descriptive.</p></main>
 <script>
-const data=__CASES__, names=['Profiling baseline','Baseline + local checks','Interface draft','Draft + local checks','Final interface'];
+const datasets=__CASES__, stages=['Profiling baseline','Baseline + local checks','Interface draft','Draft + local checks','Frozen interface','Dev · fields only','Dev · types only','Dev · combined'];
 const q=s=>document.querySelector(s), a=q('#a'),b=q('#b'),repo=q('#repo'),filter=q('#filter');
-names.forEach((v,i)=>[a,b].forEach(el=>el.add(new Option(v,i))));b.value='4';
-[...new Set(data.map(x=>x[0]))].sort().forEach(r=>repo.add(new Option(r.split('/')[1],r)));
+let data,names;
+function selectStudy(){
+ const id=Number(q('#study').value);
+ data=datasets[id];names=id?['Before local rules','Both rules enabled']:stages;
+ a.replaceChildren();b.replaceChildren();repo.replaceChildren(new Option('All projects',''));filter.value='';
+ names.forEach((v,i)=>[a,b].forEach(el=>el.add(new Option(v,i))));b.value=String(id?1:4);
+ [...new Set(data.map(x=>x[0]))].sort().forEach(r=>repo.add(new Option(r.split('/')[1],r)));
+ render();
+}
 function add(p,t,s,c){let el=document.createElement(t);p.append(el);el.textContent=s||'';if(c)el.className=c;return el}
 function render(){
  const tag=x=>x[a.value][1]?(x[b.value][1]?'Retained':'Lost'):(x[b.value][1]?'Fixed':'Neither');
@@ -58,5 +66,5 @@ function render(){
   add(tr,'td',tag(x),tag(x).toLowerCase());
  }
 }
-document.querySelectorAll('select').forEach(el=>el.onchange=render);render()
+document.querySelectorAll('select').forEach(el=>el.onchange=render);q('#study').onchange=selectStudy;selectStudy()
 </script></html>

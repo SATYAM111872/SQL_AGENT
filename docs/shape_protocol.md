@@ -1,0 +1,7 @@
+# Secondary prospective evaluation of the combined conventions
+
+Freeze the combined field expansion and staging types after the 40-model development replay. Use the locked interface prompt, projections and checks with revision disabled because no benefit was measured. Apply both local conventions before a single dbt build. Do not use reference schemas or rows for generation, local checks or selection.
+
+Use the remaining screened seeded public projects with at least one eligible model and at least three authored signals per eligible model on average, counting parseable type annotations and descriptions longer than five characters. Compared to the earlier comparison this lowers the documentation threshold and permits smaller projects. Exclude projects with previously used model or fixture bytes. Include all eligible tasks in the eight pinned projects. One project supplies more than half the models. Do not pool these with prior results, replace tasks or reclassify failed cases.
+
+Measure at least 60% whole-model strict accuracy and 90% correctly named and typed fields, 95% successful compilation, 90% execution, at most 15 seconds full mean batch latency per task including waits, and mean estimated hosted cost below $0.01. Pair different projects when possible. Count shared usage once. After closing the whole cohort, replay unmodified proposals for comparison. Use the same independent unordered duplicate-sensitive result check. Report separate development and prospective results even if the latter are lower.

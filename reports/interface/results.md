@@ -4,6 +4,8 @@ The frozen interface policy matched **17 of 40 models** compared with **15 of 40
 
 [Interactive comparison](explorer.html) | [Measurements](results.json) | [Stage replays](effects.json) | [Protocol](../../docs/interface_protocol.md) | [CLI and reproduction](../../docs/interface.md)
 
+See the [subsequent development replays and fresh replication](shape.md) for the effect of expanding simple projections and applying staging type conventions.
+
 ## What changed
 
 A review of 145 previous development tasks found 88 failures. Of those, 43 had missing or extra names, 26 had type discrepancies alone, 16 had an exact schema with incorrect rows and three failed to run. The new planner maps published and downstream fields to inputs, estimates key uniqueness and includes join roles and input documentation before requesting SQL. A preflight pass checks candidate fields and selected tests against local data before deciding whether to request a revision.

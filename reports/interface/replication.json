@@ -1,0 +1,1302 @@
+{
+  "release": "15b5a7bee3c76224ec2c2e9e879b342e6339785c41fa3ec9832cb0fa039830f4",
+  "summary": {
+    "scheduled": 25,
+    "attempted": 25,
+    "graded": 25,
+    "upstream_credit": null,
+    "compiled": 25,
+    "ran": 25,
+    "strict": 7,
+    "exact_schema": 7,
+    "covered": 180,
+    "expected": 285,
+    "missing": 77,
+    "extra": 13,
+    "wrong_types": 28,
+    "changed": 25,
+    "accuracy": 0.28,
+    "coverage": 0.631578947368421,
+    "seconds": 159.9210000000021,
+    "repairs": 0,
+    "requests": 14,
+    "tokens": 32041,
+    "usd": 0.012414,
+    "mean_seconds": 11.576199999999954,
+    "median_seconds": 10.09299999999348,
+    "throughput_seconds": 6.396840000000084,
+    "mean_usd": 0.00049656,
+    "targets": {
+      "strict": false,
+      "fields": false,
+      "compile": true,
+      "execution": true,
+      "latency": true,
+      "cost": true
+    }
+  },
+  "before": {
+    "scheduled": 25,
+    "attempted": 25,
+    "graded": 25,
+    "upstream_credit": null,
+    "compiled": 25,
+    "ran": 25,
+    "strict": 5,
+    "exact_schema": 5,
+    "covered": 148,
+    "expected": 285,
+    "missing": 114,
+    "extra": 0,
+    "wrong_types": 23,
+    "changed": 25,
+    "accuracy": 0.2,
+    "coverage": 0.519298245614035
+  },
+  "changes": {
+    "fixed": [
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_events",
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_venues"
+    ],
+    "lost": [],
+    "retained": [
+      "gracetseng-data/marketing-analytics-dbt/dim_campaigns",
+      "aryaharsh5559/Wholesale-inventory-analytics/dim_service_levels",
+      "debisic/data_modelling_with_dbt/dim_zones",
+      "dummycodertech/cfpb-powerbi/dim_state",
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_suppliers"
+    ],
+    "neither": [
+      "chinanu9a/snowflake-dbt-analytics-platform/fct_orders",
+      "chinanu9a/snowflake-dbt-analytics-platform/fct_sales_line_items",
+      "roshanbhusal1020/dbt-airflow-analytics-pipeline/stg_customers",
+      "chinanu9a/snowflake-dbt-analytics-platform/int_customer_orders",
+      "roshanbhusal1020/dbt-airflow-analytics-pipeline/stg_orders",
+      "chinanu9a/snowflake-dbt-analytics-platform/int_order_items_enriched",
+      "gracetseng-data/marketing-analytics-dbt/fct_daily_campaign_performance",
+      "chinanu9a/snowflake-dbt-analytics-platform/int_orders_aggregated",
+      "gracetseng-data/marketing-analytics-dbt/stg_campaign_performance",
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_customers",
+      "roshanbhusal1020/dbt-airflow-analytics-pipeline/stg_products",
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_employees",
+      "ShadowfaII/sef-dbt-assignment/fct_orders",
+      "JuanLoreiro/globalvision-dbt-challenge/stg_subscriptions",
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_inventory",
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_menu_items",
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_order_items",
+      "chinanu9a/snowflake-dbt-analytics-platform/stg_orders"
+    ]
+  },
+  "projects": {
+    "JuanLoreiro/globalvision-dbt-challenge": {
+      "scheduled": 1,
+      "attempted": 1,
+      "graded": 1,
+      "upstream_credit": null,
+      "compiled": 1,
+      "ran": 1,
+      "strict": 0,
+      "exact_schema": 0,
+      "covered": 7,
+      "expected": 9,
+      "missing": 0,
+      "extra": 0,
+      "wrong_types": 2,
+      "changed": 1,
+      "accuracy": 0.0,
+      "coverage": 0.7777777777777778
+    },
+    "ShadowfaII/sef-dbt-assignment": {
+      "scheduled": 1,
+      "attempted": 1,
+      "graded": 1,
+      "upstream_credit": null,
+      "compiled": 1,
+      "ran": 1,
+      "strict": 0,
+      "exact_schema": 0,
+      "covered": 6,
+      "expected": 9,
+      "missing": 3,
+      "extra": 0,
+      "wrong_types": 0,
+      "changed": 1,
+      "accuracy": 0.0,
+      "coverage": 0.6666666666666666
+    },
+    "aryaharsh5559/Wholesale-inventory-analytics": {
+      "scheduled": 1,
+      "attempted": 1,
+      "graded": 1,
+      "upstream_credit": null,
+      "compiled": 1,
+      "ran": 1,
+      "strict": 1,
+      "exact_schema": 1,
+      "covered": 2,
+      "expected": 2,
+      "missing": 0,
+      "extra": 0,
+      "wrong_types": 0,
+      "changed": 1,
+      "accuracy": 1.0,
+      "coverage": 1.0
+    },
+    "chinanu9a/snowflake-dbt-analytics-platform": {
+      "scheduled": 14,
+      "attempted": 14,
+      "graded": 14,
+      "upstream_credit": null,
+      "compiled": 14,
+      "ran": 14,
+      "strict": 3,
+      "exact_schema": 3,
+      "covered": 135,
+      "expected": 217,
+      "missing": 69,
+      "extra": 0,
+      "wrong_types": 13,
+      "changed": 14,
+      "accuracy": 0.21428571428571427,
+      "coverage": 0.6221198156682027
+    },
+    "debisic/data_modelling_with_dbt": {
+      "scheduled": 1,
+      "attempted": 1,
+      "graded": 1,
+      "upstream_credit": null,
+      "compiled": 1,
+      "ran": 1,
+      "strict": 1,
+      "exact_schema": 1,
+      "covered": 4,
+      "expected": 4,
+      "missing": 0,
+      "extra": 0,
+      "wrong_types": 0,
+      "changed": 1,
+      "accuracy": 1.0,
+      "coverage": 1.0
+    },
+    "dummycodertech/cfpb-powerbi": {
+      "scheduled": 1,
+      "attempted": 1,
+      "graded": 1,
+      "upstream_credit": null,
+      "compiled": 1,
+      "ran": 1,
+      "strict": 1,
+      "exact_schema": 1,
+      "covered": 3,
+      "expected": 3,
+      "missing": 0,
+      "extra": 0,
+      "wrong_types": 0,
+      "changed": 1,
+      "accuracy": 1.0,
+      "coverage": 1.0
+    },
+    "gracetseng-data/marketing-analytics-dbt": {
+      "scheduled": 3,
+      "attempted": 3,
+      "graded": 3,
+      "upstream_credit": null,
+      "compiled": 3,
+      "ran": 3,
+      "strict": 1,
+      "exact_schema": 1,
+      "covered": 16,
+      "expected": 25,
+      "missing": 4,
+      "extra": 0,
+      "wrong_types": 5,
+      "changed": 3,
+      "accuracy": 0.3333333333333333,
+      "coverage": 0.64
+    },
+    "roshanbhusal1020/dbt-airflow-analytics-pipeline": {
+      "scheduled": 3,
+      "attempted": 3,
+      "graded": 3,
+      "upstream_credit": null,
+      "compiled": 3,
+      "ran": 3,
+      "strict": 0,
+      "exact_schema": 0,
+      "covered": 7,
+      "expected": 16,
+      "missing": 1,
+      "extra": 13,
+      "wrong_types": 8,
+      "changed": 3,
+      "accuracy": 0.0,
+      "coverage": 0.4375
+    }
+  },
+  "cases": [
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "fct_orders",
+      "batch": 0,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 23,
+        "covered": 6,
+        "missing": 17,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 23,
+        "covered": 6,
+        "missing": 17,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "gracetseng-data/marketing-analytics-dbt",
+      "task": "dim_campaigns",
+      "batch": 0,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_campaigns.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_campaigns.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "fct_sales_line_items",
+      "batch": 1,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales_line_items.sql"
+        ],
+        "reference_rows": 66,
+        "expected": 27,
+        "covered": 8,
+        "missing": 19,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_sales_line_items.sql"
+        ],
+        "reference_rows": 66,
+        "expected": 27,
+        "covered": 8,
+        "missing": 19,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "roshanbhusal1020/dbt-airflow-analytics-pipeline",
+      "task": "stg_customers",
+      "batch": 1,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 6,
+        "covered": 4,
+        "missing": 1,
+        "extra": 4,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 4,
+      "casts": 1
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "int_customer_orders",
+      "batch": 2,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_customer_orders.sql"
+        ],
+        "reference_rows": 11,
+        "expected": 12,
+        "covered": 2,
+        "missing": 10,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_customer_orders.sql"
+        ],
+        "reference_rows": 11,
+        "expected": 12,
+        "covered": 2,
+        "missing": 10,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "roshanbhusal1020/dbt-airflow-analytics-pipeline",
+      "task": "stg_orders",
+      "batch": 2,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 6,
+        "covered": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 6,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 7,
+        "expected": 6,
+        "covered": 1,
+        "missing": 0,
+        "extra": 5,
+        "wrong_types": 5,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 5,
+      "casts": 1
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "int_order_items_enriched",
+      "batch": 3,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_order_items_enriched.sql"
+        ],
+        "reference_rows": 66,
+        "expected": 26,
+        "covered": 21,
+        "missing": 5,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_order_items_enriched.sql"
+        ],
+        "reference_rows": 66,
+        "expected": 26,
+        "covered": 21,
+        "missing": 5,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "gracetseng-data/marketing-analytics-dbt",
+      "task": "fct_daily_campaign_performance",
+      "batch": 3,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_daily_campaign_performance.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 12,
+        "covered": 8,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_daily_campaign_performance.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 12,
+        "covered": 8,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "int_orders_aggregated",
+      "batch": 4,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_orders_aggregated.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 21,
+        "covered": 9,
+        "missing": 12,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/int_orders_aggregated.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 21,
+        "covered": 9,
+        "missing": 12,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "gracetseng-data/marketing-analytics-dbt",
+      "task": "stg_campaign_performance",
+      "batch": 4,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_campaign_performance.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 9,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_campaign_performance.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 9,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 5,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 0,
+      "casts": 3
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_customers",
+      "batch": 5,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 14,
+        "covered": 3,
+        "missing": 11,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_customers.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 14,
+        "covered": 10,
+        "missing": 4,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 7,
+      "casts": 1
+    },
+    {
+      "repo": "roshanbhusal1020/dbt-airflow-analytics-pipeline",
+      "task": "stg_products",
+      "batch": 5,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 4,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_products.sql"
+        ],
+        "reference_rows": 5,
+        "expected": 4,
+        "covered": 2,
+        "missing": 0,
+        "extra": 4,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 4,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_employees",
+      "batch": 6,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_employees.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 10,
+        "covered": 3,
+        "missing": 7,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_employees.sql"
+        ],
+        "reference_rows": 10,
+        "expected": 10,
+        "covered": 7,
+        "missing": 2,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 5,
+      "casts": 0
+    },
+    {
+      "repo": "ShadowfaII/sef-dbt-assignment",
+      "task": "fct_orders",
+      "batch": 6,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 9,
+        "covered": 6,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/fct_orders.sql"
+        ],
+        "reference_rows": 20,
+        "expected": 9,
+        "covered": 6,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_events",
+      "batch": 7,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 12,
+        "covered": 4,
+        "missing": 8,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_events.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "reason": "verified",
+      "added": 8,
+      "casts": 2
+    },
+    {
+      "repo": "JuanLoreiro/globalvision-dbt-challenge",
+      "task": "stg_subscriptions",
+      "batch": 7,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_subscriptions.sql"
+        ],
+        "reference_rows": 42,
+        "expected": 9,
+        "covered": 8,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_subscriptions.sql"
+        ],
+        "reference_rows": 42,
+        "expected": 9,
+        "covered": 7,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 0,
+      "casts": 1
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_inventory",
+      "batch": 8,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_inventory.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 13,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 3,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_inventory.sql"
+        ],
+        "reference_rows": 12,
+        "expected": 13,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 0,
+      "casts": 2
+    },
+    {
+      "repo": "aryaharsh5559/Wholesale-inventory-analytics",
+      "task": "dim_service_levels",
+      "batch": 8,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_service_levels.sql"
+        ],
+        "reference_rows": 11,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_service_levels.sql"
+        ],
+        "reference_rows": 11,
+        "expected": 2,
+        "covered": 2,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_menu_items",
+      "batch": 9,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_menu_items.sql"
+        ],
+        "reference_rows": 24,
+        "expected": 11,
+        "covered": 6,
+        "missing": 3,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_menu_items.sql"
+        ],
+        "reference_rows": 24,
+        "expected": 11,
+        "covered": 9,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 2,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 3,
+      "casts": 0
+    },
+    {
+      "repo": "debisic/data_modelling_with_dbt",
+      "task": "dim_zones",
+      "batch": 9,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_zones.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_zones.sql"
+        ],
+        "reference_rows": 265,
+        "expected": 4,
+        "covered": 4,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_order_items",
+      "batch": 10,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 66,
+        "expected": 10,
+        "covered": 5,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 5,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_order_items.sql"
+        ],
+        "reference_rows": 66,
+        "expected": 10,
+        "covered": 6,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 4,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 0,
+      "casts": 1
+    },
+    {
+      "repo": "dummycodertech/cfpb-powerbi",
+      "task": "dim_state",
+      "batch": 10,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_state.sql"
+        ],
+        "reference_rows": 57,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/dim_state.sql"
+        ],
+        "reference_rows": 57,
+        "expected": 3,
+        "covered": 3,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_orders",
+      "batch": 11,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 15,
+        "covered": 8,
+        "missing": 7,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_orders.sql"
+        ],
+        "reference_rows": 30,
+        "expected": 15,
+        "covered": 10,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 5,
+        "exact_schema": false,
+        "strict": false
+      },
+      "reason": "verified",
+      "added": 7,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_suppliers",
+      "batch": 12,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_suppliers.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 11,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_suppliers.sql"
+        ],
+        "reference_rows": 6,
+        "expected": 11,
+        "covered": 11,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "reason": "unchanged",
+      "added": 0,
+      "casts": 0
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "task": "stg_venues",
+      "batch": 13,
+      "before": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_venues.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 12,
+        "covered": 4,
+        "missing": 7,
+        "extra": 0,
+        "wrong_types": 1,
+        "exact_schema": false,
+        "strict": false
+      },
+      "final": {
+        "ran": true,
+        "compiled": true,
+        "changed_files": [
+          "models/stg_venues.sql"
+        ],
+        "reference_rows": 8,
+        "expected": 12,
+        "covered": 12,
+        "missing": 0,
+        "extra": 0,
+        "wrong_types": 0,
+        "exact_schema": true,
+        "strict": true
+      },
+      "reason": "verified",
+      "added": 7,
+      "casts": 1
+    }
+  ],
+  "batches": [
+    {
+      "seconds": 11.280999999988126,
+      "generation_seconds": 2.8280000000086147,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2908,
+      "usd": 0.001057
+    },
+    {
+      "seconds": 9.421999999991385,
+      "generation_seconds": 2.3280000000086147,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2784,
+      "usd": 0.0010385
+    },
+    {
+      "seconds": 9.937000000005355,
+      "generation_seconds": 2.672000000020489,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2473,
+      "usd": 0.00105325
+    },
+    {
+      "seconds": 9.89100000000326,
+      "generation_seconds": 2.6410000000032596,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 3616,
+      "usd": 0.00153525
+    },
+    {
+      "seconds": 10.09299999999348,
+      "generation_seconds": 2.7960000000020955,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2651,
+      "usd": 0.001054
+    },
+    {
+      "seconds": 18.703000000008615,
+      "generation_seconds": 11.65700000000652,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2059,
+      "usd": 0.00079475
+    },
+    {
+      "seconds": 11.562999999994645,
+      "generation_seconds": 4.282000000006519,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2211,
+      "usd": 0.00088775
+    },
+    {
+      "seconds": 9.546999999991385,
+      "generation_seconds": 2.1719999999913853,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2310,
+      "usd": 0.0008725
+    },
+    {
+      "seconds": 10.469000000011874,
+      "generation_seconds": 3.187000000005355,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2048,
+      "usd": 0.00078825
+    },
+    {
+      "seconds": 10.030999999988126,
+      "generation_seconds": 2.6089999999967404,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2158,
+      "usd": 0.00082575
+    },
+    {
+      "seconds": 18.54700000002049,
+      "generation_seconds": 11.312000000005355,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 2184,
+      "usd": 0.00083225
+    },
+    {
+      "seconds": 10.23399999999674,
+      "generation_seconds": 4.014999999984866,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 1696,
+      "usd": 0.0005965
+    },
+    {
+      "seconds": 9.60899999999674,
+      "generation_seconds": 3.3439999999827705,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 1338,
+      "usd": 0.000522
+    },
+    {
+      "seconds": 10.594000000011874,
+      "generation_seconds": 4.26600000000326,
+      "repairs": 0,
+      "requests": 1,
+      "tokens": 1605,
+      "usd": 0.00055625
+    }
+  ]
+}

@@ -6,6 +6,10 @@ A Python agent for generating and repairing dbt models in DuckDB. It inspects re
 
 ## Evaluation
 
+**Latest independent evaluation** · The agent compiled and ran all 25 newly sourced models. It matched 7/25 exactly (28%) and recovered 180/285 typed fields (63.16%). Compared with the same proposals before the local rules, it fixed two models and lost none. Mean latency was 11.58 seconds and estimated model cost was $0.000497 per task.
+
+**Development result** · The same rules reached 28/40 strict (70%) and 304/328 typed fields (92.68%) on the earlier cases used for error analysis. Both accuracy targets were met there. They remain open on unseen projects. [Study and limitations](reports/interface/shape.md) · [Download the interactive comparison](reports/interface/explorer.html)
+
 The agent is reliable at producing runnable SQL. Exact business logic and complete typed outputs remain open problems. A strict match requires a changed model, successful execution, exact column names and DuckDB types, and every row with the correct multiplicity.
 
 | Separate prospective studies | Compiled / ran | Strict matches | Correct fields | Mean latency |
@@ -14,10 +18,11 @@ The agent is reliable at producing runnable SQL. Exact business logic and comple
 | [Profiling, revision and declared casts](reports/context/results.md) | 47 / 47 | 11/47 (23.40%) | 297/380 (78.16%) | 12.99 s |
 | [Conservative type replication](reports/context/width.md) | 16 / 16 | 3/16 (18.75%) | 91/109 (83.49%) | 11.42 s |
 | [Field planning and preflight](reports/interface/results.md) | 40 / 40 | 17/40 (42.50%) | 263/328 (80.18%) | 12.25 s |
+| [Field expansion and staging types](reports/interface/shape.md) | 25 / 25 | 7/25 (28.00%) | 180/285 (63.16%) | 11.58 s |
 
-On the same 40 newly sourced tasks, the profiling baseline matched 15. The field planning policy fixed three and lost one. The local checks and optional revision added no strict matches. Open the [paired explorer](reports/interface/explorer.html) locally to compare each stage.
+In the earlier 40-model trial, the profiling baseline matched 15. The field planning policy fixed three and lost one. The local checks and optional revision added no strict matches. Open the [paired explorer](reports/interface/explorer.html) locally to compare each stage.
 
-Every scheduled task was attempted and independently graded. There is no official upstream score for these adapted public projects. The cohorts differ, so the table cannot isolate the effect of changing prompts. All four are now development data. The 60% strict and 90% typed coverage targets remain unmet.
+Every scheduled task was attempted and independently graded. There is no official upstream score for these adapted public projects. The cohorts differ, so the table cannot isolate the effect of changing prompts. All five are now development data. The prospective targets are 60% strict and 90% typed coverage.
 
 **What the replays changed.** Declared casts lost four previously correct results in the profiling study. A conservative policy recovered those and five more on that development set, reaching 20/47. It regressed one task in the earlier planning set. A later [staging-only monetary policy](reports/context/currency.md) recovered four more matches in one project, moving the 16-task development replay to 7/16 with 95/109 typed fields. It has no fresh evaluation yet. The CLI default remains V1.
 
@@ -34,7 +39,7 @@ sql-agent-plan --project ./shop --model orders --objective "One row per order wi
 
 The command accepts one documented model and selected physical DuckDB tables. It keeps the source project unchanged. A reversible cast requires a published type, checks on every generated value and a successful local rebuild that preserves the rows. Inspect `checks.json` and `selected.json` in the new output directory. Keep this directory private. Read the [usage and evaluation guide](docs/planning.md) before using hosted inference.
 
-To preview field mappings, join candidates and key constraints, add `--interface` to a command with `--database` and `--input`. With `--generate`, the agent also runs local preflight checks before dbt. Add `--revise` to permit one additional proposal when issues remain. Review the [interface guide](docs/interface.md) for privacy, type checks and limits.
+To preview field mappings, join candidates and key constraints, add `--interface` to a command with `--database` and `--input`. With `--generate`, the agent also runs local preflight checks before dbt. Add `--revise` to permit one additional proposal when issues remain. The optional `--expand-fields` and `--staging-types` flags enable the two local rules evaluated above. Review the [interface guide](docs/interface.md) for privacy, type checks and limits.
 
 Add `--profile` for a local input profile. With `--profile --generate`, the optional `--revise`, `--review-types` and `--money-types` flags enable targeted revision, conservative type review and staging decimal inference respectively. See the [profiling guide](docs/context.md) and [currency example](reports/context/currency.md) for their limits.
 

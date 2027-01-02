@@ -26,6 +26,19 @@ With `--revise`, a remaining issue can trigger one additional proposal, subject 
 
 Inspect `contract.json`, `selection.json`, `execution.json`, `checks.json` and `selected.json` in the new private run folder. A review result exits with status 1. A local pass still needs business validation. Compare actual outputs with independently specified expected rows including duplicates before trusting a model.
 
+## Optional local conventions
+
+Two separate opt-in flags operate on the selected proposal before the dbt build. Both require `--interface --generate`. Leave them disabled when the project does not follow these conventions.
+
+- `--expand-fields` adds unused input attributes on simple staging, single-source dimension and documented enrichment projections. It skips exact projections and complex queries including aggregates and window functions. In an enrichment it favors the base relation when fields overlap. The name filter only catches some common sensitive fields. Review the added columns before using or publishing this output.
+- `--staging-types` applies only to models starting with `stg_`. It preserves explicit declared types. For inferred fields it uses UTC wall time for zoned timestamps, strings for integer codes, doubles for common numeric thresholds and narrower integers for other eligible BIGINT values and integral duration or score fields. Common identifiers and cents are excluded from integer narrowing. A conversion accepted today can overflow, lose fractional values or misrepresent a time convention on other inputs.
+
+The local pass compares both directions with `EXCEPT ALL` after undoing conversions and projecting back to the original columns. A candidate must preserve every existing row and duplicate and introduce no new supported check violations. Inspect `conventions.json` and the final SQL. This check cannot tell whether the original rows were correct.
+
+```powershell
+sql-agent-plan --interface --expand-fields --staging-types --project ./shop --database ./inputs.duckdb --input raw_orders --model stg_orders --objective "Stage one row per incoming order with all business attributes and UTC timestamps" --generate --output ./runs/staged-orders
+```
+
 ## Verify the study
 
 The [protocol](interface_protocol.md), [input hashes](../configs/interface_tasks.json) and [policy lock](../configs/interface_release.json) define the prospective comparison. The [results](../reports/interface/results.md) include optional local replays. The following commands verify the published summaries and interactive report without API access or private databases.
@@ -33,10 +46,12 @@ The [protocol](interface_protocol.md), [input hashes](../configs/interface_tasks
 ```powershell
 python scripts/score_interface.py --verify
 python scripts/interface_effects.py --verify
+python scripts/score_interface_shape.py --verify
+python scripts/score_shape.py --verify
 python scripts/interface_report.py --check
 ```
 
-To regenerate measurements, use a clean checkout, the pinned dependencies and the configured provider. This downloads the six pinned public archives and spends model quota. Do not regenerate the freeze. Inference pairs models from distinct projects for efficiency. Single-model CLI latency and token usage may differ. The evaluation builds each reference from the repository's own SQL only after both arms close. The adapter also uses target SQL during isolated preparation for eligibility, dependencies and input staging. Reference SQL and computed reference outputs stay out of the prompts and candidate selection. Repeated studies on these cases count as development work.
+To regenerate measurements, use a clean checkout, the pinned dependencies and the configured provider. This downloads six public archives for the first trial and eight for the replication, and spends model quota. The local development replay uses the first trial's saved predictions. The [replication protocol](shape_protocol.md) freezes both conventions and disables model repair. Do not regenerate the freeze. Inference pairs models from distinct projects for efficiency. Single-model CLI latency and token usage may differ. The evaluation builds each reference from the repository's own SQL only after both arms close. The adapter also uses target SQL during isolated preparation for eligibility, dependencies and input staging. Reference SQL and computed reference outputs stay out of the prompts and candidate selection. Repeated studies on these cases count as development work.
 
 ```powershell
 python scripts/interface_tasks.py fetch
@@ -44,5 +59,11 @@ python scripts/interface_tasks.py prepare
 python scripts/interface_trial.py infer
 python scripts/score_interface.py
 python scripts/interface_effects.py
+python scripts/interface_shape.py
+python scripts/score_interface_shape.py
+python scripts/shape_trial.py fetch
+python scripts/shape_trial.py prepare
+python scripts/shape_trial.py infer
+python scripts/score_shape.py
 python scripts/interface_report.py
 ```

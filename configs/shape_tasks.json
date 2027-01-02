@@ -1,0 +1,545 @@
+{
+  "repos": {
+    "gracetseng-data/marketing-analytics-dbt": "5c21a7b583329e056f8d1965d7538316c0d6ce79",
+    "chinanu9a/snowflake-dbt-analytics-platform": "3d72184345aa92bbb3ae15039f28c7b8f6c1e13d",
+    "ShadowfaII/sef-dbt-assignment": "d0d863d59608ea76b481b72012026c4876dac995",
+    "JuanLoreiro/globalvision-dbt-challenge": "482b9196347c593fed26a6d0c584874c175faf68",
+    "aryaharsh5559/Wholesale-inventory-analytics": "6b0cbea37fcdf837694e9774369a14704809cb06",
+    "roshanbhusal1020/dbt-airflow-analytics-pipeline": "956ee5ceabd987a65232d0e9d022f22f93f8e473",
+    "debisic/data_modelling_with_dbt": "e689b432def831087941b9923a912f9638075ddb",
+    "dummycodertech/cfpb-powerbi": "e3b804528617097e4ffe40c45f65d194bbd719b6"
+  },
+  "loader": "7ffe275a81d626edd50ceaa78bf27ad6be0339ec006dfca93ddc9f00531b6fa8",
+  "inputs": {
+    "gracetseng-data/marketing-analytics-dbt": {
+      "dbt_project.yml": "69fcbfc05ab2743f3cf6bb70f9b948213148d31402eadd733ecd03bd7e1fa98b",
+      "models/marts/dim_campaigns.sql": "04dfe5f1a94ca69ea482beb8b28984f8041b2d6d8a6f39782abad4e05671c700",
+      "models/marts/fct_daily_campaign_performance.sql": "7b556919f9f475d88fd63c69eba847a2ff00b9f0bdd307259bb2ba34a2484f60",
+      "models/marts/schema.yml": "dc8e3bd1f5a18df11af72a9515d06f3157d0d340eff185e1caafe0c79f3fbca2",
+      "models/staging/schema.yml": "8288aed9560eb5c12cca96bc11fef31c8aec1970343d64085deddaa9523664a6",
+      "models/staging/stg_campaign_performance.sql": "70a52e3ad823d1825097b54ab1a874d5aea6343709e7d33be798c7eb866df02f",
+      "seeds/raw_campaign_performance.csv": "2bf1045c7a243d75f77afec415c39dbecee49668556e3f6b938f9055876e3fda",
+      "README.md": "3cbffb50a46bb4fac11bbfbb8f465094af3f3e2e51da079a5e244102f8c26c65"
+    },
+    "chinanu9a/snowflake-dbt-analytics-platform": {
+      "dbt_project.yml": "e9ad1f97bb93c2e3deaaf8e494942946b812fae2f6a2abcfc049176952067361",
+      "models/intermediate/int_customer_orders.sql": "fa8ec4e7c0a7b22641a54a94184a3d0278dded8992cfb1e622076e8fa12e5404",
+      "models/intermediate/int_event_venue_bridge.sql": "15b7ae1d3f234b3fb8216ea1b594c5b23c9b295fe812bdaec97e1f7d224fb20a",
+      "models/intermediate/int_order_items_enriched.sql": "46921f07f34f30e0414ff9b04d9c19a1637d15ee7d9787e371ea88c712eff01e",
+      "models/intermediate/int_orders_aggregated.sql": "08649be63f1a6c72ad5ca935abeb9501a78152790915834890145f529867b69f",
+      "models/intermediate/schema.yml": "3a564750180d321fe6b2a1c16ad1aa0d7897f27b3412344cf72527243fc54fe3",
+      "models/marts/core/dim_customer.sql": "d032fb95a4f96cb953b112e06291de8f651ecfa5cd8a4d06bea13e588ac53fa9",
+      "models/marts/core/dim_date.sql": "9e91c53e293bca551000db95b1a99411fedf546b1405140b33e135a793c82a31",
+      "models/marts/core/dim_employee.sql": "9ef33d28cfda724173611408068cef5633944ccfe6303712dbde029202f865d0",
+      "models/marts/core/dim_event.sql": "de8268dad6e2235ca848978e379fae834ef7cc145dc937830ec70d7576c74a2c",
+      "models/marts/core/dim_menu_item.sql": "92f473bec1bf34c5702f653f72774a57d3ddecf84a932e77bca8eb3555f2d61e",
+      "models/marts/core/dim_supplier.sql": "29fb464a22120f331592033348db18ab79dd4cc0b4d5093e7d7c06f86d1b2dbe",
+      "models/marts/core/dim_venue.sql": "fc0275868c7ceac7c4c000ab17c99179cf006c399e2541528e7467edaf6c22cc",
+      "models/marts/core/fct_orders.sql": "84540b1b3a175c4267f795c3c5b15793a65a71014f2446456f1e4ca7c0a33eeb",
+      "models/marts/core/fct_sales_line_items.sql": "31391a853d9a3a0e31ef19f8eb8c1dc1c9377cdaedeeebe8bf9a810a5191f152",
+      "models/marts/core/schema.yml": "5ee18022b32a27851ca0ca1c6a78fb307625a5429303dbfa042fe23e4895b7f9",
+      "models/marts/finance/fct_daily_venue_sales.sql": "d246f232d61fd387d3034c4a48d8dd73f68164c93c2e15aaba35e5dbabc022b0",
+      "models/marts/finance/schema.yml": "4195e1428670bfb052ee9e77313235d6b3af3bdf8b6f1194eb11cd5e490bd785",
+      "models/metrics/exposures.yml": "0503dcfb23daee6ea5539a0bcde8a496c726c342077608bf3a7dd7e639fddc2a",
+      "models/metrics/metric_sales_summary.sql": "7d5b5456f40aee01edb2ce6c4d4c338107c711229c75684d47b07ed0871a8192",
+      "models/metrics/schema.yml": "9be1fd9047aa2eec803a91e4e46ed93937510fed440a99ff70a380d8d88b8d04",
+      "models/staging/schema.yml": "65ce975eefcc26a363bf8ed12ea9ba20f9624c09d6f793020c0e7153d073e583",
+      "models/staging/sources.yml": "3afa6463c1a0da7d2df31a77614833a8c719382f54924bb338d08a8648893702",
+      "models/staging/stg_customers.sql": "1d007c8d040e024e61973e6b8b905e873faf1d39c34b09c523a25f0d945a00f6",
+      "models/staging/stg_employees.sql": "a2e2b80c359de776633f3fe847164a96a7f43bb9e2e449cb83d13ebeedb5aec9",
+      "models/staging/stg_events.sql": "aa109232acbc0ce81c70ad435018c5fcf3490f1df8a2a30970761d269404b243",
+      "models/staging/stg_inventory.sql": "c87040554f41c497a87e2cdb8f5cced5a496df70dda152e89b4d74b3991ef241",
+      "models/staging/stg_menu_items.sql": "f381a86555512eda0e7312dffd73b78298bed44cc1bce1af76e0f816a32421a7",
+      "models/staging/stg_order_items.sql": "465f680ebe4d2545aa770e978bc3e5edaf3fedb31862658329401183997626d7",
+      "models/staging/stg_orders.sql": "0568fb8ffd3c13feebb4bda8b02a31fcf3aa33838639b2fd30c6b1a1d3b28459",
+      "models/staging/stg_suppliers.sql": "13cd76918c18485e57ea479a0ef26299830f2242df8b345ea1059e966ef747c4",
+      "models/staging/stg_venues.sql": "bf93ccf9eb2ba87dc1eea20c1680b5afc7553fe0ecd287fefb33635200111f29",
+      "seeds/raw_customers.csv": "55cb64273762cddb53c95bda8b68bbaf4ff471f41b008fbee981072d917c54d8",
+      "seeds/raw_employees.csv": "878f7841307bf6f86cabe1e0e3e81e622acfdadda1af938d2965dbdcf71a7b27",
+      "seeds/raw_events.csv": "f324774a04154cb08e2b02e2501f2e0326107a08ec424760bba3fd5502d3035a",
+      "seeds/raw_inventory.csv": "5ccb02430ec41d486851fb115f8105b35698ec2012d82c26583270fed619dd7c",
+      "seeds/raw_menu_items.csv": "2efedf503419ee461b5eff656f0f9c14625673d3ee544108b88a71baf42138ac",
+      "seeds/raw_order_items.csv": "694ed10086eac75babf2796a7af236c0072848aa29ce51fe5a97f5efda2ba2e6",
+      "seeds/raw_orders.csv": "4bc15b1074d77415a8af42b31ca2ffaa585eb5ef78c7083e156131ee6903a2fe",
+      "seeds/raw_suppliers.csv": "d623aee714241aed54a0447ec4b35a4b07c2fd38c8ff68908d7528f98bfb68b5",
+      "seeds/raw_venues.csv": "cb305240cfec8d7fd7bc6292be336b7a9b5d48f36617a19e8abd47fdee6df85a",
+      "tests/generic/test_positive_value.sql": "0a9c2ec4e4e25960e9472f36c64edfddd301cc086c4a9da42022d036202a8158",
+      "tests/singular/assert_net_sales_non_negative.sql": "e42442e1075dcc144abc222f897085d3b14ee85889f38ee17309d527755b7110",
+      "tests/singular/assert_no_orphaned_order_items.sql": "426ccea01810794ac982bda52e3776ddb413543b4a30b3045376199ab275564e",
+      "tests/singular/assert_order_total_matches_line_items.sql": "7dfd1a3834b742f21a17202a0ce0486b6e9690c191e23c347a4f3dbbe0f7ff84",
+      "tests/singular/assert_taxes_non_negative.sql": "7a2cf5b21557191b4472a372c64645bffc152bb9d346909658747d4f6d580589",
+      "README.md": "06e1e73d8ec77258868a2ab9493d08e646d0c184165ad6e0747b126f0216e589"
+    },
+    "ShadowfaII/sef-dbt-assignment": {
+      "dbt_project.yml": "07198a8ad542a03d79d3670ddd3908361dbfe742315fcd1d286dba4fed69abf0",
+      "models/marts/fct_orders.sql": "2e46baebca7fb861f7df8100f8b518a4afec248a01fe896da9504c9f42394fef",
+      "models/marts/mart_city_revenue.sql": "55dce9b5cd2c5f998a932a904f98ab030c99cb8cda2b4c420b1fff78686b1253",
+      "models/marts/mart_user_stats.sql": "99505166c0eccafd4dc1e39577a1bbade7b9788eea032194cbabd0cb0f7924cc",
+      "models/marts/schema.yml": "cd5187ffa0909fdc9b15f95e6083820c3b2d7cd05c4a63ab7513844b0a1475c6",
+      "models/staging/stg_orders.sql": "0b88d653c5c2ea6a31f4d4cc75a5d424c97362009166e17f902f04e7f9c739ab",
+      "models/staging/stg_payments.sql": "860ae385a2bca18d7d067fe774c6f87dd506ef15f62da6ad3f14806475e8b77e",
+      "models/staging/stg_users.sql": "4e1883e76ce68beac6260b2d2bb9245fe73c8801342006c3b88edf02f4043e09",
+      "seeds/orders.csv": "20bbdfa5c377294402533a1f87bd08cfb1d1679b3d2ba17669397a3216423d75",
+      "seeds/payments.csv": "38523e462e6e07cb3bbc5671114f1f2b92abeeca4567dc827148e5201aefb81c",
+      "seeds/users.csv": "19167073cb7439e647635091693a89cd1fe28569608bd298d0acd9541c8e2905",
+      "README.md": "4e4665427f7aa8d77dd7d717a843f08472ab372f7968769009c540bd30a54047"
+    },
+    "JuanLoreiro/globalvision-dbt-challenge": {
+      "dbt_project.yml": "ac3172bd98b8b837d52f7d0b4f7e2e8055eab26073e3e0655a5e2882907fe9db",
+      "models/intermediate/int_monthly_arr.sql": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/marts/fct_arr_changes.sql": "fd3214d4ddd5eebaa246bc84ca98b809718594a57826f1137b1d772c88dcc1a4",
+      "models/marts/fct_arr_changes_simple.sql": "cc28fc62fd16a29a045670f581e3d933f0f293f68065fd7f6b5a87e25e6d4bf0",
+      "models/marts/schema.yml": "573b143d71ed4ada8862f5109792e69e0f01167d0e342d39a63f8a90256a6eb6",
+      "models/staging/schema.yml": "8f9c6c14bf7ebc5aff24ec2510d4bdb24c461b35bcdae22629f4f41c96c8d3d0",
+      "models/staging/stg_subscriptions.sql": "1e658a21421cfc02e210f13229e4a67746c419f4b09a590b7e35ca2590fd8a2e",
+      "seeds/raw_subscriptions.csv": "fac9a9ee09ca072369550a12bc6dc1b0c2cef7c65c645a28627372fb4199a103",
+      "README.md": "5a64601a27850ce6ad67bca4d4b70afe5408a134d18b86d4042073c9145b36d1"
+    },
+    "aryaharsh5559/Wholesale-inventory-analytics": {
+      "dbt_project.yml": "492e1f7b72fc591d1bdd3e12fb0a6ed4f200dce3a01703fd2f4062b554b2ac53",
+      "models/intermediate/_intermediate__models.yml": "b9c6e7e6cde39acc5fa5fa502f403b55a275cc3cc653864945a4280c9aa7e0ec",
+      "models/intermediate/int_calendar__days.sql": "ec3fd008e62a1502e0dc92cb062c8417830f14ccdb6b7d689530601e93a371f2",
+      "models/intermediate/int_customers__deduplicated.sql": "dbf7ea81dfb5d2bd10879dabbec5ebe848ff3e66e40ef4ff0b38049e183179b5",
+      "models/intermediate/int_customers__rfm_scores.sql": "eff6010ed1a3cb02d483acddb8577e4c174829d190ef62ccc5f75c4702b27b1b",
+      "models/intermediate/int_fx_rates__daily.sql": "325bc9ff28d35e65d146f7399f12bc6aed27b6fc30b2f2710b97ea0643c0433d",
+      "models/intermediate/int_inventory__daily_balance.sql": "269f723b7394f8a172df134d5d2729aaad445688f7d1f34a8c3d416f8e36d4fb",
+      "models/intermediate/int_order_lines__enriched.sql": "03f4f0bd76a38205f3046f1ad7698d190a0fe52bf0374fc2c3fedbabfce60fb1",
+      "models/intermediate/int_order_lines__orphans.sql": "4f30a4c9ad812307d16d20e5c02e67c0b913c7fcc249b15d06db5445fdb0a93f",
+      "models/intermediate/int_product_costs__history.sql": "7116018989773a095abfbb9d2cf750dcfe2f833c895c1858aaf4663c7411c393",
+      "models/intermediate/int_purchase_order_lines__enriched.sql": "d4919628d4c711e5c5b5fe60ba765e9d3e0498ecffaa1266a1f21ac60f172f82",
+      "models/intermediate/int_sku__abc_xyz.sql": "b1faa3d565acbf8a2b64cdbb278a0d7402c0bf0245af22ec93cc205d301200e1",
+      "models/intermediate/int_sku__reorder_inputs.sql": "835d41a30b6132614d857adea3dc3a49d922e950600b8798b6a0d608f62a7f9f",
+      "models/intermediate/int_sku_demand__daily.sql": "e78f4ceaddb3aa376f9c548adebe0f2311b0d7a59f64f5cebe827fcf62c1a26c",
+      "models/marts/_exposures.yml": "f0e8e7910e23cdfb6a0ffd57d142dd4f6e97ac9e8b44c09b784bb44bf9297aaf",
+      "models/marts/_marts__unit_tests.yml": "c4168d0f728ac14d97ec8cdfedfbbb01e68b6f30c8ad8cfcb03163c0f8f10ecb",
+      "models/marts/core/_core__models.yml": "df392abaca82d0e2bb667af060c1165722b9312b4af722e0165bcd5897f9d38b",
+      "models/marts/core/dim_customers.sql": "9c69fac047084e07897e78d73ff004c56858bd52d545575837c9d01a77714528",
+      "models/marts/core/dim_date.sql": "28dee12e87dc156d80517e251a8bdad871b5496418076adb69e2f55307fc4294",
+      "models/marts/core/dim_products.sql": "6d275f9f489c27a4ead5c8e019e500df4adaac61dbe4bf38d1e679f3b1131c46",
+      "models/marts/core/dim_suppliers.sql": "55b550d402d9d67b991dd979707615ddf19755838fd2ffac2279ea12e5ca6cd9",
+      "models/marts/core/dim_warehouses.sql": "4bdaa20288a9d8485f9ec9183f431e615fbcbe9f12313c6f5bc4266b12fd7f66",
+      "models/marts/core/fct_inventory_daily.sql": "a2d5b4bcb82336fa4119e7df1e76ad460d4a10ff7bc2c1c262c5d4a14f95fd4f",
+      "models/marts/core/fct_order_lines.sql": "62a50c6d1522dde7f16043d4fb5690709ea344492c78301240641d5d7cff540e",
+      "models/marts/core/fct_orders.sql": "6ef83194b1bfeb779acc662e9d954ca59420ddeb066f8e65f4ccdd99e36d42c4",
+      "models/marts/core/fct_purchase_order_lines.sql": "b3b68999057dfbd6f6bfa501c8d985a038002026662d0307aa92cb9180c5e519",
+      "models/marts/inventory/_inventory__models.yml": "828254e269659269671d3384daabeff2e7047817d44409585d5226e1ed450245",
+      "models/marts/inventory/dim_service_levels.sql": "863eaae0e945dc52c672125a89f38c5763843b08c08650f1c4a11b03897fa324",
+      "models/marts/inventory/mart_cycle_count_variance.sql": "6060ea9e144d737c9f124262da83345c591b1a04b006fc4d66180c20865f44e0",
+      "models/marts/inventory/mart_inventory_health.sql": "900c8da701f8d9e29630679b8d14c1000d4ea105d56225c2e1e5fd6ccb13a00b",
+      "models/marts/inventory/mart_reorder_recommendations.sql": "a8df7856c187199c1418dee228c7348947b759ac71f6edacac7a71e5e7a378b0",
+      "models/marts/inventory/mart_stockouts.sql": "1972b78047212cc645531ce42a91ce367314c20e797676422119cd3f85536d22",
+      "models/marts/sales/_sales__models.yml": "26c1cae14cb4ca379e7d0f5cf2b1f3d3840609c74c66c1e8b8cf4b9726849e58",
+      "models/marts/sales/mart_customer_rfm.sql": "68485d04d17abc1dbbfe0749acd6b02da0e255fcef3cf651fb8e6c0a7f24b4be",
+      "models/marts/sales/mart_sales_monthly.sql": "312e23fb600181d7dc56bfb1bbb4f28b0f7f743b4a6471b26d538ffde165bf33",
+      "models/marts/suppliers/_suppliers__models.yml": "ec0b9a212a0b9e950c9c058a941c79bf3f1fdb91e85d1a345ae84784ddf68972",
+      "models/marts/suppliers/mart_supplier_performance.sql": "bbfddb6077090a891d24288c68ad592cbd7382fbc8cdd839949fd3821b5b7305",
+      "models/marts/suppliers/mart_supplier_performance_quarterly.sql": "48ad60f3a1e4a13983b2e22bd931b0a826828c69f7e26289c8376478c44834df",
+      "models/staging/erp/_erp__models.yml": "3048b168d2216e8d338cf537f4480a7a3830788267308b343c71f483db7e6075",
+      "models/staging/erp/_erp__sources.yml": "4f4964d7e80c83c76e4da7833d075551f67e60f51ec8dbf1c5419f1a19a848dc",
+      "models/staging/erp/_erp__unit_tests.yml": "30fa4f8a3dcf252b634a6e34e1af75095352a23092fb704c2a18a42841ba43fb",
+      "models/staging/erp/stg_erp__customers.sql": "9214855d2634f7f54b3a43ccb975114c2f4d8cc7207dd5a457617ee14da5d080",
+      "models/staging/erp/stg_erp__cycle_counts.sql": "7be2b78b182dfde1a2159705f981b4e05cd4a24eb31539545e03719984fafcc6",
+      "models/staging/erp/stg_erp__inventory_movements.sql": "91556591fdcc756505dd092da7a6e7155967ed83690287bdcb333be6ec1a2d44",
+      "models/staging/erp/stg_erp__product_price_history.sql": "f14533450ad5c12a0b9a2e3e587295fc08b78b63fafc323895c9907f1edda921",
+      "models/staging/erp/stg_erp__products.sql": "c4959ba34d180a5744546cc278f61b41cd9fcec70ab54c51ae9b191fa79baf64",
+      "models/staging/erp/stg_erp__purchase_order_lines.sql": "870e8d048806954699c62a569bde710d29e198734af9f9589ea9ddd2349f344b",
+      "models/staging/erp/stg_erp__purchase_orders.sql": "15f9c29c540cf68572f43ff397cc2cb0e03f98ef3a051bcc05fce2eb17d0face",
+      "models/staging/erp/stg_erp__sales_order_lines.sql": "5b772b44bb9e0013b459b35c927389a4f8b6ae047ade7f7495ed560e8ada4b79",
+      "models/staging/erp/stg_erp__sales_orders.sql": "25c0a7d1291ceccd14ebe9249463e2c39a83d7d479711a48817e26009af38393",
+      "models/staging/erp/stg_erp__suppliers.sql": "ae2be46e5f965d34274f606f608350fdc2748ab7fcb77c731cbe2829237cb640",
+      "models/staging/erp/stg_erp__warehouses.sql": "833a1fb1fc52c846977755d65e402dd26aac886a9734b06f1879bbe0b83ccb47",
+      "models/staging/fred/_fred__models.yml": "701848f8f259cb281bd901a2d257bd2821e7b17e4cd3515192881ce4858aea9f",
+      "models/staging/fred/_fred__sources.yml": "eff35e0499e511cc4f7ebf6307912bf30a8f0989091988d7d34236d21c8ac2d8",
+      "models/staging/fred/stg_fred__observations.sql": "14ab0c013a115539a5380d4feb74867500917c522b818370ea354f8ee4d8f051",
+      "seeds/abc_xyz_policy.csv": "b1cbc35792c25ecaba61aaddeb98f93de56bd4c41bf51f5801c93844771bfdc5",
+      "seeds/category_mapping.csv": "6d86fdbaa048bd786e4783812ef8c48589be754513d07b8b805ec41cda8bd52e",
+      "seeds/fx_static_rates.csv": "7f5f406ed517157b704ac9b6287c6404ce16c2e156fa97a89714d9b30bc36af7",
+      "seeds/gem_show_calendar.csv": "3b9aa5a17200be1fc415fa721129eead22b3354619807f4fa4303aed57de8046",
+      "seeds/service_level_z_scores.csv": "a09421554fb02c81f1518660f91fb52e623e6fc9b92221cedb4cec5804c56079",
+      "tests/assert_inventory_never_negative.sql": "f017f15a46aaf8e67e5854986ecda843ee3edf915c3eadc3c5a1a99ed260fde9",
+      "tests/assert_ledger_matches_cycle_counts.sql": "457539abb5883ef328a72955ebdaad6efad4afc6317a5354c1b1d84beeae76cc",
+      "tests/assert_no_duplicate_customer_emails.sql": "6db6ac93ba09489e9f6d3f8d475b50def4911aa60e9a611a38d0532d3131d50a",
+      "tests/assert_no_sku_lost_in_normalization.sql": "cbff5094e8b32f64b8e42bee82016cc2c747fc561d4e9d021e905ae757ee45b7",
+      "tests/assert_order_revenue_reconciles.sql": "34ef118ac4b4b9619fa948e76f5c0a83284ab0d9eb4be85e8e1b4d9955c67d27",
+      "tests/assert_policy_z_scores_match_lookup.sql": "4b47388b26f406227c8b3674a6c97470ec0b4063674d1e6a7553219ff632300e",
+      "tests/assert_received_not_more_than_ordered.sql": "61a5eca0f9d4a1d762279cceb25c465895cf6fe52376bbfc4bd8e749e021146b",
+      "README.md": "8123a6097692cbadca46ea86ec3e4d3a8b8e791b508edc731104ab2884432a37"
+    },
+    "roshanbhusal1020/dbt-airflow-analytics-pipeline": {
+      "dbt_project.yml": "3272c96b75d62be8623d26e5767fd0dbb9fd288bb668976438251e9c531d061b",
+      "models/source.yml": "1675e80e91268262a5e9a4b7d8e5dddfc4b0d5449a1415614db7dc8a0d163a22",
+      "models/staging/schema.yml": "e0e2be95a6811d394c345ca5036e9afd24a5e5079ba38b4db5bf54798a3fe76a",
+      "models/staging/stg_customers.sql": "1b887b66d3d8e9f0939bab59afd7706a343cd9e268934f1ad9b650e98022b8e0",
+      "models/staging/stg_date_dim.sql": "391a17f38a88fc2c2ab50219557dd36bd1ae9de776ea1ba84b4ad64d93ee7289",
+      "models/staging/stg_orders.sql": "c1452d8a2b1bbf905765ae6350f95f88fa2e8b8b0a224654d6d116d0d6fbacc1",
+      "models/staging/stg_products.sql": "caae44157d5437ccc5db7afa0aad5a16913206dfc7fd0fc35a998df8adf85f4c",
+      "seeds/raw_customers.csv": "f544d23aec0ce2af5357286f2e6c4c95c483246e25e89e1b4415b7194ccb58fc",
+      "seeds/raw_orders.csv": "e0aeb756faab79aa8dfd23068d367e0e68965f054adfac8347b52ede56f3a95b",
+      "seeds/raw_products.csv": "aa147d831792af654569a6d6054b46eeda5a2503634f48037e9e1de708a5f487",
+      "README.md": "f1051494746b0c129761f3bce91394a67178f7744ed7862715488ef35d9d560d"
+    },
+    "debisic/data_modelling_with_dbt": {
+      "dbt_project.yml": "692f5fe520af47ed191297e4fa97c37de14fdddc32f3bd81957762b1a39a63ca",
+      "models/intermediate/int_trips.sql": "d06b23bbb0312b460e96c5e9a8a62dee931f3dba271ed85fb4a4b5820f643440",
+      "models/intermediate/int_trips_unioned.sql": "d9498ae6984d3556be29141ee99aefca5102d4bc05c8f954a3eee60bb9b2fc32",
+      "models/intermediate/schema.yml": "d0685e34afc84275abc434c1692e4f4ab7e3205f0a854053e9a2e8ab2649b25f",
+      "models/marts/dim_vendors.sql": "018d81078d11eef21936a986d1e274164a12045cc546f3cf5c3fb994c8eeeb6c",
+      "models/marts/dim_zones.sql": "da49396b763e1cd0f22658bfd410043a2e042557dede7035e8fe76d6f16cf1d9",
+      "models/marts/fct_trips.sql": "3dfd8249d69819d29c42a63fb7d324e355de6292276b432313f0be5a0f7be4ad",
+      "models/marts/reporting/fct_best_performing_zone_for_green-taxi_2020.sql": "aba51968ebacab2ee9d01e4d698cd2237d77fc9d4b57961776f57a1bde85e19c",
+      "models/marts/reporting/fct_monthly_zone_revenue.sql": "657ef7dc3abb3e0430abeea80f3e5cb6ad5de446db689dfc185d2192b02c7cd5",
+      "models/marts/reporting/green_trips_count_oct_2019.sql": "80efb3e4db3f568ebf4bf2da32826cda84ee03f8867b93f746e82285bb1ce469",
+      "models/marts/reporting/schema.yml": "4240bffff58d096849b5c28271006afc22e40b9edbcdd567e2968a3de1e07229",
+      "models/marts/schema.yml": "12b240b1d1ab24fb84ae8ee811fb33c0a19740d754964c785df9af019860fb14",
+      "models/staging/schema.yml": "bf20c0337163a1954e487d6baeeffaa4090ab29d74bd265ffc07d3ca7adb0afb",
+      "models/staging/sources.yml": "dd2ea5a052dfb1838773bb2e5560e6f0234f171b9168648e2716fcc911e42437",
+      "models/staging/stg_fhv_tripdata.sql": "901232019bb9cf52809a0f86b3035575a34a0d36b7ccc5f14cd7dfb0ba4672b0",
+      "models/staging/stg_green_tripdata.sql": "8c2a153c621ad2ae71425c594e08db6a2cca5dcf4d8bec1473646cfd8ece3b12",
+      "models/staging/stg_yellow_tripdata.sql": "5c5fffaaad5654dfdaaeb61bf7d93169ed8c2d597af45216962017679ab0f884",
+      "seeds/payment_type_lookup.csv": "3506a981b0c920a3bdef9535fd0bdfdaa983d60e1db3538f4fd1aefdd71734f5",
+      "seeds/taxi_zone_lookup.csv": "90573a219d47bc0619db9bbd60809b5718ddc2632645ef0eec6e552b2e857655",
+      "README.md": "448c8e9884cbb3007c77fb91ddc01e0e680fcddf14ef2db51be6683c2f782785"
+    },
+    "dummycodertech/cfpb-powerbi": {
+      "dbt_project.yml": "984df1379dc51ef46740a414419dc6f054cb38729dbd062907000df9bb4f5b38",
+      "models/intermediate/int_complaints_cleaned.sql": "64bb82bc706646f7e01aedec5b62ae022a05c730b0b4496f61477e4d5bb2cac6",
+      "models/intermediate/schema.yml": "10a9a94d6d296c1a1c739d17dfeb1bd15e73b981b39912bece86fbeaf17b8b4d",
+      "models/marts/dim_company.sql": "01b6ebd43faaf9aca79734672bfa374b1c1c15740ccb7d5a25a35568d7535d9b",
+      "models/marts/dim_date.sql": "242cc5111b519468863fb8a4161c0633ac70e9b8a5cba0b0c3d2fb436883c8c4",
+      "models/marts/dim_product.sql": "056ce3d29807e7ac68c507005cf98fab51bcbeb1f10209f317943893bb31ea80",
+      "models/marts/dim_state.sql": "4a0b17c8cd9072b6e91da93ee9a516aef7815c2da6ef0e4c9cf854dc1631f5bd",
+      "models/marts/fact_complaints.sql": "cf426c17cc9df01200e5f03c4c1b773ffc4a4600da9c0bf89e901772e607e4e5",
+      "models/marts/schema.yml": "41262d4ff6bb84eb337b79b1859288833228bb3574b04ec190ba7f5d73e4d27c",
+      "models/staging/schema.yml": "629d94bd21b6e0d394d5a9c05a23cf04ca815a3c8fb3172db32626f91bdd524c",
+      "models/staging/sources.yml": "02bdf2f4ed682a4e99d819458c60644a62298ee230dd4636e100e3e6358b0242",
+      "models/staging/stg_complaints.sql": "3aad8e467a18810de4d904a345c348808a6d9fc612d0b9c97abfa82d8d474d76",
+      "seeds/us_states.csv": "e886359812ddec412dbab5e3d5381c8d0c77c30887dbd941ce8b5cb5e142b0e7",
+      "README.md": "59728026b2dd7ad9e879f7e4894fa2d4b77e8b57fa95a4d116e49bf501cffa06"
+    }
+  },
+  "cases": [
+    {
+      "repo": "gracetseng-data/marketing-analytics-dbt",
+      "name": "dim_campaigns",
+      "deps": [
+        "stg_campaign_performance"
+      ],
+      "path": "models/marts/dim_campaigns.sql",
+      "objective_hash": "c05c5253d858f3d4d195413b763d07cd9713ab6fd38a3b4e5f47b4d8d9345652"
+    },
+    {
+      "repo": "gracetseng-data/marketing-analytics-dbt",
+      "name": "fct_daily_campaign_performance",
+      "deps": [
+        "stg_campaign_performance"
+      ],
+      "path": "models/marts/fct_daily_campaign_performance.sql",
+      "objective_hash": "77a7206e9065631584fe63089b6bedd87cc6450b593dc1bbc9275045027a66fb"
+    },
+    {
+      "repo": "gracetseng-data/marketing-analytics-dbt",
+      "name": "stg_campaign_performance",
+      "deps": [
+        "raw_campaign_performance"
+      ],
+      "path": "models/staging/stg_campaign_performance.sql",
+      "objective_hash": "ff2ff654c7ccc8e5eeb5dd672e6f87da506507f3f7b026b72648969ee6ec6d3a"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "fct_orders",
+      "deps": [
+        "int_orders_aggregated",
+        "stg_orders"
+      ],
+      "path": "models/marts/core/fct_orders.sql",
+      "objective_hash": "640d4419c5d12e9a5a06ba6e88ee4bc36a899f92731c9bc4dcfa023a390a68f4"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "fct_sales_line_items",
+      "deps": [
+        "int_order_items_enriched"
+      ],
+      "path": "models/marts/core/fct_sales_line_items.sql",
+      "objective_hash": "35fba61ac511a80cfc9afc9b6689899605d345095703ebcefa7912ea7fa25188"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "int_customer_orders",
+      "deps": [
+        "int_orders_aggregated"
+      ],
+      "path": "models/intermediate/int_customer_orders.sql",
+      "objective_hash": "1c334dfceb317a0a393a8e0b92157605dc3c1327c12fba9c39462f72f169b10f"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "int_order_items_enriched",
+      "deps": [
+        "stg_menu_items",
+        "stg_order_items",
+        "stg_orders"
+      ],
+      "path": "models/intermediate/int_order_items_enriched.sql",
+      "objective_hash": "786b469664470b072502220905a469c763bb2e293a5d5cc50baccd5075a7cb47"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "int_orders_aggregated",
+      "deps": [
+        "int_order_items_enriched"
+      ],
+      "path": "models/intermediate/int_orders_aggregated.sql",
+      "objective_hash": "2bbd397a6a881b6e3a9b8a86f8b6d8248446d21c83d7422dc83f1c4e696db72b"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "28de0ae57be0685749ad1c6575e8e4b87c51592e499967f7c02b6c8553b9c9aa"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_employees",
+      "deps": [
+        "raw_employees"
+      ],
+      "path": "models/staging/stg_employees.sql",
+      "objective_hash": "2c3b9d9430dcc167e856a0b993420203c8f07cfd40a1e925aa79b9624f7836b4"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_events",
+      "deps": [
+        "raw_events"
+      ],
+      "path": "models/staging/stg_events.sql",
+      "objective_hash": "d6ced067acf4c28f5f9acc07d7e237b15c0a5ac1829447dc67354dedb2bece80"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_inventory",
+      "deps": [
+        "raw_inventory"
+      ],
+      "path": "models/staging/stg_inventory.sql",
+      "objective_hash": "778b9b719c944e4a8aea6a014ead3f5ca3d8c0934b8a5b4b106084b1e82fb828"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_menu_items",
+      "deps": [
+        "raw_menu_items"
+      ],
+      "path": "models/staging/stg_menu_items.sql",
+      "objective_hash": "a2eacfb5e1a43ee02f83223d476d4a3bb17724a34bc8811b740052e1651eeca7"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_order_items",
+      "deps": [
+        "raw_order_items"
+      ],
+      "path": "models/staging/stg_order_items.sql",
+      "objective_hash": "a72b2c8a9bcf2c38140af1ba3c72be7bf1146c76cf571c3c08458966bb5b1fb7"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "60bc7601e3e2ec2731524ea6bd1de9716e49ab9c075af2909eeeafdee29aeded"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_suppliers",
+      "deps": [
+        "raw_suppliers"
+      ],
+      "path": "models/staging/stg_suppliers.sql",
+      "objective_hash": "b0b3e39a5b74f978272a929c68bad51d7d77411d76cce6b7511c054530598819"
+    },
+    {
+      "repo": "chinanu9a/snowflake-dbt-analytics-platform",
+      "name": "stg_venues",
+      "deps": [
+        "raw_venues"
+      ],
+      "path": "models/staging/stg_venues.sql",
+      "objective_hash": "4a9625b16d1020fe712ae466e2a3c8018d7bc68f445f94a0cea774997aed0ff1"
+    },
+    {
+      "repo": "ShadowfaII/sef-dbt-assignment",
+      "name": "fct_orders",
+      "deps": [
+        "stg_orders",
+        "stg_payments",
+        "stg_users"
+      ],
+      "path": "models/marts/fct_orders.sql",
+      "objective_hash": "bc2b93bccd501bd73f22a7c91de2d3cc4d84129758de4ba2ab9823ea28aef898"
+    },
+    {
+      "repo": "JuanLoreiro/globalvision-dbt-challenge",
+      "name": "stg_subscriptions",
+      "deps": [
+        "raw_subscriptions"
+      ],
+      "path": "models/staging/stg_subscriptions.sql",
+      "objective_hash": "35f001eab38a39bb8aed0301215013ee8ecb6ef043473b4252cd261a706fcd7d"
+    },
+    {
+      "repo": "aryaharsh5559/Wholesale-inventory-analytics",
+      "name": "dim_service_levels",
+      "deps": [
+        "service_level_z_scores"
+      ],
+      "path": "models/marts/inventory/dim_service_levels.sql",
+      "objective_hash": "acaa569c5560eb990540ec70be61519a9ce0920bb9f06f5515a53d2b52dee09a"
+    },
+    {
+      "repo": "roshanbhusal1020/dbt-airflow-analytics-pipeline",
+      "name": "stg_customers",
+      "deps": [
+        "raw_customers"
+      ],
+      "path": "models/staging/stg_customers.sql",
+      "objective_hash": "c28dfe4099afb1f3ded402bb36c31810a97f6c381d029d62637c8cd47ffe5b09"
+    },
+    {
+      "repo": "roshanbhusal1020/dbt-airflow-analytics-pipeline",
+      "name": "stg_orders",
+      "deps": [
+        "raw_orders"
+      ],
+      "path": "models/staging/stg_orders.sql",
+      "objective_hash": "d78274a218220010cd899643d89da2768e17f991aeb12ae11f1bfe4495669cad"
+    },
+    {
+      "repo": "roshanbhusal1020/dbt-airflow-analytics-pipeline",
+      "name": "stg_products",
+      "deps": [
+        "raw_products"
+      ],
+      "path": "models/staging/stg_products.sql",
+      "objective_hash": "54fa474b7a2640d98dfacd4968fd6cee832246d0da1406d164727119d86fd74c"
+    },
+    {
+      "repo": "debisic/data_modelling_with_dbt",
+      "name": "dim_zones",
+      "deps": [
+        "taxi_zone_lookup"
+      ],
+      "path": "models/marts/dim_zones.sql",
+      "objective_hash": "8c1bec39834d719d3f002a55e5d8212e27a46540a53d3cfa8ef15d6d600111b9"
+    },
+    {
+      "repo": "dummycodertech/cfpb-powerbi",
+      "name": "dim_state",
+      "deps": [
+        "us_states"
+      ],
+      "path": "models/marts/dim_state.sql",
+      "objective_hash": "62e586334e04e7764b15e5e80ec6b2192487f17c683d54f621e298f74737ad3b"
+    }
+  ],
+  "excluded": {
+    "gracetseng-data/marketing-analytics-dbt": {},
+    "chinanu9a/snowflake-dbt-analytics-platform": {
+      "int_event_venue_bridge": "unsupported",
+      "dim_customer": "unsupported",
+      "dim_date": "unsupported",
+      "dim_employee": "unsupported",
+      "dim_event": "unsupported",
+      "dim_menu_item": "unsupported",
+      "dim_supplier": "unsupported",
+      "dim_venue": "unsupported",
+      "fct_daily_venue_sales": "unsupported",
+      "metric_sales_summary": "unsupported"
+    },
+    "ShadowfaII/sef-dbt-assignment": {
+      "stg_orders": "undocumented",
+      "stg_payments": "undocumented",
+      "stg_users": "undocumented",
+      "mart_city_revenue": "undocumented",
+      "mart_user_stats": "undocumented"
+    },
+    "JuanLoreiro/globalvision-dbt-challenge": {
+      "int_monthly_arr": "unsupported",
+      "fct_arr_changes_simple": "undocumented",
+      "fct_arr_changes": "unresolved"
+    },
+    "aryaharsh5559/Wholesale-inventory-analytics": {
+      "int_calendar__days": "unsupported",
+      "int_customers__deduplicated": "unsupported",
+      "int_sku__abc_xyz": "unsupported",
+      "dim_date": "unsupported",
+      "fct_order_lines": "unsupported",
+      "mart_cycle_count_variance": "unsupported",
+      "mart_reorder_recommendations": "unsupported",
+      "mart_stockouts": "unsupported",
+      "mart_sales_monthly": "unsupported",
+      "mart_supplier_performance": "unsupported",
+      "mart_supplier_performance_quarterly": "unsupported",
+      "stg_erp__customers": "unsupported",
+      "stg_erp__cycle_counts": "unsupported",
+      "stg_erp__inventory_movements": "unsupported",
+      "stg_erp__product_price_history": "unsupported",
+      "stg_erp__products": "unsupported",
+      "stg_erp__purchase_order_lines": "unsupported",
+      "stg_erp__purchase_orders": "unsupported",
+      "stg_erp__sales_order_lines": "unsupported",
+      "stg_fred__observations": "unsupported",
+      "int_customers__rfm_scores": "unresolved",
+      "int_fx_rates__daily": "unresolved",
+      "int_inventory__daily_balance": "unresolved",
+      "int_order_lines__enriched": "unresolved",
+      "int_order_lines__orphans": "unresolved",
+      "int_product_costs__history": "unresolved",
+      "int_purchase_order_lines__enriched": "unresolved",
+      "int_sku__reorder_inputs": "unresolved",
+      "int_sku_demand__daily": "unresolved",
+      "dim_customers": "unresolved",
+      "dim_products": "unresolved",
+      "dim_suppliers": "unresolved",
+      "dim_warehouses": "unresolved",
+      "fct_inventory_daily": "unresolved",
+      "fct_orders": "unresolved",
+      "fct_purchase_order_lines": "unresolved",
+      "mart_inventory_health": "unresolved",
+      "mart_customer_rfm": "unresolved",
+      "stg_erp__sales_orders": "unresolved",
+      "stg_erp__suppliers": "unresolved",
+      "stg_erp__warehouses": "unresolved"
+    },
+    "roshanbhusal1020/dbt-airflow-analytics-pipeline": {
+      "stg_date_dim": "unsupported"
+    },
+    "debisic/data_modelling_with_dbt": {
+      "int_trips": "unsupported",
+      "dim_vendors": "unsupported",
+      "fct_trips": "unsupported",
+      "fct_monthly_zone_revenue": "unsupported",
+      "stg_fhv_tripdata": "unsupported",
+      "stg_green_tripdata": "unsupported",
+      "stg_yellow_tripdata": "unsupported",
+      "int_trips_unioned": "unresolved",
+      "fct_best_performing_zone_for_green-taxi_2020": "unresolved",
+      "green_trips_count_oct_2019": "unresolved"
+    },
+    "dummycodertech/cfpb-powerbi": {
+      "int_complaints_cleaned": "unsupported",
+      "dim_date": "unsupported",
+      "dim_company": "unresolved",
+      "dim_product": "unresolved",
+      "fact_complaints": "unresolved",
+      "stg_complaints": "unresolved"
+    }
+  }
+}

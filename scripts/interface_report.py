@@ -5,6 +5,8 @@ import sys
 from pathlib import Path
 
 import interface_effects as effects
+import score_interface_shape as development
+import score_shape as replication
 from sql_engineering_agent.agent import load
 
 
@@ -17,14 +19,24 @@ def render():
     ) or effects_report != effects.summarize(study["cases"], intermediate):
         raise ValueError("Invalid source report")
     keys = "ran strict covered expected missing extra wrong_types".split()
+    dev = load(development.OUT)
+    fresh = load(replication.OUT)
+    if dev != development.report(dev["cases"]) or fresh != replication.report(
+        fresh["cases"], fresh["batches"]
+    ):
+        raise ValueError("Invalid replication report")
+
+    def entry(row, stages):
+        return [row["repo"], row["task"], [[row[stage][k] for k in keys] for stage in stages]]
+
     cases = []
-    for first, second in zip(study["cases"], intermediate, strict=True):
+    for first, second, local in zip(study["cases"], intermediate, dev["cases"], strict=True):
         row = {**first, **second}
-        cases.append(
-            [row["repo"], row["task"], [[row[stage][k] for k in keys] for stage in effects.STAGES]]
-        )
+        row.update({k: local[k]["result"] for k in development.study.POLICIES})
+        cases.append(entry(row, [*effects.STAGES, *development.study.POLICIES]))
+    datasets = [cases, [entry(r, ("before", "final")) for r in fresh["cases"]]]
     template = Path(__file__).with_name("interface_explorer.html").read_text(encoding="utf8")
-    data = json.dumps(cases, separators=(",", ":")).replace("<", r"\u003c").replace("&", r"\u0026")
+    data = json.dumps(datasets, separators=(",", ":")).replace("<", r"\u003c").replace("&", r"\u0026")
     return template.replace("__CASES__", data)
 
 

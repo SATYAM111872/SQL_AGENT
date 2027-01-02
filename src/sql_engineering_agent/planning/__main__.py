@@ -114,7 +114,7 @@ def execute(project, name, task, output, client):
     return report
 
 
-def interface_run(output, contract, client, revise):
+def interface_run(output, contract, client, revise, expand=False, standardize=False):
     from ..interface.runner import choose, draft, run_dbt
 
     run = "interface-" + output.name
@@ -122,6 +122,12 @@ def interface_run(output, contract, client, revise):
     chosen = choose(client, output, contract, sql, run, allow_repair=revise)
     selection = load(output / "selection.json")
     evidence = selection["revision"] if selection["accepted"] else selection["first"]
+    if expand or standardize:
+        from ..semantics.shape import transform
+
+        chosen, change = transform(output / "task/inputs.duckdb", chosen, contract, expand, standardize)
+        selection["conventions"] = change
+        save(output / "conventions.json", change)
     execution = run_dbt(output, contract, chosen, client.cfg)
     state = load(output / "initial/checkpoint.json")
     issues = list(evidence["issues"])
@@ -157,7 +163,9 @@ def profiled_run(args, root, doc, output, client):
         return contract
     save(output / "contract.json", contract)
     if args.interface:
-        return interface_run(output, contract, client, args.revise)
+        return interface_run(
+            output, contract, client, args.revise, args.expand_fields, args.staging_types
+        )
     sql = runner.request(client, [contract], output / "request", "profile-" + output.name)[0]
     before = runner.execute(output / "task", contract, sql, output / "initial", client.cfg)
     fix = None
@@ -224,6 +232,16 @@ def main(argv=None):
         help="Profile inputs, plan field mappings and check proposed SQL before dbt",
     )
     parser.add_argument(
+        "--expand-fields",
+        action="store_true",
+        help="Carry through additional attributes on simple, open projections. Review for sensitive data.",
+    )
+    parser.add_argument(
+        "--staging-types",
+        action="store_true",
+        help="Apply reversible staging conventions including UTC timestamps and compact integer measures",
+    )
+    parser.add_argument(
         "--revise",
         action="store_true",
         help="Allow one additional proposal for execution or field errors in profile mode",
@@ -253,6 +271,8 @@ def main(argv=None):
         help="Existing model with relevant DECIMAL casts, repeat as needed",
     )
     args = parser.parse_args(argv)
+    if (args.expand_fields or args.staging_types) and not (args.interface and args.generate):
+        parser.error("--expand-fields and --staging-types require --interface and --generate")
     if args.interface:
         if args.review_types or args.money_types:
             parser.error(
